@@ -100,6 +100,7 @@ def build_zq_html(d: dict) -> str:
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2300665B'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='monospace' font-size='16' font-weight='700' fill='%23fff'%3EZQ%3C/text%3E%3C/svg%3E">
 <title>ZerothQuint · Open Research Release v1.0.0</title>
 <meta name="description" content="Open Research Release v1.0.0 — 14 bundles, 90 scoped claims (including 14 refutations), interactive offline verifiers, and AI-readable manifests.">
 <style>
@@ -122,21 +123,21 @@ header{{position:sticky;top:0;z-index:20;background:rgba(246,247,242,.95);backdr
 .callout{{background:var(--refuted-bg);border:1px solid #EAC7C7;border-left:4px solid var(--refuted);border-radius:10px;padding:16px 20px;margin:20px 0}}
 .callout h2{{margin:0 0 8px;font-size:16px;color:var(--refuted)}}
 .callout ul{{margin:0;padding-left:20px;font-size:14px}}
-.grid{{display:grid;grid-template-columns:repeat(12,1fr);gap:16px;margin-top:24px}}
-.card{{background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:20px}}
-.span-12{{grid-column:span 12}}
-.span-6{{grid-column:span 6}}
-.span-4{{grid-column:span 4}}
+.grid{{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px;margin-top:24px}}
+.card{{background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:20px;min-width:0}}
+.span-12{{grid-column:span 12;min-width:0}}
+.span-6{{grid-column:span 6;min-width:0}}
+.span-4{{grid-column:span 4;min-width:0}}
 @media(max-width:900px){{.span-6,.span-4{{grid-column:span 12}}}}
-h2.sec{{margin:40px 0 8px;font-size:22px;border-bottom:2px solid var(--accent);padding-bottom:6px;display:inline-block}}
+h2.sec{{margin:40px 0 8px;font-size:22px;border-bottom:2px solid var(--accent);padding-bottom:6px;display:inline-block;max-width:100%}}
 .sub{{color:var(--muted);font-size:14px;margin:0 0 16px;max-width:68ch}}
-.kpi-row{{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin:16px 0}}
-.kpi{{background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:12px 14px}}
+.kpi-row{{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin:16px 0}}
+.kpi{{background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:12px 14px;min-width:0;overflow-wrap:anywhere}}
 .kpi .val{{font-family:var(--mono);font-size:22px;font-weight:700;font-variant-numeric:tabular-nums}}
 .kpi .lbl{{font-size:12px;color:var(--muted)}}
 .controls{{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px;align-items:center}}
-input,select{{font-family:var(--sans);font-size:14px;padding:8px 10px;border:1px solid var(--border);border-radius:8px;background:#fff;color:var(--ink);min-height:40px}}
-.table-wrap{{overflow-x:auto;border:1px solid var(--border);border-radius:10px}}
+input,select{{font-family:var(--sans);font-size:14px;padding:8px 10px;border:1px solid var(--border);border-radius:8px;background:#fff;color:var(--ink);min-height:40px;max-width:100%}}
+.table-wrap{{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--border);border-radius:10px;max-width:100%}}
 table{{width:100%;border-collapse:collapse;font-size:13px;background:#fff}}
 th,td{{text-align:left;padding:10px 12px;border-bottom:1px solid var(--border);vertical-align:top}}
 th{{background:#EEF2EF;font-weight:600;white-space:nowrap}}
@@ -248,13 +249,13 @@ footer{{margin-top:48px;padding-top:24px;border-top:1px solid var(--border);font
       </div>
       <div class="card span-6">
         <h3 style="margin-top:0" data-ko="충돌 밀도 역전 정정 (646H vs 527)" data-en="Conflict Density Correction (646H vs 527)">충돌 밀도 역전 정정 (646H vs 527)</h3>
-        <table>
+        <div class="table-wrap"><table>
           <thead><tr><th>Code</th><th>Distance-8 Only</th><th>Total Conflicts (d &lt; 12)</th><th>Density</th></tr></thead>
           <tbody>
             <tr><td class="mono">646H (Brouwer)</td><td class="mono">465</td><td class="mono">7,776,944 / 335,081,328</td><td class="mono"><strong>2.321%</strong></td></tr>
             <tr><td class="mono">527 (Independent)</td><td class="mono">620</td><td class="mono">2,662,590 / 166,686,411</td><td class="mono"><strong>1.597%</strong></td></tr>
           </tbody>
-        </table>
+        </table></div>
         <details>
           <summary data-ko="재현 명령 (C++20 OpenMP)" data-en="Reproduction command (C++20 OpenMP)">재현 명령 (C++20 OpenMP)</summary>
           <pre>cd codes
@@ -283,7 +284,7 @@ OMP_NUM_THREADS=4 python3 -B full.py ./scan /path/to/a32.12.15.646H | cmp - full
       </div>
       <div class="card span-6">
         <h3 style="margin-top:0" data-ko="ZQ6T 112건 분해 &amp; Q3_ZQ vs Q3_K" data-en="ZQ6T 112-Case Breakdown &amp; Q3_ZQ vs Q3_K">ZQ6T 112건 분해 &amp; Q3_ZQ vs Q3_K</h3>
-        <table>
+        <div class="table-wrap"><table>
           <thead><tr><th>Metric</th><th>Observed Value</th><th>Caveat</th></tr></thead>
           <tbody>
             <tr><td>ZQ6T WIN 80 / 112</td><td class="mono">Speed 31 · No-comp 47 · Other 2</td><td>47 had no external comparator</td></tr>
@@ -291,7 +292,7 @@ OMP_NUM_THREADS=4 python3 -B full.py ./scan /path/to/a32.12.15.646H | cmp - full
             <tr><td>Q3_ZQ bit-packing</td><td class="mono">3.25 SDK vs 3.5625 ggml bpw</td><td>612/612 differential blocks match</td></tr>
             <tr><td>Q3_ZQ vs Q3_K (16,384 blk)</td><td class="mono">7.243 vs 8.214 GW/s median</td><td>Q3_K faster on Ryzen 5 3500U; ARM uncompiled</td></tr>
           </tbody>
-        </table>
+        </table></div>
       </div>
     </div>
   </section>
@@ -302,7 +303,7 @@ OMP_NUM_THREADS=4 python3 -B full.py ./scan /path/to/a32.12.15.646H | cmp - full
     <div class="grid">
       <div class="card span-6">
         <h3 style="margin-top:0" data-ko="브랜치 및 Lean/Physlib 감사 경계" data-en="Branch &amp; Lean/Physlib Audit Boundaries">브랜치 및 Lean/Physlib 감사 경계</h3>
-        <table>
+        <div class="table-wrap"><table>
           <thead><tr><th>Artifact</th><th>Observed</th><th>Status</th></tr></thead>
           <tbody>
             <tr><td>Public main (<code>90eb6a81</code>)</td><td class="mono">40 / 40 pytest</td><td><span class="st st-VERIFIED">✓ VERIFIED</span></td></tr>
@@ -312,7 +313,7 @@ OMP_NUM_THREADS=4 python3 -B full.py ./scan /path/to/a32.12.15.646H | cmp - full
             <tr><td>Physlib upstream (<code>7d983883</code>)</td><td class="mono">98/98 .olean match</td><td><span class="st st-REPRODUCED">↻ REPRODUCED</span></td></tr>
             <tr><td>Author Physlib bridges (<code>5a77dced</code>)</td><td class="mono">0 / 3 verified</td><td><span class="st st-UNVERIFIED">? UNVERIFIED</span></td></tr>
           </tbody>
-        </table>
+        </table></div>
       </div>
       <div class="card span-6">
         <h3 style="margin-top:0" data-ko="W4 BAO 13점 χ² 대조 &amp; MCMC 수렴 실패" data-en="W4 BAO 13-Point χ² &amp; MCMC Convergence Failure">W4 BAO 13점 χ² 대조 &amp; MCMC 수렴 실패</h3>
@@ -342,14 +343,14 @@ OMP_NUM_THREADS=4 python3 -B full.py ./scan /path/to/a32.12.15.646H | cmp - full
       </div>
       <div class="card span-6">
         <h3 style="margin-top:0" data-ko="Qutrit CCZ 500×9 펄스 진폭 민감도" data-en="Qutrit CCZ 500×9 Pulse Amplitude Sensitivity">Qutrit CCZ 500×9 펄스 진폭 민감도</h3>
-        <table>
+        <div class="table-wrap"><table>
           <thead><tr><th>Scale</th><th>Overlap (≥ 0.9999)</th><th>Leakage (≤ 0.0001)</th><th>Gate</th></tr></thead>
           <tbody>
             <tr><td class="mono">0.99 (−1%)</td><td class="mono">&lt; 0.9999</td><td class="mono">&gt; 0.0001</td><td><span class="st st-REFUTED">✗ FAIL</span></td></tr>
             <tr><td class="mono">1.00 (Nominal)</td><td class="mono">0.999983146</td><td class="mono">0.00001236</td><td><span class="st st-VERIFIED">✓ PASS</span></td></tr>
             <tr><td class="mono">1.01 (+1%)</td><td class="mono">&lt; 0.9999</td><td class="mono">&gt; 0.0001</td><td><span class="st st-REFUTED">✗ FAIL</span></td></tr>
           </tbody>
-        </table>
+        </table></div>
         <p style="font-size:13px;color:var(--muted);margin-top:10px" data-ko="공칭 점에서는 통과하지만 공통 구동 진폭이 ±1%만 벗어나도 두 조건이 모두 깨집니다. 실기기 검증은 미수행입니다." data-en="Passes at nominal amplitude but fails both overlap and leakage thresholds under ±1% common amplitude drift. Hardware unverified.">공칭 점에서는 통과하지만 공통 구동 진폭이 ±1%만 벗어나도 두 조건이 모두 깨집니다. 실기기 검증은 미수행입니다.</p>
       </div>
     </div>
@@ -384,6 +385,7 @@ OMP_NUM_THREADS=4 python3 -B full.py ./scan /path/to/a32.12.15.646H | cmp - full
 <script>
 const DATA = {data_json};
 const ICONS = {{VERIFIED:'✓',FORMALLY_PROVEN:'∀',REPRODUCED:'↻',PARTIALLY_VERIFIED:'◐',UNVERIFIED:'?',HYPOTHESIS:'◆',REFUTED:'✗',DEPRECATED:'↺'}};
+function esc(s) {{ return String(s ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }}
 let LANG = 'ko';
 
 function applyLang() {{
@@ -422,7 +424,7 @@ function renderClaims() {{
   tb.innerHTML = rows.map(c => {{
     const st = c.status;
     const stmt = LANG === 'ko' ? c.statement_ko : c.statement_en;
-    return `<tr><td class="mono"><strong>${{c.id}}</strong></td><td class="mono">${{c.project}}</td><td><span class="st st-${{st}}">${{ICONS[st]||''}} ${{st}}</span></td><td>${{stmt}}</td><td style="color:var(--muted)">${{c.limitations}}</td></tr>`;
+    return `<tr><td class="mono"><strong>${{esc(c.id)}}</strong></td><td class="mono">${{esc(c.project)}}</td><td><span class="st st-${{esc(st)}}">${{ICONS[st]||''}} ${{esc(st)}}</span></td><td>${{esc(stmt)}}</td><td style="color:var(--muted)">${{esc(c.limitations)}}</td></tr>`;
   }}).join('');
 }}
 ['qClaim','fProj','fStat'].forEach(id => document.getElementById(id).addEventListener('input', renderClaims));
@@ -487,7 +489,7 @@ function renderBundles() {{
   document.getElementById('bundleGrid').innerHTML = DATA.projects.map(p => {{
     const url = 'https://github.com/jaerieu/open-research-release/tree/v1.0.0/' + p.id + '/README.md';
     const counts = Object.entries(p.status_counts || {{}}).map(([k,v]) => `<span class="st st-${{k}}">${{ICONS[k]||''}} ${{k}}:${{v}}</span>`).join(' ');
-    return `<div class="card span-4"><div style="display:flex;justify-content:space-between;align-items:center"><strong class="mono">${{p.id}}</strong><a href="${{url}}" style="font-size:12px;color:var(--accent)">README ↗</a></div><div style="font-size:14px;font-weight:600;margin:4px 0">${{p.title||p.id}}</div><p style="font-size:13px;color:var(--muted);margin:6px 0">${{p.question||''}}</p><div style="display:flex;flex-wrap:wrap;gap:4px;margin-top:8px">${{counts}}</div></div>`;
+    return `<div class="card span-4"><div style="display:flex;justify-content:space-between;align-items:center"><strong class="mono">${{esc(p.id)}}</strong><a href="${{esc(url)}}" style="font-size:12px;color:var(--accent)">README ↗</a></div><div style="font-size:14px;font-weight:600;margin:4px 0">${{esc(p.title||p.id)}}</div><p style="font-size:13px;color:var(--muted);margin:6px 0">${{esc(p.question||'')}}</p><div style="display:flex;flex-wrap:wrap;gap:4px;margin-top:8px">${{counts}}</div></div>`;
   }}).join('');
 }}
 applyLang();
@@ -510,6 +512,7 @@ def build_gyeol_html(d: dict) -> str:
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%233D48A5'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='sans-serif' font-size='16' font-weight='700' fill='%23fff'%3E결%3C/text%3E%3C/svg%3E">
 <title>Gyeol · Premise Revision &amp; Epistemic Verification Portal (v1.0.0)</title>
 <meta name="description" content="Gyeol Open Research Portal — Premise-revision dependency propagation, Gyeol-Bench unit-bias &amp; abstention counterexamples, and Apart Epistemics E13.">
 <style>
@@ -529,15 +532,15 @@ header{{position:sticky;top:0;z-index:20;background:rgba(244,246,252,.95);backdr
 .hero{{padding:40px 0 24px;border-bottom:1px solid var(--border)}}
 .hero h1{{margin:0 0 12px;font-size:clamp(24px,4vw,38px);line-height:1.2;max-width:26ch}}
 .hero p{{margin:0 0 16px;max-width:68ch;color:var(--muted)}}
-.grid{{display:grid;grid-template-columns:repeat(12,1fr);gap:16px;margin-top:24px}}
-.card{{background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:20px}}
-.span-12{{grid-column:span 12}}.span-6{{grid-column:span 6}}.span-4{{grid-column:span 4}}
+.grid{{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px;margin-top:24px}}
+.card{{background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:20px;min-width:0}}
+.span-12{{grid-column:span 12;min-width:0}}.span-6{{grid-column:span 6;min-width:0}}.span-4{{grid-column:span 4;min-width:0}}
 @media(max-width:900px){{.span-6,.span-4{{grid-column:span 12}}}}
-h2.sec{{margin:40px 0 8px;font-size:22px;border-bottom:2px solid var(--accent);padding-bottom:6px;display:inline-block}}
+h2.sec{{margin:40px 0 8px;font-size:22px;border-bottom:2px solid var(--accent);padding-bottom:6px;display:inline-block;max-width:100%}}
 .sub{{color:var(--muted);font-size:14px;margin:0 0 16px;max-width:68ch}}
 .controls{{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px;align-items:center}}
-input,select{{font-family:var(--sans);font-size:14px;padding:8px 10px;border:1px solid var(--border);border-radius:8px;background:#fff;color:var(--ink);min-height:40px}}
-.table-wrap{{overflow-x:auto;border:1px solid var(--border);border-radius:10px}}
+input,select{{font-family:var(--sans);font-size:14px;padding:8px 10px;border:1px solid var(--border);border-radius:8px;background:#fff;color:var(--ink);min-height:40px;max-width:100%}}
+.table-wrap{{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--border);border-radius:10px;max-width:100%}}
 table{{width:100%;border-collapse:collapse;font-size:13px;background:#fff}}
 th,td{{text-align:left;padding:10px 12px;border-bottom:1px solid var(--border);vertical-align:top}}
 th{{background:#ECEFF9;font-weight:600;white-space:nowrap}}
@@ -608,23 +611,23 @@ footer{{margin-top:48px;padding-top:24px;border-top:1px solid var(--border);font
     <div class="grid">
       <div class="card span-6">
         <h3 style="margin-top:0" data-ko="Condition D 통화 단위 배정 비교" data-en="Condition D Currency Unit Allocation">Condition D 통화 단위 배정 비교</h3>
-        <table>
+        <div class="table-wrap"><table>
           <thead><tr><th>Version</th><th>USD</th><th>EUR</th><th>GBP</th><th>JPY</th><th>Balance</th></tr></thead>
           <tbody>
             <tr><td>Bench main (<code>0b265935</code>)</td><td class="mono">100</td><td class="mono">0</td><td class="mono">0</td><td class="mono">0</td><td><span class="st st-REFUTED">✗ BIASED</span></td></tr>
             <tr><td>Patched (<code>balanced-units.patch</code>)</td><td class="mono">25</td><td class="mono">25</td><td class="mono">25</td><td class="mono">25</td><td><span class="st st-VERIFIED">✓ BALANCED</span></td></tr>
           </tbody>
-        </table>
+        </table></div>
       </div>
       <div class="card span-6">
         <h3 style="margin-top:0" data-ko="정확 p-값 언더플로 패치 (29 vs 0)" data-en="Exact p-Value Underflow Patch (29 vs 0)">정확 p-값 언더플로 패치 (29 vs 0)</h3>
-        <table>
+        <div class="table-wrap"><table>
           <thead><tr><th>Implementation</th><th>Reported p</th><th>Exact 2⁻²⁸</th><th>Status</th></tr></thead>
           <tbody>
             <tr><td>Unpatched rounding</td><td class="mono">0.0</td><td class="mono">3.725290e-9</td><td><span class="st st-REFUTED">✗ ZEROED</span></td></tr>
             <tr><td><code>retain-precision.patch</code></td><td class="mono">3.725290298461914e-9</td><td class="mono">3.725290298461914e-9</td><td><span class="st st-VERIFIED">✓ EXACT</span></td></tr>
           </tbody>
-        </table>
+        </table></div>
       </div>
     </div>
   </section>
@@ -660,12 +663,13 @@ footer{{margin-top:48px;padding-top:24px;border-top:1px solid var(--border);font
   </section>
 
   <footer>
-    <p>Gyeol Portal (`gyeol.link`) · Part of Open Research Release <code>v1.0.0</code> · <a href="/llms.txt">/llms.txt</a> · <a href="/AGENTS.md">/AGENTS.md</a> · <a href="/CLAIM_LEDGER.json">/CLAIM_LEDGER.json</a> · <a href="/api/health">/api/health</a></p>
+    <p>Gyeol Portal (<code>gyeol.link</code>) · Part of Open Research Release <code>v1.0.0</code> · <a href="/llms.txt">/llms.txt</a> · <a href="/AGENTS.md">/AGENTS.md</a> · <a href="/CLAIM_LEDGER.json">/CLAIM_LEDGER.json</a> · <a href="/api/health">/api/health</a></p>
   </footer>
 </main>
 
 <script>
 const GDATA = {data_json};
+function esc(s) {{ return String(s ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }}
 let LANG = 'ko';
 function applyLang() {{
   document.documentElement.lang = LANG;
@@ -723,7 +727,7 @@ function renderE13() {{
   const complete = rows.reduce((s, r) => s + r.complete, 0);
   const broken = rows.reduce((s, r) => s + r.broken, 0);
   document.getElementById('e13Summary').textContent = `Cells: ${{rows.length}} | Settled: ${{settled}} | Complete: ${{complete}} | Broken: ${{broken}}`;
-  document.getElementById('e13Tbody').innerHTML = rows.map(r => `<tr><td class="mono">${{r.model}}</td><td class="mono">${{r.format}}</td><td class="mono">${{r.settled}}</td><td class="mono">${{r.complete}}</td><td class="mono">${{r.broken}}</td><td class="mono">${{r.L.toFixed(6)}}</td><td class="mono">${{r.L_strict.toFixed(6)}}</td></tr>`).join('');
+  document.getElementById('e13Tbody').innerHTML = rows.map(r => `<tr><td class="mono">${{esc(r.model)}}</td><td class="mono">${{esc(r.format)}}</td><td class="mono">${{r.settled}}</td><td class="mono">${{r.complete}}</td><td class="mono">${{r.broken}}</td><td class="mono">${{r.L.toFixed(6)}}</td><td class="mono">${{r.L_strict.toFixed(6)}}</td></tr>`).join('');
 }}
 document.getElementById('e13Fmt').addEventListener('change', renderE13);
 renderE13();
@@ -767,11 +771,22 @@ def main() -> int:
     for fname in ("llms.txt", "AGENTS.md", "CLAIM_LEDGER.json"):
         shutil.copy2(root / fname, gy_pub / fname)
 
-    # Static /api/health JSON (read-only, zero user data)
-    health_zq = json.dumps({"ok": True, "site": "zerothquint.dev", "version": "v1.0.0", "mode": "read-only", "userDataBytes": 0}, indent=2) + "\n"
-    health_gy = json.dumps({"ok": True, "site": "gyeol.link", "version": "v1.0.0", "mode": "read-only", "userDataBytes": 0}, indent=2) + "\n"
-    write_file(zq_pub / "api" / "health", health_zq)
-    write_file(gy_pub / "api" / "health", health_gy)
+    # Cloudflare Workers Static Assets security headers (_headers)
+    # Note: /api/health is intentionally NOT written as a static file so worker.js serves it with application/json; charset=utf-8.
+    headers_txt = (
+        "/*\n"
+        "  X-Content-Type-Options: nosniff\n"
+        "  Referrer-Policy: no-referrer\n"
+        "  X-Frame-Options: DENY\n"
+        "  Permissions-Policy: camera=(), microphone=(), geolocation=()\n"
+        "  Content-Security-Policy: default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'\n"
+        "/\n"
+        "  Content-Type: text/html; charset=utf-8\n"
+        "/index.html\n"
+        "  Content-Type: text/html; charset=utf-8\n"
+    )
+    write_file(zq_pub / "_headers", headers_txt)
+    write_file(gy_pub / "_headers", headers_txt)
 
     print(f"BUILT zq/public ({len(list(zq_pub.rglob('*')))} items) and gyeol/public ({len(list(gy_pub.rglob('*')))} items)")
     return 0
