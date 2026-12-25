@@ -141,7 +141,7 @@ input,select{{font-family:var(--sans);font-size:14px;padding:8px 10px;border:1px
 table{{width:100%;border-collapse:collapse;font-size:13px;background:#fff}}
 th,td{{text-align:left;padding:10px 12px;border-bottom:1px solid var(--border);vertical-align:top}}
 th{{background:#EEF2EF;font-weight:600;white-space:nowrap}}
-.mono{{font-family:var(--mono);font-variant-numeric:tabular-nums}}
+.mono{{font-family:var(--mono);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}}
 .st{{display:inline-flex;align-items:center;gap:4px;font-family:var(--mono);font-size:11px;font-weight:700;padding:3px 8px;border-radius:999px;border:1px solid;white-space:nowrap}}
 .st-VERIFIED,.st-REPRODUCED{{background:var(--ok-bg);color:var(--ok);border-color:#A8DFC1}}
 .st-FORMALLY_PROVEN{{background:#E8F1FC;color:#1849A9;border-color:#B2CCFA}}
@@ -544,7 +544,7 @@ input,select{{font-family:var(--sans);font-size:14px;padding:8px 10px;border:1px
 table{{width:100%;border-collapse:collapse;font-size:13px;background:#fff}}
 th,td{{text-align:left;padding:10px 12px;border-bottom:1px solid var(--border);vertical-align:top}}
 th{{background:#ECEFF9;font-weight:600;white-space:nowrap}}
-.mono{{font-family:var(--mono);font-variant-numeric:tabular-nums}}
+.mono{{font-family:var(--mono);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}}
 .st{{display:inline-flex;align-items:center;gap:4px;font-family:var(--mono);font-size:11px;font-weight:700;padding:3px 8px;border-radius:999px;border:1px solid;white-space:nowrap}}
 .st-VERIFIED,.st-REPRODUCED{{background:var(--ok-bg);color:var(--ok);border-color:#A8DFC1}}
 .st-REFUTED{{background:var(--refuted-bg);color:var(--refuted);border-color:#E7B5B5}}
