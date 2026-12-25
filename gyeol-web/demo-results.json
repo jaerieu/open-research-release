@@ -1,0 +1,36 @@
+{
+  "facts": [
+    [
+      "kmb_cascade",
+      773150000,
+      "USD",
+      "VERIFIED_PASS",
+      "NUMERIC_LINEAGE_OR_SCALE_DRIFT"
+    ],
+    [
+      "si_reprop",
+      36,
+      "g",
+      "VERIFIED_PASS",
+      "NUMERIC_LINEAGE_OR_SCALE_DRIFT"
+    ],
+    [
+      "dag_override",
+      385,
+      "req/s",
+      "VERIFIED_PASS",
+      "NUMERIC_LINEAGE_OR_SCALE_DRIFT"
+    ],
+    [
+      "parse_reject",
+      773150000,
+      "USD",
+      "VERIFIED_PASS",
+      "PARSE_REJECT: NON_NUMERIC_PROSE_VALUE"
+    ]
+  ],
+  "sameIdInS3": true,
+  "extraPointerAccepted": true,
+  "viaNumber": "9007199254740992",
+  "viaString": "9007199254740993"
+}

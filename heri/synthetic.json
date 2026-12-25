@@ -1,0 +1,7 @@
+{
+  "precise_matches": 2039, "precise_mae": 0.0004908554,
+  "known_answer": true, "n": 2048, "argmax_fp32": [0,721,1327,0],
+  "original_matches": 1794, "candidate_matches": 1782,
+  "original_mae": 0.8995082333, "candidate_mae": 0.0079937220,
+  "conv_scale": 0.0031450333, "fc1_scale": 0.0031489902, "fc2_scale": 0.0030955619
+}

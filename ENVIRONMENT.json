@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0.0",
+  "platform": "Linux x86-64",
+  "cpu_family": "AMD Ryzen 5 3500U (AVX2/FMA)",
+  "python": "3.14.4",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "gcc": "15.2.0",
+  "lean_v292": "4.36.0",
+  "lean_late": "4.37.1",
+  "openssl": "3.5.5",
+  "threads": {
+    "OMP_NUM_THREADS": 1,
+    "OPENBLAS_NUM_THREADS": 1,
+    "MKL_NUM_THREADS": 1
+  },
+  "codes_scan_threads": [
+    2,
+    4
+  ]
+}

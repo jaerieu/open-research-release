@@ -1,0 +1,80 @@
+{
+  "schema": "1.0",
+  "project": "heri",
+  "environment": {
+    "date_AEST": "2026-12-26",
+    "system": "Linux x86_64, AMD Ryzen 5 3500U",
+    "python": "3.14.4",
+    "packages": {
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "mpmath": "1.3.0",
+      "pytest": "9.2.0"
+    },
+    "gcc": "15.2.0",
+    "lean": [
+      "4.36.0",
+      "4.37.1"
+    ],
+    "openssl": "3.5.5",
+    "blas_threads": 1,
+    "note": "Local replay targets. Original device runs differ. See each README."
+  },
+  "experiment": {
+    "id": "heri-audit",
+    "scope": "Entry command exercises one subset. Use README for full reproduction. Outputs from private archives are summaries only.",
+    "entry": "python3 -B -m unittest -v test_metrics && python3 metrics.py",
+    "inputs_code_and_results": [
+      {
+        "path": "heri/README.md",
+        "sha256": "e81ecfb1b593fb891a93d6b8dced7f11645ce30d844dd0f0a8c5b1c74383d9a3"
+      },
+      {
+        "path": "heri/aggregates.json",
+        "sha256": "868f9b6025562a962f4b0b398d680916053f105d61c06b7181ed474988c2c88d"
+      },
+      {
+        "path": "heri/compare.cpp",
+        "sha256": "795b3b028b3b7ff4f9b6b3adda880565b1dba32aed21069c025ca2b3c66a61aa"
+      },
+      {
+        "path": "heri/legacy.hpp",
+        "sha256": "0dd77c7bf49a5791318a9633091e6bb8e00d035669c72f4825853ac1524e5568"
+      },
+      {
+        "path": "heri/metrics.py",
+        "sha256": "f84ba2ebfb08f5dc90f85ff0f53bfbde73889d3d718cef3331e81b218b725bd7"
+      },
+      {
+        "path": "heri/summary.json",
+        "sha256": "c12d96b6c581a4cbedc2e4112db57f0be58c946c59589b043bb99671fbb14ac2"
+      },
+      {
+        "path": "heri/synthetic.json",
+        "sha256": "b99a1a94cbc6cd01544698c9bdbdbb95d73c17cc793c2f1efff7e88a15776a53"
+      },
+      {
+        "path": "heri/test_metrics.py",
+        "sha256": "72a62d3402f5fb9a71702f51a7dd9c1d68577d01118f7bbcc39973bb30129fb2"
+      }
+    ]
+  },
+  "claims": [
+    "HERI-01",
+    "HERI-02",
+    "HERI-03",
+    "HERI-04",
+    "HERI-05",
+    "HERI-06"
+  ],
+  "unresolved": [
+    "HERI-02",
+    "HERI-05",
+    "HERI-06"
+  ],
+  "counterexamples": [
+    "HERI-03"
+  ],
+  "release_tag": "v1.0.0",
+  "repository": "https://github.com/jaerieu/open-research-release"
+}

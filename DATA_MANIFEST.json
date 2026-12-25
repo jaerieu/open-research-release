@@ -1,0 +1,341 @@
+{
+  "scope": "public_v1.0.0",
+  "files": [
+    {
+      "path": "zq-engine/qpu.csv",
+      "bytes": 2893,
+      "sha256": "37e03facd23834c2e2b363ead633a3e0040c81a7826ece4581722459e394731a",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "zq-engine/results.json",
+      "bytes": 1250,
+      "sha256": "0a07752de2bcb5a4327016d15954ae73c93caca14d6e43f5a440c6b8f2ade2a0",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "zq-engine/testbed.csv",
+      "bytes": 37111,
+      "sha256": "6739eec2c15137749b112e94256ab2a5a1ddd17976c86ec7e0b21531e0206309",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "zq-engine/timings.json",
+      "bytes": 114782,
+      "sha256": "5b60ad10eba965c68e452458b099e1f7bd8abfc1258a908dd42bc59db34e88ff",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "ccz/pulse_ccz3_clean.csv",
+      "bytes": 87750,
+      "sha256": "b1f3763ee34dc233971e6179fe00a2bd2f85aa6938794dd0b175565c8f8d78e6",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "ccz/reference.txt",
+      "bytes": 38,
+      "sha256": "8a473755b4420d36ed477c58da0b640d6bb00b5f589e33445fa9c6420809dd5b",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "ccz/results.json",
+      "bytes": 405,
+      "sha256": "be710ae74f6ce6ebf90b47f36ebb59925b689b9bf3bfb78546a7bdb31cc95b6a",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "zq-cpu/bench.txt",
+      "bytes": 777,
+      "sha256": "1b123a482086281471ec0a1bbe01b3f29f5973568a7bc4cd6e71af8ad4eac58f",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "zq-cpu/differential.txt",
+      "bytes": 86,
+      "sha256": "a981f94055d9752712c5e9739b1441f5c407a364080d66eb67eb7807bbf04b4b",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "zq-cpu/io.json",
+      "bytes": 200,
+      "sha256": "32fb17cbae50c34a7e96a98735b01980db1d686a351a290b620c4b87931e50ce",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "defensive/roundtrip.json",
+      "bytes": 490,
+      "sha256": "ea9dcee83a1a1fe83290ae3cfee3d12ca16946d531f3182610b33a8fb3fea244",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "theta/lean/verification.txt",
+      "bytes": 17523,
+      "sha256": "f8e115a5dc89a6f7a92017b181b02a38134ff5438d1d561ceb2ff21a745c10ac",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "theta/public-tests.txt",
+      "bytes": 110,
+      "sha256": "29361a0ce3bb985b42741c068f8bf6365609db2cfecffe5bf820953859639a86",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "theta/v292/lean_audit/mathlib-imports.txt",
+      "bytes": 2859,
+      "sha256": "90d414fff057f1df7e21fe885bd796bb5318476c5d8167179d6a15eda6c84bf0",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "theta/v292/lean_audit/physlib-build.txt",
+      "bytes": 6945,
+      "sha256": "5cd8c8436eeef63bc36e3bbd9839acc0192d511b9c58641abfd8d0c20d8a1892",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "theta/v292/lean_audit/physlib-imports.txt",
+      "bytes": 756,
+      "sha256": "f3ab4846492a6ff2ba5e4f0b0e593ffc3efd4ea93b5a5fdb99cf0421f31cfd4b",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "theta/v292/lean_audit/physlib-source-build.txt",
+      "bytes": 7387,
+      "sha256": "beb13c39d204d8563eb3bb59dd6ed51ca045c6e8094d86b54e02821dc866168c",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "theta/v292/lean_audit/physlib.json",
+      "bytes": 15190,
+      "sha256": "647b81c862da9f6637ae8667d602a0c777925b1ecf915ff92a768590ed22f20f",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "theta/v292/lean_audit/probe-negations.txt",
+      "bytes": 1305,
+      "sha256": "f80e01d4aadd113a86ea53c9a3fa032389070cc3890c26ef9d4e0201959d9350",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "theta/v292/lean_audit/theta-build.txt",
+      "bytes": 10395,
+      "sha256": "8e69e680558a7ccc2692ff7aeba6f9ed6d0e6fc93e58d37e75631296cc9759b0",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "theta/v292/lean_audit/theta.json",
+      "bytes": 9299,
+      "sha256": "755a8bdf178160e660baf2e164dea62944a92b818b85313965497500c8758065",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "theta/v292/lean_audit/verification.txt",
+      "bytes": 78,
+      "sha256": "05d56e5a11f4e5f44bb89df22d0fc82d5227c0e8b8cc6d4ccbb73d29258cdb10",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "theta/v292/lean_verify/lake-manifest.json",
+      "bytes": 3141,
+      "sha256": "b40dc59286fb970a09bc8336de5804c7ef05327193ee6d0d293680035cd4c6fd",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "theta/v292/lean_verify/probes.json",
+      "bytes": 821,
+      "sha256": "fcf36e0a1c4cf80aa2c893dcf55e462a20f31ddd68d97757303a96ff693aae03",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "theta/v292/requirements-tested.txt",
+      "bytes": 947,
+      "sha256": "155da2989f7582fa9e79464d080b5c3f3477738649d13647c95689a264204d8c",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "theta/v292/test.txt",
+      "bytes": 110,
+      "sha256": "07e1811014bb50375583d9558b0aa7082cbf5b304783c518eccedd6d52d969d0",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "theta/w4/CERT_W4_AXIS_A_PATCHED_COSMOLOGY.json",
+      "bytes": 13214,
+      "sha256": "b16131bfaa8947f1d9a769033cf5cdebbe56eefda7ea0a639aeca4b43e027acd",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "theta/w4/CERT_W4_COLAB_STAGE3_EMCEE_CONVERGED_20261221.json",
+      "bytes": 1921,
+      "sha256": "eff358e29fbeb4a0c04b7c7162b6f2f91ffa8d4ccfd228dffd70296412a0a22c",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "theta/w4/closure.json",
+      "bytes": 3816,
+      "sha256": "b06e0a30eedc0864f1215ed691eb405cdf740a6210cc65089ac734f8124a42d2",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "theta/w4/control.json",
+      "bytes": 454,
+      "sha256": "f3c1dc3fce786dee652670238061f0da144e19cf7d0e5e84d0d69588a6daefca",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "theta/w4/profile.json",
+      "bytes": 1299,
+      "sha256": "2d04640f33a39a15bdf8df8d338aa258c0a927fff3e35ea421a4ade52760988a",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "theta/w4/replay.json",
+      "bytes": 108,
+      "sha256": "be81a705a058265a61c360e2af99f045ba178f011512e908f8cf2e95c2e35a67",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "theta/w4/sound.json",
+      "bytes": 575,
+      "sha256": "f50f62dd615003fe042e289e39661ed7eee606f8fa8543cb54d70110319fb0ee",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "colab/evidence.json",
+      "bytes": 272699,
+      "sha256": "ca8c9dcf28f993029010c2aea5743d1b9e6f2a680a2cab150042292741d63849",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "colab/results.json",
+      "bytes": 7844,
+      "sha256": "ce0cf5f6f6f650f308c54c0f940814f33c5931519c762b9294c7e72a9a12ebd7",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "pixel/ZQ-Zeta-Cancellations-452-Plus-d32.csv",
+      "bytes": 73981,
+      "sha256": "05e9f3856ae38c6db96b6d822bd79981a4d4ca130c20ab3d58e11a00455a913d",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "pixel/ratchet.csv",
+      "bytes": 1288,
+      "sha256": "d19ff27b866fdbf515b1b59c933deb2e154a0037287dec211d986dd2c18ab263",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "pixel/results.json",
+      "bytes": 831,
+      "sha256": "d2541251765aa801660506d4c52d527f2758803ce69cd7add437d686eb97751a",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "codes/full-results.json",
+      "bytes": 4148,
+      "sha256": "22ced02b62492b6e295ca080155efa2edcdb8a090dc1aabea841c5e65173ce91",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "codes/results.json",
+      "bytes": 13082,
+      "sha256": "814586f668904a67fce3c176c0f4aa5a3d460cd3b2c3cd1dbec99cc23820063b",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "codes/sources.json",
+      "bytes": 3522,
+      "sha256": "5bebdda915b78cc33951dfcc9b507607810138633870b1927c9b09c5ca26e20d",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "codes/structure.json",
+      "bytes": 527,
+      "sha256": "fb2f5f0bb7495bb0cde0fc8c06360b4850865ddc74146bbd642fc9728cb6bbfe",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "gyeol-web/candidate-units.json",
+      "bytes": 368,
+      "sha256": "cfafbffe97647f620f07b238d37cfe283dd5ecad7faf2084fcf71412c9f6670e",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "gyeol-web/demo-results.json",
+      "bytes": 642,
+      "sha256": "f18428b69401cd3d019deceb879cb345933f6292c2d69b5b50e7077c9827aa32",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "gyeol-web/main-units.json",
+      "bytes": 198,
+      "sha256": "ee1d2422ab98434f880fb6291e240ba29d4587152bfe93839206a8681d8d81e6",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "gyeol-web/results.json",
+      "bytes": 2290,
+      "sha256": "7c9e16985d53daf9af031ec46f8cbf4ea3f6ff793c22ead34bd9505118f8635e",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "gyeol-web/selection.json",
+      "bytes": 478,
+      "sha256": "a35ae3b78b9dc5fdfdf0280557d667f249403e0087c2c222955a62a438828e89",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "epistemics/cells.json",
+      "bytes": 7935,
+      "sha256": "f7032a8fdd355a327efc3dba197f792847d8ca927bb2b452d587c7eff907df2b",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "epistemics/results.json",
+      "bytes": 279,
+      "sha256": "115bc470b1cf0d3a8d9b17f417c6a18c4d77e12e9f29db9aeabfc837f278e605",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "heri/aggregates.json",
+      "bytes": 4874,
+      "sha256": "868f9b6025562a962f4b0b398d680916053f105d61c06b7181ed474988c2c88d",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "heri/summary.json",
+      "bytes": 586,
+      "sha256": "c12d96b6c581a4cbedc2e4112db57f0be58c946c59589b043bb99671fbb14ac2",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "heri/synthetic.json",
+      "bytes": 327,
+      "sha256": "b99a1a94cbc6cd01544698c9bdbdbb95d73c17cc793c2f1efff7e88a15776a53",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "qvm/measures.json",
+      "bytes": 547,
+      "sha256": "2052add3d4c62432db8468b9dc5b5fc65c028c33dd9dc0c68265fa69cabd8651",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "qvm/results.json",
+      "bytes": 178,
+      "sha256": "f43dbfec6a6c8f55fc9638291569f5a971515ad53d8658b9532b2a7a209e8091",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "theta-ai/metrics.json",
+      "bytes": 3273,
+      "sha256": "c2c28f4c0e5bfcd2d65252750aa782adeb077211056346396f5a4e225d148969",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "theta-ai/results.json",
+      "bytes": 2916,
+      "sha256": "af667ac472f61ec199c5c7a4367b2449aad31457c58542dabb9ef067024736f2",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "schema": "1.0",
+  "project": "colab",
+  "environment": {
+    "date_AEST": "2026-12-26",
+    "system": "Linux x86_64, AMD Ryzen 5 3500U",
+    "python": "3.14.4",
+    "packages": {
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "mpmath": "1.3.0",
+      "pytest": "9.2.0"
+    },
+    "gcc": "15.2.0",
+    "lean": [
+      "4.36.0",
+      "4.37.1"
+    ],
+    "openssl": "3.5.5",
+    "blas_threads": 1,
+    "note": "Local replay targets. Original device runs differ. See each README."
+  },
+  "experiment": {
+    "id": "colab-audit",
+    "scope": "Entry command exercises one subset. Use README for full reproduction. Outputs from private archives are summaries only.",
+    "entry": "OPENBLAS_NUM_THREADS=1 python3 -B check.py",
+    "inputs_code_and_results": [
+      {
+        "path": "colab/README.md",
+        "sha256": "06774bb58b324b28651b35ac94b45a6d32014d8d56323962f7de9ba7ee08f2fa"
+      },
+      {
+        "path": "colab/check.py",
+        "sha256": "291da271979f8a0a6cbff5a0719a730dfa36f602f606d33cbc65b64720b8315f"
+      },
+      {
+        "path": "colab/evidence.json",
+        "sha256": "ca8c9dcf28f993029010c2aea5743d1b9e6f2a680a2cab150042292741d63849"
+      },
+      {
+        "path": "colab/reference/horizon_2d_syk_kernels.py",
+        "sha256": "a6577c078124f83df2a94a45b97dad2acb5d3bcb3f86f5c71faf22d0535806ba"
+      },
+      {
+        "path": "colab/reference/ququint_cp4_kernels.py",
+        "sha256": "9d58fbd717837033724db46d853a1e18647bb8e836445d1faebad8c788c6776f"
+      },
+      {
+        "path": "colab/results.json",
+        "sha256": "ce0cf5f6f6f650f308c54c0f940814f33c5931519c762b9294c7e72a9a12ebd7"
+      },
+      {
+        "path": "colab/small.py",
+        "sha256": "ff64bd46f3de1d44741ff84f7ba87ebb05e0058f6c05d91eb40d2b7e546ee377"
+      },
+      {
+        "path": "colab/test_checks.py",
+        "sha256": "3b63707faab3a700006a4ed2ae0f13b0c5b94e9487771acecb61d898729eebff"
+      }
+    ]
+  },
+  "claims": [
+    "COL-01",
+    "COL-02",
+    "COL-03",
+    "COL-04",
+    "COL-05",
+    "COL-06",
+    "COL-07",
+    "COL-08"
+  ],
+  "unresolved": [
+    "COL-04"
+  ],
+  "counterexamples": [
+    "COL-08"
+  ],
+  "release_tag": "v1.0.0",
+  "repository": "https://github.com/jaerieu/open-research-release"
+}

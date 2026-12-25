@@ -1,0 +1,72 @@
+{
+  "retrieved": "2026-12-25",
+  "apple_lamps_commit": "755b0e740e0ad8ada5997c80ab3225344c732f9c",
+  "inputs": [
+    {
+      "name": "a32.12.15.607.D_Gold_x5_pair.hex",
+      "size": 607,
+      "source": "https://raw.githubusercontent.com/AppleLamps/codeword-research/755b0e740e0ad8ada5997c80ab3225344c732f9c/results/a32.12.15-607-gold-pair/a32.12.15.607.D_Gold_x5_pair.hex",
+      "sha256": "43bbd4b388d5c3eb952b4f62649b41cc27fde3b5a9b0e2a68f5e71a5d04cd5f7"
+    },
+    {
+      "name": "a32.12.15.642.hex",
+      "size": 642,
+      "source": "https://github.com/AppleLamps/codeword-research/releases/download/a32.12.15-642/a32.12.15.642.hex",
+      "sha256": "91036f93af6d1bc7aeef118dfcee02a558685a288938d7249f82fb0e1f6e0129"
+    },
+    {
+      "name": "a32.12.15.646.C83_2g16_c0_35.hex",
+      "size": 646,
+      "source": "https://raw.githubusercontent.com/AppleLamps/codeword-research/755b0e740e0ad8ada5997c80ab3225344c732f9c/results/a32.12.15-646-checkpoints/a32.12.15.646.C83_2g16_c0_35.hex",
+      "sha256": "848928c5bb34e52b8fbcebf31347b430dc01fda4dc089ca6f9f02bdd4190afca"
+    },
+    {
+      "name": "a32.12.15.646.hex",
+      "size": 646,
+      "source": "https://github.com/AppleLamps/codeword-research/releases/download/a32.12.15-646/a32.12.15.646.hex",
+      "sha256": "44c6fe6c2a3bfbfaaad7f88ec069a04c47b210f779105b870f2d4e7f261eabc2"
+    },
+    {
+      "name": "a32.12.15.646H",
+      "size": 646,
+      "source": "https://aeb.win.tue.nl/codes/cwc/d12/a32.12.15.646H",
+      "sha256": "5c1148e859a3784d6511cf9b6b207132092fe0191ca71e5beaea349761f06a9e"
+    },
+    {
+      "name": "ab_k3_s1001_646.hex",
+      "size": 646,
+      "source": "https://raw.githubusercontent.com/AppleLamps/codeword-research/755b0e740e0ad8ada5997c80ab3225344c732f9c/results/a32.12.15-646-checkpoints/ab_k3_s1001_646.hex",
+      "sha256": "4687ffb204762d060043b5a77d69be31489e7836492b75ac39353cae1992845b"
+    },
+    {
+      "name": "k2_seed1_646.hex",
+      "size": 646,
+      "source": "https://raw.githubusercontent.com/AppleLamps/codeword-research/755b0e740e0ad8ada5997c80ab3225344c732f9c/results/a32.12.15-646-checkpoints/k2_seed1_646.hex",
+      "sha256": "29cccf4f975fc1a44b66d97ace855c5ddc6b37130b9cd734b91e21afc3caf3fa"
+    },
+    {
+      "name": "k2_seed2_646.hex",
+      "size": 646,
+      "source": "https://raw.githubusercontent.com/AppleLamps/codeword-research/755b0e740e0ad8ada5997c80ab3225344c732f9c/results/a32.12.15-646-checkpoints/k2_seed2_646.hex",
+      "sha256": "7d50f00bafb19267c79604d9c3077747d47d50e84900ac6c6a1ae157254e3cf1"
+    },
+    {
+      "name": "k2_seed3_646.hex",
+      "size": 646,
+      "source": "https://raw.githubusercontent.com/AppleLamps/codeword-research/755b0e740e0ad8ada5997c80ab3225344c732f9c/results/a32.12.15-646-checkpoints/k2_seed3_646.hex",
+      "sha256": "e4760014e256630f8932ccd60f6e1dae50a4bc3ee84db4e2ca54f8189be0e9c8"
+    },
+    {
+      "name": "k2_seed4_646.hex",
+      "size": 646,
+      "source": "https://raw.githubusercontent.com/AppleLamps/codeword-research/755b0e740e0ad8ada5997c80ab3225344c732f9c/results/a32.12.15-646-checkpoints/k2_seed4_646.hex",
+      "sha256": "c5bd80b7d33e30e3d2ca27d32d7d8dc58a6b49b6a5135ea5752a9a66cdf2d7ba"
+    },
+    {
+      "name": "k2_seed5_646.hex",
+      "size": 646,
+      "source": "https://raw.githubusercontent.com/AppleLamps/codeword-research/755b0e740e0ad8ada5997c80ab3225344c732f9c/results/a32.12.15-646-checkpoints/k2_seed5_646.hex",
+      "sha256": "83c2e3654b498d71c2a4caf242f1d9ca8bfd3d42d76670851b39577839260697"
+    }
+  ]
+}

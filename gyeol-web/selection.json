@@ -1,0 +1,23 @@
+[
+  {
+    "n": 96,
+    "coverage": 0.9166666666666666,
+    "net_recovery": -1,
+    "error_selection_p": 9.499927185852217e-07,
+    "exact_p": "17/17894874"
+  },
+  {
+    "n": 96,
+    "coverage": 0.9166666666666666,
+    "net_recovery": 0,
+    "error_selection_p": 9.499927185852217e-07,
+    "exact_p": "17/17894874"
+  },
+  {
+    "n": 96,
+    "coverage": 0.9166666666666666,
+    "net_recovery": 1,
+    "error_selection_p": 9.499927185852217e-07,
+    "exact_p": "17/17894874"
+  }
+]

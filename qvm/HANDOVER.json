@@ -1,0 +1,60 @@
+{
+  "schema": "1.0",
+  "project": "qvm",
+  "environment": {
+    "date_AEST": "2026-12-26",
+    "system": "Linux x86_64, AMD Ryzen 5 3500U",
+    "python": "3.14.4",
+    "packages": {
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "mpmath": "1.3.0",
+      "pytest": "9.2.0"
+    },
+    "gcc": "15.2.0",
+    "lean": [
+      "4.36.0",
+      "4.37.1"
+    ],
+    "openssl": "3.5.5",
+    "blas_threads": 1,
+    "note": "Local replay targets. Original device runs differ. See each README."
+  },
+  "experiment": {
+    "id": "qvm-audit",
+    "scope": "Entry command exercises one subset. Use README for full reproduction. Outputs from private archives are summaries only.",
+    "entry": "python3 check.py",
+    "inputs_code_and_results": [
+      {
+        "path": "qvm/README.md",
+        "sha256": "5c5ec2ea6cc6b7174d858aa504ea736c4f98072a032d13b7d00acbc180cdf452"
+      },
+      {
+        "path": "qvm/check.py",
+        "sha256": "150034c77aa4e3ebcd764cb20bf2ce5c56fee164e76bba6d32c8b53f23289afb"
+      },
+      {
+        "path": "qvm/measures.json",
+        "sha256": "100d7155e44ac625bf37502fca28e40cc1cf0d7120955b65a99abcf85361367f"
+      },
+      {
+        "path": "qvm/results.json",
+        "sha256": "f43dbfec6a6c8f55fc9638291569f5a971515ad53d8658b9532b2a7a209e8091"
+      }
+    ]
+  },
+  "claims": [
+    "QVM-01",
+    "QVM-02",
+    "QVM-03"
+  ],
+  "unresolved": [
+    "QVM-01"
+  ],
+  "counterexamples": [
+    "QVM-02",
+    "QVM-03"
+  ],
+  "release_tag": "v1.0.0",
+  "repository": "https://github.com/jaerieu/open-research-release"
+}

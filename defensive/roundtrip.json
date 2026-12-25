@@ -1,0 +1,23 @@
+{
+  "provider": "OpenSSL 3.5.5 27 Jan 2026 (Library: OpenSSL 3.5.5 27 Jan 2026)",
+  "cases": [
+    {
+      "algorithm": "ML-KEM-512",
+      "roundtrip": "PASS",
+      "secret_bytes": 32,
+      "ciphertext_bytes": 768
+    },
+    {
+      "algorithm": "ML-KEM-768",
+      "roundtrip": "PASS",
+      "secret_bytes": 32,
+      "ciphertext_bytes": 1088
+    },
+    {
+      "algorithm": "ML-KEM-1024",
+      "roundtrip": "PASS",
+      "secret_bytes": 32,
+      "ciphertext_bytes": 1568
+    }
+  ]
+}

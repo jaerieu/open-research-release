@@ -1,0 +1,5 @@
+--- a/scripts/run_p1_frontier_controls.py
++++ b/scripts/run_p1_frontier_controls.py
+@@ -784 +784 @@
+-        "two_sided_exact_p": round(exact_two_sided_mcnemar_p(b_c1_fail_c2_pass, c_c1_pass_c2_fail), 8),
++        "two_sided_exact_p": exact_two_sided_mcnemar_p(b_c1_fail_c2_pass, c_c1_pass_c2_fail),

@@ -1,0 +1,217 @@
+Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+Checking ThetaDEC30_DeductiveSpine_Part1.lean
+'ThetaDEC30.open_fk_history_iff_iterated' does not depend on any axioms
+'ThetaDEC30.cyclic_fk_closure_iff_fixed_point' depends on axioms: [propext]
+'ThetaDEC30.open_fk_trivial_identity_admissible' does not depend on any axioms
+'ThetaDEC30.page_wootters_conditional_exact' does not depend on any axioms
+'ThetaDEC30.brickwork_qca_exact_lightcone_radius_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaDEC30.paley_wiener_dyadic_pointwise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaDEC30.paley_wiener_fullband_boltzmann_diverges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaDEC30.modelV_radiation_scaling_exponents' does not depend on any axioms
+'ThetaDEC30.modelV_nec_nonneg_from_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ThetaDEC30_DeductiveSpine_Part10_T1_NoGo_And_Assets.lean
+'ThetaDEC30Part10.finite_ccr_trace_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaDEC30Part10.finite_pointwise_derivation_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaDEC30Part10.dolgov_kawasaki_cubic_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaDEC30Part10.dolgov_kawasaki_negative_beta_tachyon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaDEC30Part10.type3_pure_momentum_exchange_zero_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaDEC30Part10.strang_palindromic_time_reversal' depends on axioms: [propext]
+'ThetaDEC30Part10.so10_proton_decay_gw170817_scale_incompatibility' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking ThetaDEC30_DeductiveSpine_Part11_W3_Gates.lean
+Checking ThetaDEC30_DeductiveSpine_Part12_KillTestAndCommercialBridge.lean
+'ThetaDEC30.Part12.combineTier_comm' depends on axioms: [propext, Classical.choice]
+'ThetaDEC30.Part12.no_silent_promotion_left' depends on axioms: [propext, Classical.choice]
+'ThetaDEC30.Part12.functional_eq_alone_insufficient' does not depend on any axioms
+'ThetaDEC30.Part12.mx_zq5_four_block_simd_alignment' does not depend on any axioms
+'ThetaDEC30.Part12.z7_gaussian_norm_zero_iff' does not depend on any axioms
+'ThetaDEC30.Part12.z13_gaussian_has_zero_divisor' does not depend on any axioms
+Checking ThetaDEC30_DeductiveSpine_Part13_AQ13RegisterQuotientAndKulischCarry.lean
+'ThetaDEC30.Part13.aq13_single_register_fit' does not depend on any axioms
+'ThetaDEC30.Part13.aq13_exact_split_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaDEC30.Part13.aq13_hi_lut_no_int8_overflow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaDEC30.Part13.aq13_lo_lut_no_int8_overflow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaDEC30.Part13.wgsl_u32_carry_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaDEC30.Part13.kulisch_batch_invariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ThetaDEC30_DeductiveSpine_Part15_ExteriorLiftAndLorentzNoGo.lean
+'ThetaDEC30.Part15.exterior_grading_ko6_forces_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaDEC30.Part15.exterior_modular_real_structure_ko6_forces_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThetaDEC30.Part15.livTensor_symm' depends on axioms: [propext]
+'ThetaDEC30.Part15.livTensor_traceless' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaDEC30.Part15.livContraction_eq_three_norm_sq_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaDEC30.Part15.finite_lorentz_liv_strictly_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaDEC30.Part15.quarter_gap_inversion_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaDEC30.Part15.dn_dual_linear_uniqueness' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ThetaDEC30_DeductiveSpine_Part16_IsometricFKGlobalConjugacy.lean
+'ThetaDEC30.Part16.unitary_one' does not depend on any axioms
+'ThetaDEC30.Part16.unitary_star' does not depend on any axioms
+'ThetaDEC30.Part16.unitary_mul' does not depend on any axioms
+'ThetaDEC30.Part16.cumGauge_isUnitary' does not depend on any axioms
+'ThetaDEC30.Part16.cumGauge_straightens_forward' does not depend on any axioms
+'ThetaDEC30.Part16.cumGauge_straightens_backward' does not depend on any axioms
+'ThetaDEC30.Part16.fkBlock_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaDEC30.Part16.fk_global_star_conjugacy' depends on axioms: [propext]
+'ThetaDEC30.Part16.gaussI_unitary_and_nontrivial_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ThetaDEC30_DeductiveSpine_Part2.lean
+'ThetaDEC30Part2.spin2_helicity_counts_D3_D4' does not depend on any axioms
+'ThetaDEC30Part2.spin2_two_helicities_iff_D4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaDEC30Part2.thetaTilde_transverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaDEC30Part2.thetaTilde_trace_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaDEC30Part2.thetaTilde_idempotent_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaDEC30Part2.P2Tilde_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaDEC30Part2.P2Tilde_transverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaDEC30Part2.P2Tilde_traceless' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaDEC30Part2.P2Tilde_full_trace_two_tt_modes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaDEC30Part2.P2Tilde_idempotent_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaDEC30Part2.fierz_pauli_lagrange_multiplier_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaDEC30Part2.wb3_invariance_forces_scalar_isotropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaDEC30Part2.wb3_permits_species_c00_splitting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaDEC30Part2.gcp_fixed_locus_iff_re_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaDEC30Part2.gcp_majorana_four_discrete_branches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaDEC30Part2.kerr_cavity_small_gain_no_uhp_pole' does not depend on any axioms
+Checking ThetaDEC30_DeductiveSpine_Part3.lean
+'ThetaDEC30Part3.gaussian_displacement_pointwise_cov_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThetaDEC30Part3.gaussian_displacement_entanglement_cov_sum_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThetaDEC30Part3.two_pow_eq_three_pow_iff_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaDEC30Part3.modelV_exact_gradient_implies_zero_curl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaDEC30Part3.modelV_vorticity_obstructs_scalar_vacuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaDEC30Part3.cayley_impedance_dissipation_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaDEC30Part3.cayley_passive_reflection_iff_re_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ThetaDEC30_DeductiveSpine_Part4.lean
+'ThetaDEC30Part4.quad_apex_excess_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaDEC30Part4.smooth_quadratic_apex_always_exceeds_unity_near_threshold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThetaDEC30Part4.lin_cusp_deficit_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaDEC30Part4.linear_kms_cusp_strictly_subunity_small_gain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThetaDEC30Part4.uv_clamped_loss_ir_exact_and_globally_bounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking ThetaDEC30_DeductiveSpine_Part5.lean
+'ThetaDEC30Part5.oblate_tolman_isotherm_iff_const_proper_distance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThetaDEC30Part5.tolman_planck_ratio_invariant_on_isotherm' does not depend on any axioms
+'ThetaDEC30Part5.nhek_subunity_implies_tcrit_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaDEC30Part5.nhek_linear_cusp_strict_loop_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaDEC30Part5.wkb_geometric_decay_subunity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaDEC30Part5.wkb_geometric_decay_monotone_step' depends on axioms: [propext]
+'ThetaDEC30Part5.coupled_3x3_mixing_preserves_subunity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaDEC30Part5.oblate_mixing_strictly_damps_peak_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaDEC30Part5.v3_1_positive_measure_forces_nonzero_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaDEC30Part5.v3_1_zero_moment_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ThetaDEC30_DeductiveSpine_Part6.lean
+'ThetaDEC30Part6.fk_identity_universal_freeze' does not depend on any axioms
+'ThetaDEC30Part6.nontrivial_evolution_requires_nonidentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaDEC30Part6.wb3_invariant_spatial_tensor_is_1d' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaDEC30Part6.iso_spatial_is_wb3_invariant' depends on axioms: [propext]
+'ThetaDEC30Part6.wb3_traceless_isotropic_c00_survival_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThetaDEC30Part6.species_liv_splitting_iff_spatial_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaDEC30Part6.discrete_exact_gradient_curl_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaDEC30Part6.constant_Q_preserves_vacuum_integrability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaDEC30Part6.nonconstant_Q_breaks_integrability_counterexample' does not depend on any axioms
+Checking ThetaDEC30_DeductiveSpine_Part7.lean
+'ThetaDEC30Part7.tt_spin2_dof_3d' does not depend on any axioms
+'ThetaDEC30Part7.tt_spin2_dof_2d' does not depend on any axioms
+'ThetaDEC30Part7.dirac_hda_first_class_dof_eq_two' does not depend on any axioms
+'ThetaDEC30Part7.lost_first_class_constraint_yields_extra_mode' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThetaDEC30Part7.barnes_rivers_completeness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaDEC30Part7.barnes_rivers_p2_idempotent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaDEC30Part7.barnes_rivers_p2_orthogonal' depends on axioms: [propext]
+'ThetaDEC30Part7.barnes_rivers_p2_is_transverse_traceless' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaDEC30Part7.fierz_pauli_ghost_free_tuning_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaDEC30Part7.ppn_light_deflection_gr_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ThetaDEC30_DeductiveSpine_Part8_IDEA001.lean
+'ThetaDEC30Part8.lemma_theta_insuf_exact_entropy_identity' does not depend on any axioms
+'ThetaDEC30Part8.lemma_theta_insuf_stabilizer_separation' does not depend on any axioms
+'ThetaDEC30Part8.sm_gauge_dim_eq_12' does not depend on any axioms
+'ThetaDEC30Part8.parabolic_p23_not_star_closed' depends on axioms: [propext]
+'ThetaDEC30Part8.modular_hamiltonian_zero_differential_nogo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaDEC30Part8.gns_central_u1_hypercharge_annihilated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaDEC30Part8.bare_c5_cubic_and_witten_anomalous' does not depend on any axioms
+'ThetaDEC30Part8.sm_one_generation_fivefold_anomaly_cancellation' does not depend on any axioms
+Checking ThetaDEC30_DeductiveSpine_Part9_NCG_KO6.lean
+'ThetaDEC30Part9.ko_dim_6_unique_signs' depends on axioms: [propext]
+'ThetaDEC30Part9.dirac_commutator_closed_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaDEC30Part9.dirac_oneform_vanishes_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaDEC30Part9.offdiagonal_dirac_escapes_q2_nogo' does not depend on any axioms
+'ThetaDEC30Part9.first_order_double_commutator_closed_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaDEC30Part9.first_order_condition_forces_sector_commutation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ThetaDEC30Part9.weinberg_witten_evasion_necessity' does not depend on any axioms
+Checking ThetaV3_CPParityAndSpin2.lean
+'ThetaV3CPAndPPN.cp_parity_minus_plus_zero_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaV3CPAndPPN.cp_parity_four_branch_hierarchy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaV3CPAndPPN.ppn_light_deflection_discrimination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaV3CPAndPPN.discrete_3d_lapse_exterior_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ThetaV3_CoreHardening.lean
+'ThetaV3Hardened.two_pow_ne_three_pow' depends on axioms: [propext]
+'ThetaV3Hardened.pow2_mul_pow3_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaV3Hardened.kerr_desitter_core_nec_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaV3Hardened.kerr_desitter_core_nec_strict_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaV3Hardened.kerr_general_core_factor_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaV3Hardened.uniform_shell_two_clock_no_redshift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaV3Hardened.j_reversal_balance_and_nonneg_mag' depends on axioms: [propext]
+Checking ZeroEqTheta/C16ExteriorLiftScaffold.lean
+'ZeroEqTheta.C16ExteriorLift.plucker_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZeroEqTheta.C16ExteriorLift.wedge2_collinear_zero' depends on axioms: [propext]
+Checking ZeroEqTheta/C32DiracDimensionNoGo.lean
+'ZeroEqTheta.C32DiracNoGo.c32_hermitian_split' does not depend on any axioms
+'ZeroEqTheta.C32DiracNoGo.trace_commutator_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZeroEqTheta.C32DiracNoGo.no_finite_dim_ccr' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ZeroEqTheta/C32Ko6SignObstruction.lean
+'ZeroEqTheta.C32Ko6Sign.ko6_unique_mod8' depends on axioms: [propext]
+'ZeroEqTheta.C32Ko6Sign.additive_lift_dirac_vanishes' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ZeroEqTheta/RelationalClockInvariant.lean
+'ZeroEqTheta.RelationalClock.ClockGauge.lt_iff' does not depend on any axioms
+'ZeroEqTheta.RelationalClock.relational_rate_gauge_invariant' does not depend on any axioms
+'ZeroEqTheta.RelationalClock.gauge_invariant_state_is_constant' does not depend on any axioms
+Checking ZeroEqTheta/Part17_UnimodularGlobalConstraintWitness.lean
+'ZeroEqTheta.Part17.vacuum_shift_invariance_of_stationarity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZeroEqTheta.Part17.trace_free_local_eom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZeroEqTheta.Part17.unconstrained_local_eom_fails_decoupling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZeroEqTheta.Part17.explicit_nontrivial_positive_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ZeroEqTheta/Part18_InteractingRelationalClockWitness.lean
+'ZeroEqTheta.Part18.interaction_breaks_clock_commutation' depends on axioms: [propext]
+'ZeroEqTheta.Part18.wdw_zero_constraint_witness' depends on axioms: [propext]
+'ZeroEqTheta.Part18.nontrivial_relational_evolution' depends on axioms: [propext]
+'ZeroEqTheta.Part18.uncoupled_g0_destroys_same_witness' depends on axioms: [propext]
+Checking ZeroEqTheta/Part19_NonAdditiveCliffordYukawaWitness.lean
+'ZeroEqTheta.Part19.dirac_nonzero_and_symmetric' depends on axioms: [propext]
+'ZeroEqTheta.Part19.strict_chirality_anticommutation' depends on axioms: [propext]
+'ZeroEqTheta.Part19.ko6_real_structure' depends on axioms: [propext]
+'ZeroEqTheta.Part19.nondegenerate_yukawa_mass_spectrum' depends on axioms: [propext]
+Checking ZeroEqTheta/Part20_JointUnimodularRelationalCoupling.lean
+'ZeroEqTheta.Part20.joint_vacuum_shift_invariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZeroEqTheta.Part20.joint_trace_free_and_interacting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZeroEqTheta.Part20.dec32_option1_master_positive_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ZeroEqTheta/Part21_FullDEC32TriAxisSynthesis.lean
+'ZeroEqTheta.Part21.dec32_full_tri_axis_positive_synthesis' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ZeroEqTheta/W4RepairabilityAndPatchGates.lean
+Checking ZeroEqTheta/W4AxisAPatchedEFTClosure.lean
+'ZeroEqTheta.W4AxisAClosure.bounded_thawing_vacuum_stable_cleared' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ZeroEqTheta.W4AxisAClosure.dynamical_minisuperspace_constraint_and_clock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ZeroEqTheta.W4AxisAClosure.raq_physical_norm_vs_kinematic_divergence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ZeroEqTheta.W4AxisAClosure.w4_axis_a_complete_patched_eft_closure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

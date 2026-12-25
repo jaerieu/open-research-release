@@ -1,0 +1,22 @@
+{
+  "qwen4_57b_full_qlora": {
+    "attempted": false
+  },
+  "qwen4_35b_a3b_real_shard1_zqfs": {
+    "tensors_roundtrip_verified": 6,
+    "tensors_quantized": 6,
+    "zqfs_bytes": 987136,
+    "total_params_quantized": 3145728,
+    "effective_bits_per_weight": 2.51
+  },
+  "telemetry": {
+    "nvidia_smi_median_ms": 47.09651,
+    "nvml_median_ms": 0.30545,
+    "telemetry_speedup_x": 154.19
+  },
+  "track3_zq5_mtp_vs_linear": {
+    "zq5_mtp_tokens_per_step": 3.73,
+    "linear_mtp_tokens_per_step": 2.007,
+    "token_acceptance_gain_x": 1.858
+  }
+}

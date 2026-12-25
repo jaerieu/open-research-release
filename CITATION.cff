@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Cite this release and the original works for each component. Include claim IDs and input hashes."
+title: "Open Research Release — Verification archives and counterexamples"
+type: software
+authors:
+  - family-names: Rieu
+    given-names: Jaehoon
+version: "1.0.0"
+repository-code: "https://github.com/jaerieu/open-research-release"
+url: "https://zerothquint.dev/"
+abstract: "Reproducible checks, bounded claims and documented failures. See the per-file rights map and AI assistance notice."

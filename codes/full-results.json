@@ -1,0 +1,207 @@
+{
+  "universe": 565722720,
+  "public_sha256": "5c1148e859a3784d6511cf9b6b207132092fe0191ca71e5beaea349761f06a9e",
+  "independent527": {
+    "sha256": "dab1be60427f84d6d9298e7e630854477b2f179df213e2089b18db4f9becf600",
+    "sorted_u32be_sha256": "fb8f23d83c8d5f1354ecf1c0ce7c8dda15a7503e17b944b1e054aea1020193e1",
+    "length": 32,
+    "weight": 15,
+    "size": 527,
+    "unordered_pairs": 138601,
+    "minimum_hamming_distance": 12,
+    "distance_histogram": {
+      "12": 42160,
+      "16": 71145,
+      "20": 25296
+    }
+  },
+  "independent527_hist": [
+    0,
+    7905,
+    155,
+    2790,
+    31930,
+    220751,
+    918840
+  ],
+  "public646H": {
+    "hist": [
+      0,
+      18,
+      210,
+      730,
+      1857,
+      3650,
+      6882
+    ],
+    "ge7": 565708727,
+    "outside_coset_le3": 58,
+    "difference_weights": {
+      "0": 1,
+      "6": 18,
+      "8": 465,
+      "10": 966,
+      "12": 10408,
+      "14": 7220,
+      "16": 27411,
+      "18": 7180,
+      "20": 10392,
+      "22": 986,
+      "24": 475,
+      "26": 14
+    },
+    "connected": {
+      "1": {
+        "connected_unions": 18,
+        "max_available": 1,
+        "oversubscribed": 0,
+        "gain": false,
+        "details": []
+      },
+      "2": {
+        "connected_unions": 210,
+        "max_available": 2,
+        "oversubscribed": 0,
+        "gain": false,
+        "details": []
+      },
+      "3": {
+        "connected_unions": 910,
+        "max_available": 3,
+        "oversubscribed": 0,
+        "gain": false,
+        "details": []
+      },
+      "4": {
+        "connected_unions": 3908,
+        "max_available": 4,
+        "oversubscribed": 0,
+        "gain": false,
+        "details": []
+      },
+      "5": {
+        "connected_unions": 19008,
+        "max_available": 6,
+        "oversubscribed": 1,
+        "gain": false,
+        "details": [
+          {
+            "blocker_rows": [
+              81,
+              96,
+              113,
+              266,
+              321
+            ],
+            "available": 6,
+            "compatible": 4
+          }
+        ]
+      },
+      "6": {
+        "connected_unions": 106746,
+        "max_available": 16,
+        "oversubscribed": 8,
+        "gain": false,
+        "details": [
+          {
+            "blocker_rows": [
+              10,
+              123,
+              149,
+              296,
+              387,
+              464
+            ],
+            "available": 16,
+            "compatible": 1
+          },
+          {
+            "blocker_rows": [
+              40,
+              289,
+              447,
+              506,
+              547,
+              567
+            ],
+            "available": 16,
+            "compatible": 1
+          },
+          {
+            "blocker_rows": [
+              67,
+              81,
+              96,
+              113,
+              266,
+              321
+            ],
+            "available": 7,
+            "compatible": 5
+          },
+          {
+            "blocker_rows": [
+              81,
+              96,
+              113,
+              171,
+              266,
+              321
+            ],
+            "available": 7,
+            "compatible": 5
+          },
+          {
+            "blocker_rows": [
+              81,
+              96,
+              113,
+              266,
+              298,
+              321
+            ],
+            "available": 7,
+            "compatible": 4
+          },
+          {
+            "blocker_rows": [
+              81,
+              96,
+              113,
+              266,
+              313,
+              321
+            ],
+            "available": 7,
+            "compatible": 5
+          },
+          {
+            "blocker_rows": [
+              81,
+              96,
+              113,
+              266,
+              321,
+              505
+            ],
+            "available": 7,
+            "compatible": 5
+          },
+          {
+            "blocker_rows": [
+              117,
+              119,
+              128,
+              276,
+              441,
+              612
+            ],
+            "available": 8,
+            "compatible": 1
+          }
+        ]
+      }
+    }
+  }
+}

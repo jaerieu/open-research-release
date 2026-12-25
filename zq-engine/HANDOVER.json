@@ -1,0 +1,71 @@
+{
+  "schema": "1.0",
+  "project": "zq-engine",
+  "environment": {
+    "date_AEST": "2026-12-26",
+    "system": "Linux x86_64, AMD Ryzen 5 3500U",
+    "python": "3.14.4",
+    "packages": {
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "mpmath": "1.3.0",
+      "pytest": "9.2.0"
+    },
+    "gcc": "15.2.0",
+    "lean": [
+      "4.36.0",
+      "4.37.1"
+    ],
+    "openssl": "3.5.5",
+    "blas_threads": 1,
+    "note": "Local replay targets. Original device runs differ. See each README."
+  },
+  "experiment": {
+    "id": "zq-engine-audit",
+    "scope": "Entry command exercises one subset. Use README for full reproduction. Outputs from private archives are summaries only.",
+    "entry": "python3 check.py",
+    "inputs_code_and_results": [
+      {
+        "path": "zq-engine/README.md",
+        "sha256": "d2c6ed885e10c83d4d2d6f116d0fceefd1c09a6223a23535950cfce7d5c3310f"
+      },
+      {
+        "path": "zq-engine/check.py",
+        "sha256": "edf6b6cd3f0f8b31ab7f158c8a18cf7896ba562358ab076dadb85f9b73954d5a"
+      },
+      {
+        "path": "zq-engine/qpu.csv",
+        "sha256": "37e03facd23834c2e2b363ead633a3e0040c81a7826ece4581722459e394731a"
+      },
+      {
+        "path": "zq-engine/results.json",
+        "sha256": "0a07752de2bcb5a4327016d15954ae73c93caca14d6e43f5a440c6b8f2ade2a0"
+      },
+      {
+        "path": "zq-engine/testbed.csv",
+        "sha256": "6739eec2c15137749b112e94256ab2a5a1ddd17976c86ec7e0b21531e0206309"
+      },
+      {
+        "path": "zq-engine/timings.json",
+        "sha256": "5b60ad10eba965c68e452458b099e1f7bd8abfc1258a908dd42bc59db34e88ff"
+      }
+    ]
+  },
+  "claims": [
+    "ZQ-01",
+    "ZQ-02",
+    "ZQ-03",
+    "ZQ-04",
+    "ZQ-05",
+    "ZQ-06"
+  ],
+  "unresolved": [
+    "ZQ-04",
+    "ZQ-05"
+  ],
+  "counterexamples": [
+    "ZQ-02"
+  ],
+  "release_tag": "v1.0.0",
+  "repository": "https://github.com/jaerieu/open-research-release"
+}

@@ -1,0 +1,23 @@
+name: Public offline verification
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Check and replay
+        shell: bash
+        run: |
+          set -euo pipefail
+          sha256sum -c --quiet SHA256SUMS.txt
+          python3 -B verify.py --quick
+          test -z "$(git status --porcelain --untracked-files=all)"

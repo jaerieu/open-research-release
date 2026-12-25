@@ -1,0 +1,59 @@
+{
+  "schema": "1.0",
+  "project": "theta-ai",
+  "environment": {
+    "date_AEST": "2026-12-26",
+    "system": "Linux x86_64, AMD Ryzen 5 3500U",
+    "python": "3.14.4",
+    "packages": {
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "mpmath": "1.3.0",
+      "pytest": "9.2.0"
+    },
+    "gcc": "15.2.0",
+    "lean": [
+      "4.36.0",
+      "4.37.1"
+    ],
+    "openssl": "3.5.5",
+    "blas_threads": 1,
+    "note": "Local replay targets. Original device runs differ. See each README."
+  },
+  "experiment": {
+    "id": "theta-ai-audit",
+    "scope": "Entry command exercises one subset. Use README for full reproduction. Outputs from private archives are summaries only.",
+    "entry": "python3 check.py",
+    "inputs_code_and_results": [
+      {
+        "path": "theta-ai/README.md",
+        "sha256": "fc8b88e1495dea717fe8b8ac1648b9abaa4c03d6454f44ce45001076a85c84fd"
+      },
+      {
+        "path": "theta-ai/check.py",
+        "sha256": "6d8e47b0f8937b1955fc9419e2bb8383179d26d043606f6250dcdce4ba9c6b7d"
+      },
+      {
+        "path": "theta-ai/metrics.json",
+        "sha256": "c2c28f4c0e5bfcd2d65252750aa782adeb077211056346396f5a4e225d148969"
+      },
+      {
+        "path": "theta-ai/results.json",
+        "sha256": "af667ac472f61ec199c5c7a4367b2449aad31457c58542dabb9ef067024736f2"
+      }
+    ]
+  },
+  "claims": [
+    "TAI-01",
+    "TAI-02",
+    "TAI-03"
+  ],
+  "unresolved": [
+    "TAI-03"
+  ],
+  "counterexamples": [
+    "TAI-02"
+  ],
+  "release_tag": "v1.0.0",
+  "repository": "https://github.com/jaerieu/open-research-release"
+}

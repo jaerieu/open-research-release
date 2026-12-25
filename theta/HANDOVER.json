@@ -1,0 +1,538 @@
+{
+  "schema": "1.0",
+  "project": "theta",
+  "environment": {
+    "date_AEST": "2026-12-26",
+    "system": "Linux x86_64, AMD Ryzen 5 3500U",
+    "python": "3.14.4",
+    "packages": {
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "mpmath": "1.3.0",
+      "pytest": "9.2.0"
+    },
+    "gcc": "15.2.0",
+    "lean": [
+      "4.36.0",
+      "4.37.1"
+    ],
+    "openssl": "3.5.5",
+    "blas_threads": 1,
+    "note": "Local replay targets. Original device runs differ. See each README."
+  },
+  "experiment": {
+    "id": "theta-audit",
+    "scope": "Entry command exercises one subset. Use README for full reproduction. Outputs from private archives are summaries only.",
+    "entry": "cd v292 && PYTHONPATH=src python3 -B -m pytest -p no:cacheprovider",
+    "inputs_code_and_results": [
+      {
+        "path": "theta/README.md",
+        "sha256": "0247dfeb66b91095a5a761e9fb94ff08052f64adbbb436f2143f1085104460c7"
+      },
+      {
+        "path": "theta/lean/ThetaDEC30_DeductiveSpine_Part1.lean",
+        "sha256": "1e54cb92cdc8117665f0ba026ebd9b73ec3e987b4311d8683ca0b8d52647bcc8"
+      },
+      {
+        "path": "theta/lean/ThetaDEC30_DeductiveSpine_Part10_T1_NoGo_And_Assets.lean",
+        "sha256": "9eba2461d21d697a81c714225a8ae288633c8a346fb854debc3eee34d4f89abb"
+      },
+      {
+        "path": "theta/lean/ThetaDEC30_DeductiveSpine_Part11_W3_Gates.lean",
+        "sha256": "cd0cdecf321efdf1801015a913a961bd3678717216f7560f8755870b242d888b"
+      },
+      {
+        "path": "theta/lean/ThetaDEC30_DeductiveSpine_Part12_KillTestAndCommercialBridge.lean",
+        "sha256": "978a5285557e2315ddc1783afdb115cee97d727501f96d9a1a7ce8f352253c22"
+      },
+      {
+        "path": "theta/lean/ThetaDEC30_DeductiveSpine_Part13_AQ13RegisterQuotientAndKulischCarry.lean",
+        "sha256": "2c4323fa6b3226b91cba2c9c98a090bc63a2c0a2d08c91b74fdae1c2c34fdc17"
+      },
+      {
+        "path": "theta/lean/ThetaDEC30_DeductiveSpine_Part15_ExteriorLiftAndLorentzNoGo.lean",
+        "sha256": "860a2aed0a71d0b48140b0231e82e42260e8c708c83045e1ca5d634ee64fc3ca"
+      },
+      {
+        "path": "theta/lean/ThetaDEC30_DeductiveSpine_Part16_IsometricFKGlobalConjugacy.lean",
+        "sha256": "1ce49327ab061ecfa609fc17c40c0a13bdc643fdde8555bb85e34832925887ba"
+      },
+      {
+        "path": "theta/lean/ThetaDEC30_DeductiveSpine_Part2.lean",
+        "sha256": "358afddee65a3c6ea96d88dde843728550ee97e09c50cba7edba79757d8ab7ad"
+      },
+      {
+        "path": "theta/lean/ThetaDEC30_DeductiveSpine_Part3.lean",
+        "sha256": "8d6bc7bd2b3814d7915a13bfa72f32380de10f6eab7b0c6f9dbe067337ad1814"
+      },
+      {
+        "path": "theta/lean/ThetaDEC30_DeductiveSpine_Part4.lean",
+        "sha256": "0ab94d5e8e12acb9ce9d338c9a2b5afa46a4574d54951f0d89d095a7411a09ca"
+      },
+      {
+        "path": "theta/lean/ThetaDEC30_DeductiveSpine_Part5.lean",
+        "sha256": "a47c03832ea2b633d65b63d3e17f7bce54e52dc60dc09b6ee9d10020a1cf649b"
+      },
+      {
+        "path": "theta/lean/ThetaDEC30_DeductiveSpine_Part6.lean",
+        "sha256": "6c1bf2d78721bf0943a646e92d4aedd410cc87cac3dd5a6e7282a4805b5520ce"
+      },
+      {
+        "path": "theta/lean/ThetaDEC30_DeductiveSpine_Part7.lean",
+        "sha256": "74361a4b2ad51465c2e1fdbca5f0ba4ed66d9b8c4fc59eda27023f73084f5453"
+      },
+      {
+        "path": "theta/lean/ThetaDEC30_DeductiveSpine_Part8_IDEA001.lean",
+        "sha256": "db2f520d19bc7208da62c94dfdd8eeb6dcfd16423f0fde7a58d1dbbcaa8a9de7"
+      },
+      {
+        "path": "theta/lean/ThetaDEC30_DeductiveSpine_Part9_NCG_KO6.lean",
+        "sha256": "688230e8757fb3e68c9d4400e9e2053148ce86f7849e34fefc3e173f44487a58"
+      },
+      {
+        "path": "theta/lean/ThetaV3_CPParityAndSpin2.lean",
+        "sha256": "0409950906e7e557554668a105dfe49ae81898223205e29dc1b56eb0f55eba50"
+      },
+      {
+        "path": "theta/lean/ThetaV3_CoreHardening.lean",
+        "sha256": "fa626a25170e3395e5e143d2f83ef26f83ddfe5c04c8fb859ef6fd6c7bf6cb46"
+      },
+      {
+        "path": "theta/lean/ZeroEqTheta/C16ExteriorLiftScaffold.lean",
+        "sha256": "7dda47640f8169e024e3b97f53c51b910e158b45d79f02b2e9881ea2074eb799"
+      },
+      {
+        "path": "theta/lean/ZeroEqTheta/C32DiracDimensionNoGo.lean",
+        "sha256": "23443e5b5d9fce7047fd91e7bd54d2d846f591cd0116bf697d088e4d605d4869"
+      },
+      {
+        "path": "theta/lean/ZeroEqTheta/C32Ko6SignObstruction.lean",
+        "sha256": "03b200d32373b715e590f50e5a0d8b124faddd01f8d72ffa02d276db142fd6a1"
+      },
+      {
+        "path": "theta/lean/ZeroEqTheta/Part17_UnimodularGlobalConstraintWitness.lean",
+        "sha256": "2deed0f8782314d6eb54cb1735e25c28cb05f683d7652971948fc6a24014aeb6"
+      },
+      {
+        "path": "theta/lean/ZeroEqTheta/Part18_InteractingRelationalClockWitness.lean",
+        "sha256": "bdeaf65ee8129569244879e2650016a7bf0ae083aba13a6dc9959dc8bf5566d4"
+      },
+      {
+        "path": "theta/lean/ZeroEqTheta/Part19_NonAdditiveCliffordYukawaWitness.lean",
+        "sha256": "afbd46fd9cbfac5d26e2bac6411938f687baf67ffe7710fabefab12da1b43fb7"
+      },
+      {
+        "path": "theta/lean/ZeroEqTheta/Part20_JointUnimodularRelationalCoupling.lean",
+        "sha256": "96bcb86eee5012dfd438296b41c2b19bf68519dd814dd4429d560c7745e02766"
+      },
+      {
+        "path": "theta/lean/ZeroEqTheta/Part21_FullDEC32TriAxisSynthesis.lean",
+        "sha256": "37e0550998551399259b985c19007ee1a51e7ab6b5f8899eab51cdeff0d1d3a5"
+      },
+      {
+        "path": "theta/lean/ZeroEqTheta/RelationalClockInvariant.lean",
+        "sha256": "7a72057328baca678c3a417d3d7a68470dc18ebddbac010cbe8fafc0fee035d5"
+      },
+      {
+        "path": "theta/lean/ZeroEqTheta/W4AxisAPatchedEFTClosure.lean",
+        "sha256": "4c97eb96c0156e8f7f58855bde5f14c721e2ecae95f913d6b6ef82e149b7bc9f"
+      },
+      {
+        "path": "theta/lean/ZeroEqTheta/W4RepairabilityAndPatchGates.lean",
+        "sha256": "12dee1a990168369e4e3b64a0d23371a235821f122c629c13dbfcd75ada99a91"
+      },
+      {
+        "path": "theta/lean/check.sh",
+        "sha256": "191133c1f69e98283108938224aa899db606a0053931a6665ef3e1c5ecb877ee"
+      },
+      {
+        "path": "theta/lean/verification.txt",
+        "sha256": "f8e115a5dc89a6f7a92017b181b02a38134ff5438d1d561ceb2ff21a745c10ac"
+      },
+      {
+        "path": "theta/public-tests.txt",
+        "sha256": "29361a0ce3bb985b42741c068f8bf6365609db2cfecffe5bf820953859639a86"
+      },
+      {
+        "path": "theta/v292/LICENSE",
+        "sha256": "77b2be28f091f5037f12eaca7a1650a34dc44259113667c39b309e04dd78f755"
+      },
+      {
+        "path": "theta/v292/LICENSE-DOCS",
+        "sha256": "231717df93ef647c19be9c6954f7c2fe45ca4d3d242aa8d2028106b653d51b19"
+      },
+      {
+        "path": "theta/v292/lean_audit/PhyslibImports.lean",
+        "sha256": "20ee5e8905e1f646eff9e82c9629e5a717c1c216d36c69580f9ee8a822740ea5"
+      },
+      {
+        "path": "theta/v292/lean_audit/ProbeNegations.lean",
+        "sha256": "0d248fc644f0f17aa1619a14ba14994f5ba293a14a0a2ea249907bdf5f903732"
+      },
+      {
+        "path": "theta/v292/lean_audit/README.md",
+        "sha256": "6a515b7d7707ea74c096171fe4a513ab0f5e75092495a3694b11c18c88c65360"
+      },
+      {
+        "path": "theta/v292/lean_audit/mathlib-imports.txt",
+        "sha256": "90d414fff057f1df7e21fe885bd796bb5318476c5d8167179d6a15eda6c84bf0"
+      },
+      {
+        "path": "theta/v292/lean_audit/physlib-build.txt",
+        "sha256": "5cd8c8436eeef63bc36e3bbd9839acc0192d511b9c58641abfd8d0c20d8a1892"
+      },
+      {
+        "path": "theta/v292/lean_audit/physlib-imports.txt",
+        "sha256": "f3ab4846492a6ff2ba5e4f0b0e593ffc3efd4ea93b5a5fdb99cf0421f31cfd4b"
+      },
+      {
+        "path": "theta/v292/lean_audit/physlib-source-build.txt",
+        "sha256": "beb13c39d204d8563eb3bb59dd6ed51ca045c6e8094d86b54e02821dc866168c"
+      },
+      {
+        "path": "theta/v292/lean_audit/physlib.json",
+        "sha256": "647b81c862da9f6637ae8667d602a0c777925b1ecf915ff92a768590ed22f20f"
+      },
+      {
+        "path": "theta/v292/lean_audit/probe-negations.txt",
+        "sha256": "f80e01d4aadd113a86ea53c9a3fa032389070cc3890c26ef9d4e0201959d9350"
+      },
+      {
+        "path": "theta/v292/lean_audit/theta-build.txt",
+        "sha256": "8e69e680558a7ccc2692ff7aeba6f9ed6d0e6fc93e58d37e75631296cc9759b0"
+      },
+      {
+        "path": "theta/v292/lean_audit/theta.json",
+        "sha256": "755a8bdf178160e660baf2e164dea62944a92b818b85313965497500c8758065"
+      },
+      {
+        "path": "theta/v292/lean_audit/verification.txt",
+        "sha256": "05d56e5a11f4e5f44bb89df22d0fc82d5227c0e8b8cc6d4ccbb73d29258cdb10"
+      },
+      {
+        "path": "theta/v292/lean_audit/verify.py",
+        "sha256": "7c3a8464592a41372987eb958281169d91f28132254c4e85e4b731e98b8d6526"
+      },
+      {
+        "path": "theta/v292/lean_verify/ThetaV3/CoreTier1.lean",
+        "sha256": "fca9a99308ef727e0fbe00278b37facd31bf67153aa704ec388be6b812c879cf"
+      },
+      {
+        "path": "theta/v292/lean_verify/ThetaV3/CoreTier2Calculus.lean",
+        "sha256": "514c0ccecce64d1fe3ec3a55ab0ea385ce03f76a80fb8d91b51489c8e1ae6fc5"
+      },
+      {
+        "path": "theta/v292/lean_verify/ThetaV3/CosmoAndScreening.lean",
+        "sha256": "d73baaebba063090bd1ed9e3a760633ca22f286703bcecf611f5e68c5907f51c"
+      },
+      {
+        "path": "theta/v292/lean_verify/ThetaV3/CurvedGravityAndAction.lean",
+        "sha256": "14e58ff2e6e0526bd6b7460ca148a9f95e064a539e195d74885bb62754734397"
+      },
+      {
+        "path": "theta/v292/lean_verify/ThetaV3/DeformedSemiring.lean",
+        "sha256": "1e523487ecdf39a27eb8a20342569051e8ff1c817c576dab5329d31fe25627e5"
+      },
+      {
+        "path": "theta/v292/lean_verify/ThetaV3/FailureRegimes.lean",
+        "sha256": "c2a5b680cb941cd361ed3effa8b9878609c23db51a02b8030a661003dcb3868d"
+      },
+      {
+        "path": "theta/v292/lean_verify/ThetaV3/FlavorAndAnomaly.lean",
+        "sha256": "b6c78403ff9ee852e261bc6143c0003c3fb16769a92b26d101a905033a1e699a"
+      },
+      {
+        "path": "theta/v292/lean_verify/ThetaV3/GaugeMetroAndSpectral.lean",
+        "sha256": "e8e815ee99223cbe2566528f6676b417bbbffac9fd7e039c7c9542cdabb4fda2"
+      },
+      {
+        "path": "theta/v292/lean_verify/ThetaV3/HorizonPerturbationBridge.lean",
+        "sha256": "39f9d5f5c5950b5870c897e4f9663c676f3f74e8264790ea645b7b51f58d1c38"
+      },
+      {
+        "path": "theta/v292/lean_verify/ThetaV3/MasterBridge.lean",
+        "sha256": "fc5bd3a5a2021550d5e7f373ae95580ace57873711e43832c413af6245645c41"
+      },
+      {
+        "path": "theta/v292/lean_verify/ThetaV3/ModelVDynamics.lean",
+        "sha256": "b20357f51a3e12462e5911ad86966024865272f67f681e2bfbc71e262e55fb93"
+      },
+      {
+        "path": "theta/v292/lean_verify/ThetaV3/NonVacuityAudit.lean",
+        "sha256": "f75b280c48fb13e9e5f5337f9beb57d56408fbf06f556a464ca0465a3ecc87c0"
+      },
+      {
+        "path": "theta/v292/lean_verify/ThetaV3/PrimeGaugeKoide.lean",
+        "sha256": "b12c7301757858e34489c1306d72ba326fc1df067d96f81441f2e34f05fc4468"
+      },
+      {
+        "path": "theta/v292/lean_verify/ThetaV3/QuantumFoundations.lean",
+        "sha256": "836251f669bd07d2989429d1e3cb32b2f37e27278d713ea4d104e03e0bda55ac"
+      },
+      {
+        "path": "theta/v292/lean_verify/ThetaV3/SpectralModularBridge.lean",
+        "sha256": "3bb67b56ecc57b66b6721d63ccd219b87b3b8b0c5d19c0ecd19590b4d31a08ff"
+      },
+      {
+        "path": "theta/v292/lean_verify/ThetaV3.lean",
+        "sha256": "c54615f2bf53bd4e6ced5759e48f12564eef25f1dea22bad1eaf81494da6a80a"
+      },
+      {
+        "path": "theta/v292/lean_verify/check_probes.py",
+        "sha256": "36c66e9c7bb4803ec30ab41c43a851b35ada3ea26721297b856c8a3087e065fa"
+      },
+      {
+        "path": "theta/v292/lean_verify/lake-manifest.json",
+        "sha256": "b40dc59286fb970a09bc8336de5804c7ef05327193ee6d0d293680035cd4c6fd"
+      },
+      {
+        "path": "theta/v292/lean_verify/lakefile.toml",
+        "sha256": "f71e690514522652af0d2e55002f78367a568c58d42691149c35ed55e20cde81"
+      },
+      {
+        "path": "theta/v292/lean_verify/lean-toolchain",
+        "sha256": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a"
+      },
+      {
+        "path": "theta/v292/lean_verify/probes.json",
+        "sha256": "fcf36e0a1c4cf80aa2c893dcf55e462a20f31ddd68d97757303a96ff693aae03"
+      },
+      {
+        "path": "theta/v292/lean_verify/verify_compiler_rejects_false.sh",
+        "sha256": "4b964daa6a8448b26f4127f405d1b520f3ca7ddeb22768f3d83a7cd3d486ed17"
+      },
+      {
+        "path": "theta/v292/pyproject.toml",
+        "sha256": "b78838e2f88d562592fa83809454568eb03a9359530cbea150b63497beeea108"
+      },
+      {
+        "path": "theta/v292/requirements-tested.txt",
+        "sha256": "155da2989f7582fa9e79464d080b5c3f3477738649d13647c95689a264204d8c"
+      },
+      {
+        "path": "theta/v292/scripts/check_main_pc_stage3_env.py",
+        "sha256": "5fda54c588b813202bd4d2e39b8c0a680abba919093028edae9ac47d48ed5779"
+      },
+      {
+        "path": "theta/v292/src/zero_eq_theta/__init__.py",
+        "sha256": "b6a39a3388b1c8844800d2d678cb17175dd7b1190da9915b8853e1ac48fcbcb1"
+      },
+      {
+        "path": "theta/v292/src/zero_eq_theta/audit/__init__.py",
+        "sha256": "270d34d45d83446bbf7cd1610b481b1ca941722b45987892d7a16eb0ab409193"
+      },
+      {
+        "path": "theta/v292/src/zero_eq_theta/audit/full_spectrum_matrix.py",
+        "sha256": "6cf77fc886ecc9170f080c7f6569a5f28c6b01bb84f03e562820326a6a2a0bb4"
+      },
+      {
+        "path": "theta/v292/src/zero_eq_theta/core/__init__.py",
+        "sha256": "dbaf7d6660dcae1de7136bfd8f049e7bbae3c313690b55cd8310c3de6eee932f"
+      },
+      {
+        "path": "theta/v292/src/zero_eq_theta/core/algebra.py",
+        "sha256": "8fce14b1719ccc794c6f18e1106b13c7945b8e981d5dc7fd66bcd3c338f8c3f5"
+      },
+      {
+        "path": "theta/v292/src/zero_eq_theta/core/axioms.py",
+        "sha256": "adcd4bf83868304897600232f45c7e3396ddd566d122491b489f715c3cd1d1b2"
+      },
+      {
+        "path": "theta/v292/src/zero_eq_theta/core/deductive_theorems.py",
+        "sha256": "4bc69104a683c53b54902a6f257f29b25632a6fbd827f942279a0b684eeacbb7"
+      },
+      {
+        "path": "theta/v292/src/zero_eq_theta/core/primes.py",
+        "sha256": "cdb3aaa5691172e1b4602233bb836279e5587cd777a34ac3bb4da7a082099ccc"
+      },
+      {
+        "path": "theta/v292/src/zero_eq_theta/core/units.py",
+        "sha256": "fdc1fe78a652e4a5de0b61d0a93d8ac55d194d02043f2eae94365576562a4664"
+      },
+      {
+        "path": "theta/v292/src/zero_eq_theta/exploratory/__init__.py",
+        "sha256": "de8d573024509fe1960c7c4eaad45563292ed53c53460cd9393051b8bb9acc27"
+      },
+      {
+        "path": "theta/v292/src/zero_eq_theta/exploratory/extensions.py",
+        "sha256": "86b5fdf3fc8ac168b685677f2d0279faedaf8c9dd4cbf769c6657414cc6ea51b"
+      },
+      {
+        "path": "theta/v292/src/zero_eq_theta/local/__init__.py",
+        "sha256": "cea6e84777d148de0dc7892ae73f7561a6a4331275ae32b8674b859a69d42f5d"
+      },
+      {
+        "path": "theta/v292/src/zero_eq_theta/local/nuclear_clock.py",
+        "sha256": "a96c054884b200d30658da850f6795fca6f19b25c1612b99c6017b0b37ce3025"
+      },
+      {
+        "path": "theta/v292/src/zero_eq_theta/local/screening_bvp.py",
+        "sha256": "450bfc1ff490007f5fbcb7f95c44c165677c94f736a14b86e857ab7f5d5d8d01"
+      },
+      {
+        "path": "theta/v292/src/zero_eq_theta/macro/__init__.py",
+        "sha256": "bf0d889d6d858ecf4fddab89442a2f2a2175d2a71423cf919c2ce8114c1de973"
+      },
+      {
+        "path": "theta/v292/src/zero_eq_theta/macro/cosmo_model_v.py",
+        "sha256": "a6428595cc4405ebf5fa2338c5552446dda286a692e9ea9f5ffa34a9a689f327"
+      },
+      {
+        "path": "theta/v292/src/zero_eq_theta/macro/desi_confrontation.py",
+        "sha256": "ffd9c6cee33989ac51300f29a2df7f70b35db68f210a9fb7c2658956e4c7cb9f"
+      },
+      {
+        "path": "theta/v292/src/zero_eq_theta/macro/master_action.py",
+        "sha256": "94ba5d7fa55cb4513650cbee20e01bb188ea732b7ddea602aa52a117eee46020"
+      },
+      {
+        "path": "theta/v292/src/zero_eq_theta/macro/pilot_mcmc.py",
+        "sha256": "af373e122cffa0862bd7a7df31c61b7e1b9ed94ff4dbb9df91c722e51e2b309a"
+      },
+      {
+        "path": "theta/v292/src/zero_eq_theta/micro/__init__.py",
+        "sha256": "0f0f0f4e24e33b883141bd56cf2e71a270f394903c197cbb78c9c861810fc5a7"
+      },
+      {
+        "path": "theta/v292/src/zero_eq_theta/micro/open_quantum.py",
+        "sha256": "d828fc74d1811b9b3ed443f6bc23e871fc76f4bf5600de6ab66a1aea75bcd53c"
+      },
+      {
+        "path": "theta/v292/src/zero_eq_theta/micro/quantum_grand_challenges.py",
+        "sha256": "030dd8c695c99c9ba638c812a4295a1eee8f441d18ad4038dbe99db06016d255"
+      },
+      {
+        "path": "theta/v292/src/zero_eq_theta/particles/__init__.py",
+        "sha256": "868b3011c29f7740936a9a4552c1bb378829a611dcc338f8f78e18a5074a6ff6"
+      },
+      {
+        "path": "theta/v292/src/zero_eq_theta/particles/gauge_couplings.py",
+        "sha256": "b3e5d0fdc8c62706a69f56bca348092fe231e66e25914e74e0bf314a37361a75"
+      },
+      {
+        "path": "theta/v292/src/zero_eq_theta/particles/yukawa_matrix.py",
+        "sha256": "312bb133d995ba08ffdefb152c7ffc57efb00a744a25ed25010388dda3b8f8c9"
+      },
+      {
+        "path": "theta/v292/test.txt",
+        "sha256": "07e1811014bb50375583d9558b0aa7082cbf5b304783c518eccedd6d52d969d0"
+      },
+      {
+        "path": "theta/v292/tests/test_phase1_action.py",
+        "sha256": "953ec909a416f30d1baad4a3ff6c544de945866edb32088c009a08007b4c852b"
+      },
+      {
+        "path": "theta/v292/tests/test_phase1_core.py",
+        "sha256": "f97b0fc338896bafcf89f0a53999534a71bc798735482e0dbaa0dee23ef2fd31"
+      },
+      {
+        "path": "theta/v292/tests/test_phase1_cosmology.py",
+        "sha256": "db028e2441ffe1febc693b2223c70f226498d975ecf9dd66667dbff480050ccc"
+      },
+      {
+        "path": "theta/v292/tests/test_phase2_screening.py",
+        "sha256": "09ad4a512623dda9d1cc43e02aa57103119946c638e63b6890aee481da75634c"
+      },
+      {
+        "path": "theta/v292/tests/test_phase3_gauge.py",
+        "sha256": "84520fa57ef810c350916cb160e260dd781bf0bd94bc01673e6da80975d920da"
+      },
+      {
+        "path": "theta/v292/tests/test_phase3_quantum.py",
+        "sha256": "1e9062a4202f2b634a495867bcfd7e9ccde0cf8944320426809e77153a50484b"
+      },
+      {
+        "path": "theta/v292/tests/test_phase4_exploratory.py",
+        "sha256": "48d58f4a8476ecc9bed605da326a6330c85ccf89479010f0b7723e902d198bd2"
+      },
+      {
+        "path": "theta/v292/tests/test_v282_precision_and_deduction.py",
+        "sha256": "52101ce2683a35d6720c1f86fd0e15c44a405d7d494dfaea2c42e65d70015a30"
+      },
+      {
+        "path": "theta/v292/tests/test_v290_full_spectrum_and_quantum.py",
+        "sha256": "5fd370dbaa93787d9d7bef2dd14edbfc80f10356d8200381d8f2a0875b691bd6"
+      },
+      {
+        "path": "theta/v292/tests/test_v292_deductive_hardening.py",
+        "sha256": "34d534bbc2a9dfd615ad4b16e066047a21fd8d5c06443dfa6bdf0546cac47f96"
+      },
+      {
+        "path": "theta/w4/CERT_W4_AXIS_A_PATCHED_COSMOLOGY.json",
+        "sha256": "b16131bfaa8947f1d9a769033cf5cdebbe56eefda7ea0a639aeca4b43e027acd"
+      },
+      {
+        "path": "theta/w4/CERT_W4_COLAB_STAGE3_EMCEE_CONVERGED_20261221.json",
+        "sha256": "eff358e29fbeb4a0c04b7c7162b6f2f91ffa8d4ccfd228dffd70296412a0a22c"
+      },
+      {
+        "path": "theta/w4/bao.py",
+        "sha256": "4e0ec8f8638739a1194a12faf32a2ce54b4e92ba8fb54c741dd1d134c5948cf6"
+      },
+      {
+        "path": "theta/w4/closure.json",
+        "sha256": "b06e0a30eedc0864f1215ed691eb405cdf740a6210cc65089ac734f8124a42d2"
+      },
+      {
+        "path": "theta/w4/closure.py",
+        "sha256": "6cf3129ec87a96ff90b4c5c0083c752cd1dbb2408fe7fb381e6e11616826a9ed"
+      },
+      {
+        "path": "theta/w4/control.json",
+        "sha256": "f3c1dc3fce786dee652670238061f0da144e19cf7d0e5e84d0d69588a6daefca"
+      },
+      {
+        "path": "theta/w4/control.py",
+        "sha256": "fd6ddf16c57beb39488e295131866cf620208c186567e2659cfa93507ba92b0a"
+      },
+      {
+        "path": "theta/w4/profile.json",
+        "sha256": "2d04640f33a39a15bdf8df8d338aa258c0a927fff3e35ea421a4ade52760988a"
+      },
+      {
+        "path": "theta/w4/profile_bao.py",
+        "sha256": "24bac159cbf71816470c57d421ce42ddcff9ea8eb2b8c93bbe019151c6d5c972"
+      },
+      {
+        "path": "theta/w4/replay.json",
+        "sha256": "be81a705a058265a61c360e2af99f045ba178f011512e908f8cf2e95c2e35a67"
+      },
+      {
+        "path": "theta/w4/replay.py",
+        "sha256": "6fc1051ce828f1e137785d7bbe68fcd30f38d033d9970c39b7e6ede9ff624d3f"
+      },
+      {
+        "path": "theta/w4/sound.json",
+        "sha256": "f50f62dd615003fe042e289e39661ed7eee606f8fa8543cb54d70110319fb0ee"
+      },
+      {
+        "path": "theta/w4/sound.py",
+        "sha256": "e553a313707c6b5ec3a75c7bf8e90d2432dd7b6205f19d25df7b3a6721845f62"
+      }
+    ]
+  },
+  "claims": [
+    "TH-01",
+    "TH-02",
+    "TH-03",
+    "TH-04",
+    "TH-05",
+    "TH-06",
+    "TH-07",
+    "TH-08",
+    "TH-09",
+    "TH-10",
+    "TH-11",
+    "TH-12"
+  ],
+  "unresolved": [
+    "TH-03",
+    "TH-07"
+  ],
+  "counterexamples": [
+    "TH-06",
+    "TH-09"
+  ],
+  "release_tag": "v1.0.0",
+  "repository": "https://github.com/jaerieu/open-research-release"
+}

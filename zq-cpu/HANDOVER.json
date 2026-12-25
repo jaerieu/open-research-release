@@ -1,0 +1,102 @@
+{
+  "schema": "1.0",
+  "project": "zq-cpu",
+  "environment": {
+    "date_AEST": "2026-12-26",
+    "system": "Linux x86_64, AMD Ryzen 5 3500U",
+    "python": "3.14.4",
+    "packages": {
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "mpmath": "1.3.0",
+      "pytest": "9.2.0"
+    },
+    "gcc": "15.2.0",
+    "lean": [
+      "4.36.0",
+      "4.37.1"
+    ],
+    "openssl": "3.5.5",
+    "blas_threads": 1,
+    "note": "Local replay targets. Original device runs differ. See each README."
+  },
+  "experiment": {
+    "id": "zq-cpu-audit",
+    "scope": "Entry command exercises one subset. Use README for full reproduction. Outputs from private archives are summaries only.",
+    "entry": "sh test.sh",
+    "inputs_code_and_results": [
+      {
+        "path": "zq-cpu/ARM_NEON_KERNEL_DRAFT.c",
+        "sha256": "0efa0e47ede3445cd9e0a3581838ace5077b4878609696d64bbad94119906ae3"
+      },
+      {
+        "path": "zq-cpu/GGML_TYPE_Q3_ZQ_FINAL_CLEAN.patch",
+        "sha256": "804f1ba0b6eb3ee969235d0a5edfe5f0f665f289e4c94674a44673588f0989f1"
+      },
+      {
+        "path": "zq-cpu/LICENSE-ggml",
+        "sha256": "94f29bbed6a22c35b992c5c6ebf0e7c92f13b836b90f36f461c9cf2f0f1d010d"
+      },
+      {
+        "path": "zq-cpu/README.md",
+        "sha256": "20647ea86be9341d946e5cecd13921ae229c3d6d9c27dedda55f092e1bf7ed7a"
+      },
+      {
+        "path": "zq-cpu/bench.txt",
+        "sha256": "1b123a482086281471ec0a1bbe01b3f29f5973568a7bc4cd6e71af8ad4eac58f"
+      },
+      {
+        "path": "zq-cpu/bench_llama3_8b_layer.c",
+        "sha256": "b3a2269294485bac5d9353d67c396f466d84d9e25c2a9cdeb8bc4f364a98ba4d"
+      },
+      {
+        "path": "zq-cpu/compare.py",
+        "sha256": "a28ebc540613d151f2a09543ffb317160e90202416264dac137de82603a1e496"
+      },
+      {
+        "path": "zq-cpu/differential.py",
+        "sha256": "1ee0b06b41f55adb454a49e3a9b482005c634fc1de1c6549671a0e33874242ff"
+      },
+      {
+        "path": "zq-cpu/differential.txt",
+        "sha256": "a981f94055d9752712c5e9739b1441f5c407a364080d66eb67eb7807bbf04b4b"
+      },
+      {
+        "path": "zq-cpu/io.json",
+        "sha256": "32fb17cbae50c34a7e96a98735b01980db1d686a351a290b620c4b87931e50ce"
+      },
+      {
+        "path": "zq-cpu/test.sh",
+        "sha256": "77c25971dd6d05b1a4cdaa254d252bca2ad8004155380194efc296083bc82dab"
+      },
+      {
+        "path": "zq-cpu/test_zqt3_io.c",
+        "sha256": "2db0c668b81e304d44974a172cd70e43e8185f80cff9d8b99278052e5aef2bc6"
+      },
+      {
+        "path": "zq-cpu/zq_tmac_q3.c",
+        "sha256": "7eb79094ac8e151b0634355224efebf7b3ebfe3a32e53c08ec2e2320ac78e10f"
+      },
+      {
+        "path": "zq-cpu/zq_tmac_q3.h",
+        "sha256": "c88d80afa4f6699d10af4d5b63e9f00f612d03cd6c2ba82e9d9d5979cb919627"
+      }
+    ]
+  },
+  "claims": [
+    "CPU-01",
+    "CPU-02",
+    "CPU-03",
+    "CPU-04",
+    "CPU-05"
+  ],
+  "unresolved": [
+    "CPU-05"
+  ],
+  "counterexamples": [
+    "CPU-01",
+    "CPU-04"
+  ],
+  "release_tag": "v1.0.0",
+  "repository": "https://github.com/jaerieu/open-research-release"
+}

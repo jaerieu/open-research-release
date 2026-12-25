@@ -1,0 +1,470 @@
+{
+  "schema_version": "1.0.0",
+  "release_tag": "v1.0.0",
+  "portal": "https://zerothquint.dev/",
+  "gyeol_portal": "https://gyeol.link/",
+  "repository": "https://github.com/jaerieu/open-research-release",
+  "projects": [
+    {
+      "id": "zq-engine",
+      "title": "ZerothQuint · ZQ6T",
+      "field": "양자 회로",
+      "version": "v1.0.0",
+      "question": "구조가 있는 회로에서 어떤 비용이 실제로 줄어드는가?",
+      "method": "d차원 소자 n개의 상태공간은 dⁿ이다. 개별 이진 레지스터는 n⌈log₂d⌉ 비트, 로그 차원은 n log₂d다. 밀집 상태는 복소 진폭 dⁿ개가 필요하다. Clifford 표, 분기 압축, MPS의 비용은 각각 연산 집합, 살아남은 분기 수, 분할별 결합 차원에 좌우된다.",
+      "handover": "zq-engine/HANDOVER.json",
+      "readme": "zq-engine/README.md",
+      "claims": [
+        "ZQ-01",
+        "ZQ-02",
+        "ZQ-03",
+        "ZQ-04",
+        "ZQ-05",
+        "ZQ-06"
+      ],
+      "status_counts": {
+        "VERIFIED": 3,
+        "REFUTED": 1,
+        "UNVERIFIED": 1,
+        "PARTIALLY_VERIFIED": 1
+      },
+      "related": [
+        "ccz",
+        "pixel",
+        "zq-cpu"
+      ],
+      "links": [
+        "https://github.com/jaerieu/open-research-release/tree/v1.0.0/zq-engine",
+        "https://zerothquint.dev/",
+        "https://github.com/jaerieu/open-research-release/releases/tag/v1.0.0"
+      ]
+    },
+    {
+      "id": "ccz",
+      "title": "Qutrit CCZ",
+      "field": "최적 제어",
+      "version": "v1.0.0",
+      "question": "세 개 3준위 소자의 조건부 위상이 구동 오차에 얼마나 민감한가?",
+      "method": "소자별 네 준위를 두고 전체 64차원 중 계산 부분공간의 27열을 전파한다. 목표와의 정규화 대각 내적 절댓값 제곱 및 계산공간 밖 평균 유출을 측정한다. 전 행렬 지수와 Hermitian 고유분해를 대조했다.",
+      "handover": "ccz/HANDOVER.json",
+      "readme": "ccz/README.md",
+      "claims": [
+        "CCZ-01",
+        "CCZ-02",
+        "CCZ-03"
+      ],
+      "status_counts": {
+        "REPRODUCED": 1,
+        "REFUTED": 1,
+        "UNVERIFIED": 1
+      },
+      "related": [
+        "zq-engine",
+        "colab"
+      ],
+      "links": [
+        "https://github.com/jaerieu/open-research-release/tree/v1.0.0/ccz",
+        "https://zerothquint.dev/",
+        "https://github.com/jaerieu/open-research-release/releases/tag/v1.0.0"
+      ]
+    },
+    {
+      "id": "zq-cpu",
+      "title": "ZQ-TMAC · Q3_ZQ",
+      "field": "저비트 연산",
+      "version": "v1.0.0",
+      "question": "파일 저장 비용과 실제 계산 처리량을 함께 줄일 수 있는가?",
+      "method": "SDK의 가중치당 비트와 ggml 블록의 모든 필드를 포함한 비트는 다르다. ggml 블록은 114바이트 × 8 / 256이다. FP16 반올림 올림수가 지수에 전파돼야 한다.",
+      "handover": "zq-cpu/HANDOVER.json",
+      "readme": "zq-cpu/README.md",
+      "claims": [
+        "CPU-01",
+        "CPU-02",
+        "CPU-03",
+        "CPU-04",
+        "CPU-05"
+      ],
+      "status_counts": {
+        "REFUTED": 2,
+        "VERIFIED": 2,
+        "UNVERIFIED": 1
+      },
+      "related": [
+        "qvm",
+        "heri"
+      ],
+      "links": [
+        "https://github.com/jaerieu/open-research-release/tree/v1.0.0/zq-cpu",
+        "https://zerothquint.dev/",
+        "https://github.com/jaerieu/open-research-release/releases/tag/v1.0.0"
+      ]
+    },
+    {
+      "id": "defensive",
+      "title": "PQC / Qudit Margin · CryptographyTube-Safe-Local",
+      "field": "보존·방어",
+      "version": "v1.0.0",
+      "question": "보관본의 무결성과 표준 공급자의 정상 동작을 구분할 수 있는가?",
+      "method": "SHA-256은 보존본 대조, ZIP CRC는 읽기 오류 확인에 쓴다. 표준 공급자의 일회용 키로 캡슐화와 역캡슐화를 수행하고 공유값만 비교한다.",
+      "handover": "defensive/HANDOVER.json",
+      "readme": "defensive/README.md",
+      "claims": [
+        "DEF-01",
+        "DEF-02",
+        "DEF-03",
+        "DEF-04",
+        "DEF-05"
+      ],
+      "status_counts": {
+        "VERIFIED": 3,
+        "PARTIALLY_VERIFIED": 1,
+        "UNVERIFIED": 1
+      },
+      "related": [
+        "avs"
+      ],
+      "links": [
+        "https://github.com/jaerieu/open-research-release/tree/v1.0.0/defensive",
+        "https://zerothquint.dev/",
+        "https://github.com/jaerieu/open-research-release/releases/tag/v1.0.0"
+      ]
+    },
+    {
+      "id": "theta",
+      "title": "0 = Θ · Zero = Theta",
+      "field": "수리물리",
+      "version": "v1.0.0",
+      "question": "유한 수학 구조에서 어떤 물리적 결론까지 따라오는가?",
+      "method": "형식 명제의 가정, 시뮬레이션 방정식, 데이터에 맞춘 매개변수와 관측 예측을 서로 다른 층으로 관리한다. 아래 계보와 반례를 먼저 확인한다.",
+      "handover": "theta/HANDOVER.json",
+      "readme": "theta/README.md",
+      "claims": [
+        "TH-01",
+        "TH-02",
+        "TH-03",
+        "TH-04",
+        "TH-05",
+        "TH-06",
+        "TH-07",
+        "TH-08",
+        "TH-09",
+        "TH-10",
+        "TH-11",
+        "TH-12"
+      ],
+      "status_counts": {
+        "VERIFIED": 4,
+        "FORMALLY_PROVEN": 2,
+        "UNVERIFIED": 1,
+        "REPRODUCED": 1,
+        "REFUTED": 2,
+        "HYPOTHESIS": 1,
+        "DEPRECATED": 1
+      },
+      "related": [
+        "colab",
+        "pixel",
+        "theta-ai"
+      ],
+      "links": [
+        "https://github.com/jaerieu/open-research-release/tree/v1.0.0/theta",
+        "https://zerothquint.dev/",
+        "https://github.com/jaerieu/open-research-release/releases/tag/v1.0.0"
+      ]
+    },
+    {
+      "id": "colab",
+      "title": "Θ · Colab",
+      "field": "양자 정보",
+      "version": "v1.0.0",
+      "question": "유한 크기의 엔트로피 일치가 동역학과 대칭성 중 어디에서 비롯되는가?",
+      "method": "부분계의 그람 행렬과 반사 보존량으로 상호정보와 엔트로피 상한을 교차 검산한다.",
+      "handover": "colab/HANDOVER.json",
+      "readme": "colab/README.md",
+      "claims": [
+        "COL-01",
+        "COL-02",
+        "COL-03",
+        "COL-04",
+        "COL-05",
+        "COL-06",
+        "COL-07",
+        "COL-08"
+      ],
+      "status_counts": {
+        "VERIFIED": 4,
+        "REPRODUCED": 2,
+        "PARTIALLY_VERIFIED": 1,
+        "REFUTED": 1
+      },
+      "related": [
+        "theta",
+        "ccz"
+      ],
+      "links": [
+        "https://github.com/jaerieu/open-research-release/tree/v1.0.0/colab",
+        "https://zerothquint.dev/",
+        "https://github.com/jaerieu/open-research-release/releases/tag/v1.0.0"
+      ]
+    },
+    {
+      "id": "pixel",
+      "title": "Qudit Pixel · ζ",
+      "field": "수치수학",
+      "version": "v1.0.0",
+      "question": "위상 소거의 위치는 차원과 탐색 창에 어떻게 의존하는가?",
+      "method": "w=ζ(s)일 때 1+w+…+w^(d−1)은 w≠1에서 (1−w^d)/(1−w)다. 소거는 비자명 d차 단위근 조건이다. ζ(s)=0이면 합은 1이고 정규화한 0번 확률은 1/d다.",
+      "handover": "pixel/HANDOVER.json",
+      "readme": "pixel/README.md",
+      "claims": [
+        "PIX-01",
+        "PIX-02",
+        "PIX-03",
+        "PIX-04",
+        "PIX-05"
+      ],
+      "status_counts": {
+        "VERIFIED": 3,
+        "REFUTED": 1,
+        "UNVERIFIED": 1
+      },
+      "related": [
+        "theta",
+        "zq-engine"
+      ],
+      "links": [
+        "https://github.com/jaerieu/open-research-release/tree/v1.0.0/pixel",
+        "https://zerothquint.dev/",
+        "https://github.com/jaerieu/open-research-release/releases/tag/v1.0.0"
+      ]
+    },
+    {
+      "id": "codes",
+      "title": "A(32,12,15) · A321215",
+      "field": "부호이론",
+      "version": "v1.0.0",
+      "question": "고정 중량 부호의 하한과 정해진 한 번의 교환 가능 범위를 어디까지 인증할 수 있는가?",
+      "method": "해밍거리 12는 두 지지집합 교집합이 최대 9라는 조건과 같다. 상한, 특정 구성, 허용 교환 수의 양화 범위를 분리한다.",
+      "handover": "codes/HANDOVER.json",
+      "readme": "codes/README.md",
+      "claims": [
+        "CWC-01",
+        "CWC-02",
+        "CWC-03",
+        "CWC-04",
+        "CWC-05",
+        "CWC-06",
+        "CWC-07",
+        "CWC-08",
+        "CWC-09",
+        "CWC-10",
+        "CWC-11",
+        "CWC-12"
+      ],
+      "status_counts": {
+        "REPRODUCED": 3,
+        "VERIFIED": 5,
+        "UNVERIFIED": 3,
+        "REFUTED": 1
+      },
+      "related": [
+        "avs"
+      ],
+      "links": [
+        "https://github.com/jaerieu/open-research-release/tree/v1.0.0/codes",
+        "https://zerothquint.dev/",
+        "https://github.com/jaerieu/open-research-release/releases/tag/v1.0.0"
+      ]
+    },
+    {
+      "id": "gyeol-web",
+      "title": "Gyeol · 결론과 결심",
+      "field": "추론 검증",
+      "version": "v1.0.0",
+      "question": "전제가 바뀌었을 때 종속된 답만 수정할 수 있는가?",
+      "method": "결론은 명제와 수정 내역을 덧붙이고 의존 그래프를 따라 수량을 다시 계산한다. 결심은 불확실한 답의 보류를 실험한다. 정답률 개선과 보류로 선택한 집단의 오류 농축은 구별해야 한다.",
+      "handover": "gyeol-web/HANDOVER.json",
+      "readme": "gyeol-web/README.md",
+      "claims": [
+        "GYC-01",
+        "GYC-02",
+        "GYC-03",
+        "GYC-04",
+        "GYW-01",
+        "GYW-02",
+        "GYW-03",
+        "GYW-04",
+        "GYW-05",
+        "GYW-06"
+      ],
+      "status_counts": {
+        "VERIFIED": 6,
+        "PARTIALLY_VERIFIED": 2,
+        "UNVERIFIED": 1,
+        "REFUTED": 1
+      },
+      "related": [
+        "epistemics",
+        "avs"
+      ],
+      "links": [
+        "https://github.com/jaerieu/open-research-release/tree/v1.0.0/gyeol-web",
+        "https://zerothquint.dev/",
+        "https://gyeol.link/"
+      ]
+    },
+    {
+      "id": "epistemics",
+      "title": "Apart Epistemics · E13",
+      "field": "추론 검증",
+      "version": "v1.0.0",
+      "question": "표현 형식과 모델 사이 상호작용이 긴 의존 사슬을 바꾸는가?",
+      "method": "24개 셀의 완료 건수와 저장 채점 지표 L을 대조했다. 완료와 정산은 다르며 각 셀에서 10건을 정산했다.",
+      "handover": "epistemics/HANDOVER.json",
+      "readme": "epistemics/README.md",
+      "claims": [
+        "EPI-01",
+        "EPI-02"
+      ],
+      "status_counts": {
+        "VERIFIED": 1,
+        "UNVERIFIED": 1
+      },
+      "related": [
+        "gyeol-web"
+      ],
+      "links": [
+        "https://github.com/jaerieu/open-research-release/tree/v1.0.0/epistemics",
+        "https://zerothquint.dev/",
+        "https://gyeol.link/"
+      ]
+    },
+    {
+      "id": "avs",
+      "title": "AVS · Axi",
+      "field": "연구 자동화",
+      "version": "v1.0.0",
+      "question": "중단된 연구를 이관할 때 배정 오류를 줄일 수 있는가?",
+      "method": "잔여율과 작업 적합도에서 낮은 잔여율 패널티를 빼는 규칙을 경계값에서 시험한다.",
+      "handover": "avs/HANDOVER.json",
+      "readme": "avs/README.md",
+      "claims": [
+        "AVS-01",
+        "AVS-02",
+        "AVS-03",
+        "AVS-04",
+        "AVS-05",
+        "AVS-06",
+        "AVS-07",
+        "AVS-08",
+        "AVS-09",
+        "AVS-10"
+      ],
+      "status_counts": {
+        "VERIFIED": 6,
+        "REPRODUCED": 2,
+        "UNVERIFIED": 2
+      },
+      "related": [
+        "gyeol-web",
+        "heri",
+        "qvm"
+      ],
+      "links": [
+        "https://github.com/jaerieu/open-research-release/tree/v1.0.0/avs",
+        "https://zerothquint.dev/",
+        "https://github.com/jaerieu/open-research-release/releases/tag/v1.0.0"
+      ]
+    },
+    {
+      "id": "heri",
+      "title": "HERI · AETHER-4",
+      "field": "엣지 AI",
+      "version": "v1.0.0",
+      "question": "센서에서 직접 처리하면 무선 전송과 추론 비용이 줄어드는가?",
+      "method": "시간 간격과 전송량을 분리하고 정수층의 축척을 FP32 기준에 대조한다.",
+      "handover": "heri/HANDOVER.json",
+      "readme": "heri/README.md",
+      "claims": [
+        "HERI-01",
+        "HERI-02",
+        "HERI-03",
+        "HERI-04",
+        "HERI-05",
+        "HERI-06"
+      ],
+      "status_counts": {
+        "VERIFIED": 2,
+        "PARTIALLY_VERIFIED": 2,
+        "REFUTED": 1,
+        "UNVERIFIED": 1
+      },
+      "related": [
+        "zq-cpu",
+        "avs"
+      ],
+      "links": [
+        "https://github.com/jaerieu/open-research-release/tree/v1.0.0/heri",
+        "https://zerothquint.dev/",
+        "https://github.com/jaerieu/open-research-release/releases/tag/v1.0.0"
+      ]
+    },
+    {
+      "id": "qvm",
+      "title": "VQ5 · QVM · VisualFSQ",
+      "field": "로컬 AI",
+      "version": "v1.0.0",
+      "question": "5진 표현의 압축 비용과 생성 효율을 따로 측정할 수 있는가?",
+      "method": "5³=125이므로 3개의 5진 기호만으로 임의의 바이트 256가지를 가역 표현할 수 없다. 보조 정보와 패딩을 포함해 전체 바이트 수를 가중치 수로 나눈다.",
+      "handover": "qvm/HANDOVER.json",
+      "readme": "qvm/README.md",
+      "claims": [
+        "QVM-01",
+        "QVM-02",
+        "QVM-03"
+      ],
+      "status_counts": {
+        "PARTIALLY_VERIFIED": 1,
+        "REFUTED": 2
+      },
+      "related": [
+        "zq-cpu",
+        "theta-ai"
+      ],
+      "links": [
+        "https://github.com/jaerieu/open-research-release/tree/v1.0.0/qvm",
+        "https://zerothquint.dev/",
+        "https://github.com/jaerieu/open-research-release/releases/tag/v1.0.0"
+      ]
+    },
+    {
+      "id": "theta-ai",
+      "title": "Θ-AI · SemigroupCell",
+      "field": "과학 기계학습",
+      "version": "v1.0.0",
+      "question": "반군 구조가 장기 예측의 누적 오차를 줄이는가?",
+      "method": "시드 42, 137, 2026의 대응 차이에 대해 가능한 부호 반전 8가지를 열거한다. 양측 통계량은 절대 합이다.",
+      "handover": "theta-ai/HANDOVER.json",
+      "readme": "theta-ai/README.md",
+      "claims": [
+        "TAI-01",
+        "TAI-02",
+        "TAI-03"
+      ],
+      "status_counts": {
+        "VERIFIED": 1,
+        "REFUTED": 1,
+        "UNVERIFIED": 1
+      },
+      "related": [
+        "theta",
+        "qvm"
+      ],
+      "links": [
+        "https://github.com/jaerieu/open-research-release/tree/v1.0.0/theta-ai",
+        "https://zerothquint.dev/",
+        "https://github.com/jaerieu/open-research-release/releases/tag/v1.0.0"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "verdict": {
+    "WIN": 80,
+    "PARETO_TRADEOFF": 23,
+    "LOSS (EXTERNAL_FASTER)": 9
+  },
+  "matched": 62,
+  "faster_exec": 34,
+  "faster_total": 29,
+  "faster_total_from_speed_wins": 22,
+  "reported_wins_with_speed": 31,
+  "no_comparator": {
+    "WIN": 47
+  },
+  "precision_cases": [
+    "e6_d2_mirror_L1000",
+    "e6_d2_mirror_L5000",
+    "e6_d2_mirror_L10000"
+  ],
+  "failed": [
+    [
+      "e1_qv_29q",
+      "TIMEOUT_120S"
+    ],
+    [
+      "e1_qv_30q",
+      "ERROR"
+    ],
+    [
+      "e1_qaoa_30q",
+      "ERROR"
+    ]
+  ],
+  "clifford_50000": {
+    "id": "e2_d2_clifford_50000q",
+    "verdict": "WIN",
+    "exec_ratio": 38.944229500497606,
+    "total_ratio": 2.6056103664587904
+  },
+  "qpu": {
+    "means": [
+      0.8843396666666666,
+      0.9218615333333333,
+      0.9331237333333333
+    ],
+    "B>A": 15,
+    "C>A": 15,
+    "C>B": 14,
+    "r": 0.6898046686121251,
+    "rmse": 0.19319457091411468
+  },
+  "testbed": {
+    "rows": 425,
+    "backends": 11,
+    "status": {
+      "OOM_CEILING": 36,
+      "VRAM_CEILING": 18,
+      "TIMEOUT": 38,
+      "OK": 198,
+      "NON_CLIFFORD_REJECT": 24,
+      "LOCAL_HOST_RAM_CEILING": 1,
+      "NOT_APPLICABLE": 4,
+      "MPS_BOND_COLLAPSE": 8,
+      "DECOHERENCE_NOISE_FLOOR": 98
+    }
+  }
+}

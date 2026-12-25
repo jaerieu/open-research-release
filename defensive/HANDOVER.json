@@ -1,0 +1,56 @@
+{
+  "schema": "1.0",
+  "project": "defensive",
+  "environment": {
+    "date_AEST": "2026-12-26",
+    "system": "Linux x86_64, AMD Ryzen 5 3500U",
+    "python": "3.14.4",
+    "packages": {
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "mpmath": "1.3.0",
+      "pytest": "9.2.0"
+    },
+    "gcc": "15.2.0",
+    "lean": [
+      "4.36.0",
+      "4.37.1"
+    ],
+    "openssl": "3.5.5",
+    "blas_threads": 1,
+    "note": "Local replay targets. Original device runs differ. See each README."
+  },
+  "experiment": {
+    "id": "defensive-audit",
+    "scope": "Entry command exercises one subset. Use README for full reproduction. Outputs from private archives are summaries only.",
+    "entry": "python3 roundtrip.py",
+    "inputs_code_and_results": [
+      {
+        "path": "defensive/README.md",
+        "sha256": "f0b8548373d8dade5b2cdd9e014ac8aed049d93bb4319f46971cd460b7dd8545"
+      },
+      {
+        "path": "defensive/roundtrip.json",
+        "sha256": "ea9dcee83a1a1fe83290ae3cfee3d12ca16946d531f3182610b33a8fb3fea244"
+      },
+      {
+        "path": "defensive/roundtrip.py",
+        "sha256": "90f20bd85c1158678634974fca68877d49b07db5a82bb287898215873b34a994"
+      }
+    ]
+  },
+  "claims": [
+    "DEF-01",
+    "DEF-02",
+    "DEF-03",
+    "DEF-04",
+    "DEF-05"
+  ],
+  "unresolved": [
+    "DEF-02",
+    "DEF-05"
+  ],
+  "counterexamples": [],
+  "release_tag": "v1.0.0",
+  "repository": "https://github.com/jaerieu/open-research-release"
+}

@@ -1,0 +1,108 @@
+{
+  "certificate_id": "CERT_W4_COLAB_STAGE3_EMCEE_CONVERGED_20261221",
+  "runtime_sec": 63.14,
+  "camb_rd_calibration": {
+    "camb_version": "2.0.5",
+    "rd_fid_Mpc": 147.2244,
+    "off_fiducial_err_pct": 0.0122
+  },
+  "lcdm_map": {
+    "params": [
+      0.685023,
+      0.022511,
+      0.119731
+    ],
+    "metrics": {
+      "chi2": 24.3668,
+      "r_d_Mpc": 147.0108,
+      "S8": 0.81306,
+      "D0": 0.7720822833461493,
+      "vel_bias_max_pct": 0.0
+    }
+  },
+  "w4_free_map": {
+    "params": [
+      0.68481,
+      0.022507,
+      0.11977,
+      0.218992,
+      0.0
+    ],
+    "metrics": {
+      "chi2": 23.123,
+      "r_d_Mpc": 147.006,
+      "S8": 0.79357,
+      "D0": 0.7532483910904407,
+      "vel_bias_max_pct": 8.2673
+    },
+    "delta_chi2": -1.2438
+  },
+  "w4_vel_bias_lt_1pct_map": {
+    "params": [
+      0.683272,
+      0.022525,
+      0.119555,
+      0.027274,
+      0.012908
+    ],
+    "metrics": {
+      "chi2": 24.4528,
+      "r_d_Mpc": 147.043,
+      "S8": 0.81125,
+      "D0": 0.7688359410232746,
+      "vel_bias_max_pct": 1.0
+    },
+    "delta_chi2": 0.086
+  },
+  "emcee_converged": {
+    "walkers": 24,
+    "post_burn_samples": 28800,
+    "mean_acceptance": 0.482,
+    "param_names": [
+      "h",
+      "om_b_h2",
+      "om_c_h2",
+      "gamma_drag0",
+      "w0_dev_nonphantom"
+    ],
+    "r_hat": [
+      1.01002,
+      1.0036,
+      1.0032,
+      1.00536,
+      1.00657
+    ],
+    "max_r_hat": 1.01002,
+    "r_hat_pass_lt_1p01": false,
+    "ess": [
+      521.8,
+      678.4,
+      605.6,
+      528.9,
+      446.1
+    ],
+    "min_ess": 446.1,
+    "ess_pass_gt_400": true,
+    "posterior_mean": [
+      0.67938,
+      0.02254,
+      0.11951,
+      0.22163,
+      0.03459
+    ],
+    "posterior_std": [
+      0.00586,
+      0.00013,
+      0.00095,
+      0.1107,
+      0.02774
+    ],
+    "posterior_95_upper": [
+      0.68809,
+      0.02275,
+      0.12104,
+      0.38309,
+      0.08937
+    ]
+  }
+}

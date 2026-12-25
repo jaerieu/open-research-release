@@ -1,0 +1,1 @@
+PASS 612 exact single-block comparisons (260 scalar-packed, 96 extremes, 256 one-hot)

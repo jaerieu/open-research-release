@@ -1,0 +1,27 @@
+{
+  "cpu_throughput_summaries": "consistent",
+  "legacy_tinyml_ratios": "consistent",
+  "one_event_scenario_payload_reduction_percent": {
+    "100Hz_16B": 99.5833,
+    "100Hz_6B": 98.8889,
+    "400Hz_16B": 99.8958
+  },
+  "rates": {
+    "mobile": {
+      "n": 1471,
+      "rate_hz": 394.3262368,
+      "timestamp_jitter_ms": 0.00401817
+    },
+    "wearable_A": {
+      "n": 398,
+      "rate_hz": 99.4206669,
+      "timestamp_jitter_ms": 0.01838442
+    },
+    "wearable_B": {
+      "n": 398,
+      "rate_hz": 99.4404262,
+      "timestamp_jitter_ms": 0.0186974
+    }
+  },
+  "rows": 2267
+}

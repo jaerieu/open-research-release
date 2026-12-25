@@ -1,0 +1,114 @@
+{
+  "schema": "1.0",
+  "project": "codes",
+  "environment": {
+    "date_AEST": "2026-12-26",
+    "system": "Linux x86_64, AMD Ryzen 5 3500U",
+    "python": "3.14.4",
+    "packages": {
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "mpmath": "1.3.0",
+      "pytest": "9.2.0"
+    },
+    "gcc": "15.2.0",
+    "lean": [
+      "4.36.0",
+      "4.37.1"
+    ],
+    "openssl": "3.5.5",
+    "blas_threads": 1,
+    "note": "Local replay targets. Original device runs differ. See each README."
+  },
+  "experiment": {
+    "id": "codes-audit",
+    "scope": "Entry command exercises one subset. Use README for full reproduction. Outputs from private archives are summaries only.",
+    "entry": "python3 -B -m unittest -v test_codes test_full",
+    "inputs_code_and_results": [
+      {
+        "path": "codes/README.md",
+        "sha256": "c3948fdb44b7cd4365b294e89659373b1e57fd6fb1c616d37958a78b2f7d1662"
+      },
+      {
+        "path": "codes/audit.py",
+        "sha256": "9a0687be8450bc17f36b113fd4ad3a761850649111cd57f5ce1c12f2e99c1e94"
+      },
+      {
+        "path": "codes/full-results.json",
+        "sha256": "22ced02b62492b6e295ca080155efa2edcdb8a090dc1aabea841c5e65173ce91"
+      },
+      {
+        "path": "codes/full.py",
+        "sha256": "19b53fbab90fb409a7eda185f4dcb4c5b2bdf7119d02bb247262310f05a9c807"
+      },
+      {
+        "path": "codes/neighborhood.py",
+        "sha256": "c075c6b7bb9bd9a7c3f4949088f434d436cb2ddbe54db95e2c96f2fdce4613e0"
+      },
+      {
+        "path": "codes/results.json",
+        "sha256": "814586f668904a67fce3c176c0f4aa5a3d460cd3b2c3cd1dbec99cc23820063b"
+      },
+      {
+        "path": "codes/scan.cpp",
+        "sha256": "dfeea37df2e37b330ff7f0b149311279052adcbc8afe2ff42e1c35080f530695"
+      },
+      {
+        "path": "codes/seed527.py",
+        "sha256": "2eb8b1a99ed69f344bff775191820c9bda58b01426cc5c5863b7dc1f84bd6a1a"
+      },
+      {
+        "path": "codes/sources.json",
+        "sha256": "5bebdda915b78cc33951dfcc9b507607810138633870b1927c9b09c5ca26e20d"
+      },
+      {
+        "path": "codes/structure.json",
+        "sha256": "fb2f5f0bb7495bb0cde0fc8c06360b4850865ddc74146bbd642fc9728cb6bbfe"
+      },
+      {
+        "path": "codes/structure.py",
+        "sha256": "c309d8da5906bcbadba005f738d10427755efab7b6530d8e203cef06b57f028d"
+      },
+      {
+        "path": "codes/test_codes.py",
+        "sha256": "e58fdac0ef73c8eafac5ee8fa8b9b142b9a79037abb36fa102e487372c59a9e8"
+      },
+      {
+        "path": "codes/test_full.py",
+        "sha256": "362962df0c00695069233332270a48f39b801293a0b1988b06cc8aec231965cf"
+      },
+      {
+        "path": "codes/upper.py",
+        "sha256": "43f532f9399be118f40e9e1b03f043159daecf194f40775a1729d93fb9a3ef85"
+      },
+      {
+        "path": "codes/verify.py",
+        "sha256": "28ca273d54b8c6d2f008f0629e1b5a7adfbf9ac063505d35cdc7fee9379d01cd"
+      }
+    ]
+  },
+  "claims": [
+    "CWC-01",
+    "CWC-02",
+    "CWC-03",
+    "CWC-04",
+    "CWC-05",
+    "CWC-06",
+    "CWC-07",
+    "CWC-08",
+    "CWC-09",
+    "CWC-10",
+    "CWC-11",
+    "CWC-12"
+  ],
+  "unresolved": [
+    "CWC-06",
+    "CWC-10",
+    "CWC-11"
+  ],
+  "counterexamples": [
+    "CWC-12"
+  ],
+  "release_tag": "v1.0.0",
+  "repository": "https://github.com/jaerieu/open-research-release"
+}

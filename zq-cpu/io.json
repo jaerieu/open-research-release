@@ -1,0 +1,1 @@
+{"zqt3_serialization_test": "PASS", "file_bytes": 426008, "expected_bytes": 426008, "exact_bpe_payload": 3.2500, "fp16_reload_cos": 0.99999997, "rel_l2_diff": 0.000225, "crc32_tamper_rejected": true}

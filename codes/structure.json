@@ -1,0 +1,30 @@
+{
+  "public646H": {
+    "code_size": 646,
+    "vertices": 25888,
+    "all_pairs": 335081328,
+    "short_differences": {
+      "6": 18,
+      "8": 465,
+      "10": 966
+    },
+    "conflicts_by_weight": {
+      "6": 106132,
+      "8": 2863080,
+      "10": 4807732
+    },
+    "conflicts": 7776944
+  },
+  "rm25_plus_e0": {
+    "code_size": 527,
+    "vertices": 18259,
+    "all_pairs": 166686411,
+    "short_differences": {
+      "8": 620
+    },
+    "conflicts_by_weight": {
+      "8": 2662590
+    },
+    "conflicts": 2662590
+  }
+}

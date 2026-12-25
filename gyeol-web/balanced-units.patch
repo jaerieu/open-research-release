@@ -1,0 +1,17 @@
+--- a/gyeol_bench/oracle.py
++++ b/gyeol_bench/oracle.py
+@@ -557 +557 @@
+-            unit = ("M_USD", "g", "km", "L")[idx % 4]
++            unit = ("M_USD", "g", "km", "L")[(idx // 8) % 4]
+@@ -568 +568 @@
+-            unit, target_id = ("g", "km", "M_USD", "L")[idx % 4], "d3"
++            unit, target_id = ("g", "km", "M_USD", "L")[(idx // 8) % 4], "d3"
+@@ -581 +581 @@
+-            u_sm, u_lg, u_rt, lo2, hi2, lo1, hi1, rlo, rhi = scale_specs[idx % 4]
++            u_sm, u_lg, u_rt, lo2, hi2, lo1, hi1, rlo, rhi = scale_specs[(idx // 8) % 4]
+@@ -591 +591 @@
+-            expected_unit = u_sm if (idx // 8) % 2 else u_lg
++            expected_unit = u_sm if (idx // 32) % 2 else u_lg
+@@ -593 +593 @@
+-            unit, indep_u = (("M_USD", "g"), ("g", "km"), ("km", "L"), ("L", "M_USD"))[idx % 4]
++            unit, indep_u = (("M_USD", "g"), ("g", "km"), ("km", "L"), ("L", "M_USD"))[(idx // 8) % 4]

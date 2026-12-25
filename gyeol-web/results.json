@@ -1,0 +1,125 @@
+{
+  "design": {
+    "gain_40_pairs_tested": 381,
+    "p396": 0.04987919942897855,
+    "p398": 0.05045911180090102,
+    "control_5_of_400_two_sided_95_upper": 0.028928343785286824,
+    "external_0_of_150_one_sided_95_upper": 0.019773438164508446
+  },
+  "tables": {
+    "sha256": {
+      "arm3-empirical-k2-results": "7fef3728384185279d6068ee9f9915fd90719574daedf2301df31feab8133487",
+      "day60-empirical-results": "227f4d3b64ebfa9cc20881fdf77f0102fa084463e6717e551537014b59e39403",
+      "p1-frontier-v03-aliasing-results": "1584db9211ad8424e99c28c60f55e62ec955d3fb35caf91979bd3cd6dd910bd5"
+    },
+    "prompt_model_delta_p_gate": [
+      [
+        "p3-phi4",
+        -1,
+        1.0,
+        false
+      ],
+      [
+        "p3-qwen14b",
+        -220,
+        2.0885173689167147e-31,
+        false
+      ],
+      [
+        "p3-mistral24b",
+        -45,
+        2.32626705010725e-05,
+        false
+      ]
+    ],
+    "holm_itt_pairs": 30,
+    "hybrid_model_n_baseline_hybrid_controlErrors_controls": [
+      [
+        "phi4",
+        800,
+        513,
+        765,
+        0,
+        400
+      ],
+      [
+        "qwen14b",
+        800,
+        421,
+        521,
+        6,
+        400
+      ],
+      [
+        "mistral24b",
+        800,
+        543,
+        688,
+        4,
+        400
+      ],
+      [
+        "phi4",
+        100,
+        71,
+        99,
+        0,
+        50
+      ],
+      [
+        "qwen14b",
+        100,
+        65,
+        86,
+        1,
+        50
+      ],
+      [
+        "glm47",
+        200,
+        102,
+        174,
+        0,
+        100
+      ]
+    ],
+    "alias_model_n_b_c_archivedP_exactP": [
+      [
+        "models/gemini-4-carbon",
+        64,
+        29,
+        0,
+        0.0,
+        3.725290298461914e-09
+      ],
+      [
+        "models/gemini-4-carbon",
+        48,
+        29,
+        0,
+        0.0,
+        3.725290298461914e-09
+      ],
+      [
+        "models/gemini-4-hydrogen",
+        32,
+        15,
+        0,
+        6.104e-05,
+        6.103515625e-05
+      ],
+      [
+        "models/gemini-4-hydrogen",
+        24,
+        15,
+        0,
+        6.104e-05,
+        6.103515625e-05
+      ]
+    ]
+  },
+  "archive": {
+    "matched": 18,
+    "metadata_sha256": "5a13f1027418e80c8edbecd5144aeecb7b8b94132a00d19e185e77b94a0a9089"
+  }
+}

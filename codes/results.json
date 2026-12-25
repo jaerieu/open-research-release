@@ -1,0 +1,505 @@
+{
+  "upper_certificate": {
+    "diagonal": "1102464/439",
+    "upper_bound": 2511,
+    "off_diagonal": {
+      "12": "0",
+      "14": "-2320/1317",
+      "16": "0",
+      "18": "0",
+      "20": "-928/1317",
+      "22": "0",
+      "24": "0",
+      "26": "-16240/1317",
+      "28": "-27840/439",
+      "30": "-87696/439"
+    }
+  },
+  "distinct_646_histograms": 9,
+  "total_unordered_pairs": 2264697,
+  "results": {
+    "a32.12.15.607.D_Gold_x5_pair.hex": {
+      "sha256": "43bbd4b388d5c3eb952b4f62649b41cc27fde3b5a9b0e2a68f5e71a5d04cd5f7",
+      "sorted_u32be_sha256": "e80c60d712d3fb9d23f860b8aacf9bed1cfea4430137e85a13899d21686c690f",
+      "length": 32,
+      "weight": 15,
+      "size": 607,
+      "unordered_pairs": 183921,
+      "minimum_hamming_distance": 12,
+      "distance_histogram": {
+        "12": 46142,
+        "16": 95694,
+        "20": 40567,
+        "24": 1518
+      },
+      "matching": {
+        "dimension": 11,
+        "size_of_pool": 1082,
+        "disjoint_conflicts": 475,
+        "upper_in_pool": 607
+      }
+    },
+    "a32.12.15.642.hex": {
+      "sha256": "91036f93af6d1bc7aeef118dfcee02a558685a288938d7249f82fb0e1f6e0129",
+      "sorted_u32be_sha256": "f07c55cd9503e62070e7b4f4d0bcac21381698643939f68d04f18d0855c9d6fc",
+      "length": 32,
+      "weight": 15,
+      "size": 642,
+      "unordered_pairs": 205761,
+      "minimum_hamming_distance": 12,
+      "distance_histogram": {
+        "12": 56779,
+        "14": 814,
+        "16": 105456,
+        "18": 597,
+        "20": 41304,
+        "22": 51,
+        "24": 760
+      }
+    },
+    "a32.12.15.646.C83_2g16_c0_35.hex": {
+      "sha256": "848928c5bb34e52b8fbcebf31347b430dc01fda4dc089ca6f9f02bdd4190afca",
+      "sorted_u32be_sha256": "070987fe36a7167168c221e38d2bd2cb365dcdf65338670025abc07b1ce59848",
+      "length": 32,
+      "weight": 15,
+      "size": 646,
+      "unordered_pairs": 208335,
+      "minimum_hamming_distance": 12,
+      "distance_histogram": {
+        "12": 54857,
+        "16": 108370,
+        "20": 44072,
+        "24": 1036
+      },
+      "added_vs_lead": 70,
+      "outside_lead_affine_span": 0,
+      "affine": {
+        "dimension": 15,
+        "minimum_nonzero_weight": 8,
+        "doubly_even": true,
+        "weight_15_in_affine_span": 17252,
+        "incompatible_pairs_in_pool": 1624110,
+        "outside_code_conflict_counts": {
+          "1": 16,
+          "2": 197,
+          "3": 653,
+          "4": 1482,
+          "5": 2232,
+          "6": 2357,
+          "7": 2110,
+          "8": 2056,
+          "9": 2006,
+          "10": 1658,
+          "11": 1064,
+          "12": 504,
+          "13": 179,
+          "14": 62,
+          "15": 28,
+          "16": 2
+        },
+        "gain_by_removal_budget": {
+          "0": false,
+          "1": false,
+          "2": false,
+          "3": false
+        }
+      }
+    },
+    "a32.12.15.646.hex": {
+      "sha256": "44c6fe6c2a3bfbfaaad7f88ec069a04c47b210f779105b870f2d4e7f261eabc2",
+      "sorted_u32be_sha256": "bfbf8c98b18ab5d29a19f5a8373b1c654be379084bb58fc3243ae72c0f74174d",
+      "length": 32,
+      "weight": 15,
+      "size": 646,
+      "unordered_pairs": 208335,
+      "minimum_hamming_distance": 12,
+      "distance_histogram": {
+        "12": 55017,
+        "16": 108295,
+        "20": 44006,
+        "24": 1017
+      },
+      "added_vs_lead": 0,
+      "outside_lead_affine_span": 0,
+      "affine": {
+        "dimension": 15,
+        "minimum_nonzero_weight": 8,
+        "doubly_even": true,
+        "weight_15_in_affine_span": 17252,
+        "incompatible_pairs_in_pool": 1624110,
+        "outside_code_conflict_counts": {
+          "1": 17,
+          "2": 194,
+          "3": 675,
+          "4": 1473,
+          "5": 2283,
+          "6": 2370,
+          "7": 2040,
+          "8": 1989,
+          "9": 1985,
+          "10": 1683,
+          "11": 1093,
+          "12": 522,
+          "13": 179,
+          "14": 67,
+          "15": 32,
+          "16": 4
+        },
+        "gain_by_removal_budget": {
+          "0": false,
+          "1": false,
+          "2": false,
+          "3": false
+        }
+      }
+    },
+    "a32.12.15.646H": {
+      "sha256": "5c1148e859a3784d6511cf9b6b207132092fe0191ca71e5beaea349761f06a9e",
+      "sorted_u32be_sha256": "3e50386dddbc26ba2b10e960f2a7f9ad4b2a7437e850420fe6bd7401b1f89311",
+      "length": 32,
+      "weight": 15,
+      "size": 646,
+      "unordered_pairs": 208335,
+      "minimum_hamming_distance": 12,
+      "distance_histogram": {
+        "12": 55327,
+        "14": 40,
+        "16": 108243,
+        "18": 18,
+        "20": 43728,
+        "22": 1,
+        "24": 978
+      },
+      "added_vs_lead": 646,
+      "outside_lead_affine_span": 646,
+      "affine": {
+        "dimension": 16,
+        "minimum_nonzero_weight": 6,
+        "doubly_even": false,
+        "weight_15_in_affine_span": 25888,
+        "incompatible_pairs_in_pool": 7776944,
+        "outside_code_conflict_counts": {
+          "1": 18,
+          "2": 208,
+          "3": 674,
+          "4": 1547,
+          "5": 2364,
+          "6": 2501,
+          "7": 2367,
+          "8": 2690,
+          "9": 3178,
+          "10": 3221,
+          "11": 2590,
+          "12": 1828,
+          "13": 1105,
+          "14": 580,
+          "15": 272,
+          "16": 71,
+          "17": 18,
+          "18": 8,
+          "19": 2
+        },
+        "gain_by_removal_budget": {
+          "0": false,
+          "1": false,
+          "2": false,
+          "3": false
+        }
+      }
+    },
+    "ab_k3_s1001_646.hex": {
+      "sha256": "4687ffb204762d060043b5a77d69be31489e7836492b75ac39353cae1992845b",
+      "sorted_u32be_sha256": "723c6d919a250a79e26d71bf91db424d976e59ed1b49a1f5bf5a2a4fba29bf6b",
+      "length": 32,
+      "weight": 15,
+      "size": 646,
+      "unordered_pairs": 208335,
+      "minimum_hamming_distance": 12,
+      "distance_histogram": {
+        "12": 55390,
+        "14": 38,
+        "16": 108212,
+        "18": 17,
+        "20": 43707,
+        "22": 1,
+        "24": 970
+      },
+      "added_vs_lead": 64,
+      "outside_lead_affine_span": 1,
+      "affine": {
+        "dimension": 16,
+        "minimum_nonzero_weight": 6,
+        "doubly_even": false,
+        "weight_15_in_affine_span": 25888,
+        "incompatible_pairs_in_pool": 7776944,
+        "outside_code_conflict_counts": {
+          "1": 22,
+          "2": 193,
+          "3": 706,
+          "4": 1536,
+          "5": 2400,
+          "6": 2573,
+          "7": 2375,
+          "8": 2770,
+          "9": 3207,
+          "10": 3174,
+          "11": 2568,
+          "12": 1787,
+          "13": 1038,
+          "14": 548,
+          "15": 252,
+          "16": 65,
+          "17": 20,
+          "18": 6,
+          "19": 2
+        },
+        "gain_by_removal_budget": {
+          "0": false,
+          "1": false,
+          "2": false,
+          "3": false
+        }
+      }
+    },
+    "k2_seed1_646.hex": {
+      "sha256": "29cccf4f975fc1a44b66d97ace855c5ddc6b37130b9cd734b91e21afc3caf3fa",
+      "sorted_u32be_sha256": "0b8b22a44c80ff8639882acc4d768563b3d613030efc8495531f18fe01a0a9f7",
+      "length": 32,
+      "weight": 15,
+      "size": 646,
+      "unordered_pairs": 208335,
+      "minimum_hamming_distance": 12,
+      "distance_histogram": {
+        "12": 55453,
+        "16": 108214,
+        "20": 43704,
+        "24": 964
+      },
+      "added_vs_lead": 19,
+      "outside_lead_affine_span": 0,
+      "affine": {
+        "dimension": 15,
+        "minimum_nonzero_weight": 8,
+        "doubly_even": true,
+        "weight_15_in_affine_span": 17252,
+        "incompatible_pairs_in_pool": 1624110,
+        "outside_code_conflict_counts": {
+          "1": 22,
+          "2": 209,
+          "3": 727,
+          "4": 1576,
+          "5": 2343,
+          "6": 2259,
+          "7": 1848,
+          "8": 1866,
+          "9": 2007,
+          "10": 1701,
+          "11": 1190,
+          "12": 559,
+          "13": 183,
+          "14": 71,
+          "15": 42,
+          "16": 3
+        },
+        "gain_by_removal_budget": {
+          "0": false,
+          "1": false,
+          "2": false,
+          "3": false
+        }
+      }
+    },
+    "k2_seed2_646.hex": {
+      "sha256": "7d50f00bafb19267c79604d9c3077747d47d50e84900ac6c6a1ae157254e3cf1",
+      "sorted_u32be_sha256": "0d75746b96a6225a719fff1c5b6654df64538ca2939171d6999893b9d77d8274",
+      "length": 32,
+      "weight": 15,
+      "size": 646,
+      "unordered_pairs": 208335,
+      "minimum_hamming_distance": 12,
+      "distance_histogram": {
+        "12": 55457,
+        "16": 108200,
+        "20": 43707,
+        "24": 971
+      },
+      "added_vs_lead": 16,
+      "outside_lead_affine_span": 0,
+      "affine": {
+        "dimension": 15,
+        "minimum_nonzero_weight": 8,
+        "doubly_even": true,
+        "weight_15_in_affine_span": 17252,
+        "incompatible_pairs_in_pool": 1624110,
+        "outside_code_conflict_counts": {
+          "1": 22,
+          "2": 218,
+          "3": 689,
+          "4": 1605,
+          "5": 2347,
+          "6": 2289,
+          "7": 1817,
+          "8": 1845,
+          "9": 2006,
+          "10": 1747,
+          "11": 1151,
+          "12": 578,
+          "13": 175,
+          "14": 73,
+          "15": 41,
+          "16": 3
+        },
+        "gain_by_removal_budget": {
+          "0": false,
+          "1": false,
+          "2": false,
+          "3": false
+        }
+      }
+    },
+    "k2_seed3_646.hex": {
+      "sha256": "e4760014e256630f8932ccd60f6e1dae50a4bc3ee84db4e2ca54f8189be0e9c8",
+      "sorted_u32be_sha256": "e0ad27a180a0b8a32372a7b8360c0040399d54027c5dbbf969dd9f2c2d0dcf5a",
+      "length": 32,
+      "weight": 15,
+      "size": 646,
+      "unordered_pairs": 208335,
+      "minimum_hamming_distance": 12,
+      "distance_histogram": {
+        "12": 55346,
+        "16": 108180,
+        "20": 43829,
+        "24": 980
+      },
+      "added_vs_lead": 13,
+      "outside_lead_affine_span": 0,
+      "affine": {
+        "dimension": 15,
+        "minimum_nonzero_weight": 8,
+        "doubly_even": true,
+        "weight_15_in_affine_span": 17252,
+        "incompatible_pairs_in_pool": 1624110,
+        "outside_code_conflict_counts": {
+          "1": 20,
+          "2": 213,
+          "3": 695,
+          "4": 1541,
+          "5": 2314,
+          "6": 2349,
+          "7": 1875,
+          "8": 1884,
+          "9": 2008,
+          "10": 1732,
+          "11": 1126,
+          "12": 568,
+          "13": 168,
+          "14": 69,
+          "15": 42,
+          "16": 2
+        },
+        "gain_by_removal_budget": {
+          "0": false,
+          "1": false,
+          "2": false,
+          "3": false
+        }
+      }
+    },
+    "k2_seed4_646.hex": {
+      "sha256": "c5bd80b7d33e30e3d2ca27d32d7d8dc58a6b49b6a5135ea5752a9a66cdf2d7ba",
+      "sorted_u32be_sha256": "486f4bd2723159a02df8be3c83170f1f85acfacc766913f1b3d363a0ba5cc336",
+      "length": 32,
+      "weight": 15,
+      "size": 646,
+      "unordered_pairs": 208335,
+      "minimum_hamming_distance": 12,
+      "distance_histogram": {
+        "12": 55408,
+        "16": 108229,
+        "20": 43734,
+        "24": 964
+      },
+      "added_vs_lead": 16,
+      "outside_lead_affine_span": 0,
+      "affine": {
+        "dimension": 15,
+        "minimum_nonzero_weight": 8,
+        "doubly_even": true,
+        "weight_15_in_affine_span": 17252,
+        "incompatible_pairs_in_pool": 1624110,
+        "outside_code_conflict_counts": {
+          "1": 24,
+          "2": 215,
+          "3": 714,
+          "4": 1555,
+          "5": 2340,
+          "6": 2268,
+          "7": 1887,
+          "8": 1865,
+          "9": 2003,
+          "10": 1753,
+          "11": 1126,
+          "12": 544,
+          "13": 201,
+          "14": 68,
+          "15": 40,
+          "16": 3
+        },
+        "gain_by_removal_budget": {
+          "0": false,
+          "1": false,
+          "2": false,
+          "3": false
+        }
+      }
+    },
+    "k2_seed5_646.hex": {
+      "sha256": "83c2e3654b498d71c2a4caf242f1d9ca8bfd3d42d76670851b39577839260697",
+      "sorted_u32be_sha256": "f54a2b02f59d2af2c87568525f2c67236bc7660c6666f98ae1523dabdefdcf2f",
+      "length": 32,
+      "weight": 15,
+      "size": 646,
+      "unordered_pairs": 208335,
+      "minimum_hamming_distance": 12,
+      "distance_histogram": {
+        "12": 55310,
+        "16": 108244,
+        "20": 43797,
+        "24": 984
+      },
+      "added_vs_lead": 13,
+      "outside_lead_affine_span": 0,
+      "affine": {
+        "dimension": 15,
+        "minimum_nonzero_weight": 8,
+        "doubly_even": true,
+        "weight_15_in_affine_span": 17252,
+        "incompatible_pairs_in_pool": 1624110,
+        "outside_code_conflict_counts": {
+          "1": 21,
+          "2": 216,
+          "3": 697,
+          "4": 1531,
+          "5": 2339,
+          "6": 2291,
+          "7": 1900,
+          "8": 1897,
+          "9": 2019,
+          "10": 1741,
+          "11": 1127,
+          "12": 537,
+          "13": 180,
+          "14": 67,
+          "15": 42,
+          "16": 1
+        },
+        "gain_by_removal_budget": {
+          "0": false,
+          "1": false,
+          "2": false,
+          "3": false
+        }
+      }
+    }
+  }
+}

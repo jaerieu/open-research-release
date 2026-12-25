@@ -1,0 +1,26 @@
+# Open Research Release 1.0.0
+> Bilingual research archive. Every statement has a scoped status. Read limitations and counterexamples first.
+## Evidence
+- [Projects](https://zerothquint.dev/RESEARCH_INDEX.json)
+- [Claims](https://zerothquint.dev/CLAIM_LEDGER.json)
+- [Validation](https://zerothquint.dev/VALIDATION_MANIFEST.json)
+- [Data](https://zerothquint.dev/DATA_MANIFEST.json)
+- [Checksums](https://zerothquint.dev/SHA256SUMS.txt)
+- [Source release](https://github.com/jaerieu/open-research-release/releases/tag/v1.0.0)
+- [Gyeol](https://gyeol.link/)
+
+## Bundles
+- [codes](https://github.com/jaerieu/open-research-release/tree/v1.0.0/codes/README.md)
+- [gyeol-web](https://github.com/jaerieu/open-research-release/tree/v1.0.0/gyeol-web/README.md)
+- [colab](https://github.com/jaerieu/open-research-release/tree/v1.0.0/colab/README.md)
+- [ccz](https://github.com/jaerieu/open-research-release/tree/v1.0.0/ccz/README.md)
+- [pixel](https://github.com/jaerieu/open-research-release/tree/v1.0.0/pixel/README.md)
+- [defensive](https://github.com/jaerieu/open-research-release/tree/v1.0.0/defensive/README.md)
+- [theta](https://github.com/jaerieu/open-research-release/tree/v1.0.0/theta/README.md)
+- [avs](https://github.com/jaerieu/open-research-release/tree/v1.0.0/avs/README.md)
+- [zq-cpu](https://github.com/jaerieu/open-research-release/tree/v1.0.0/zq-cpu/README.md)
+- [heri](https://github.com/jaerieu/open-research-release/tree/v1.0.0/heri/README.md)
+- [zq-engine](https://github.com/jaerieu/open-research-release/tree/v1.0.0/zq-engine/README.md)
+- [epistemics](https://github.com/jaerieu/open-research-release/tree/v1.0.0/epistemics/README.md)
+- [qvm](https://github.com/jaerieu/open-research-release/tree/v1.0.0/qvm/README.md)
+- [theta-ai](https://github.com/jaerieu/open-research-release/tree/v1.0.0/theta-ai/README.md)

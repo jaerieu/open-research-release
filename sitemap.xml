@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://zerothquint.dev/</loc></url>
+  <url><loc>https://zerothquint.dev/RESEARCH_INDEX.json</loc></url>
+  <url><loc>https://zerothquint.dev/CLAIM_LEDGER.json</loc></url>
+  <url><loc>https://zerothquint.dev/VALIDATION_MANIFEST.json</loc></url>
+  <url><loc>https://zerothquint.dev/DATA_MANIFEST.json</loc></url>
+  <url><loc>https://zerothquint.dev/SHA256SUMS.txt</loc></url>
+  <url><loc>https://zerothquint.dev/llms.txt</loc></url>
+  <url><loc>https://zerothquint.dev/AGENTS.md</loc></url>
+  <url><loc>https://gyeol.link/</loc></url>
+</urlset>

@@ -1,0 +1,26 @@
+[
+  {
+    "model": 0,
+    "slow_c_today": 0.0,
+    "fast_c_today": 1.0,
+    "ratio_ck_over_H_at_k01": 0.0
+  },
+  {
+    "model": 1,
+    "slow_c_today": 0.010358702220992036,
+    "fast_c_today": 0.9381517989136556,
+    "ratio_ck_over_H_at_k01": 3.105460800521262
+  },
+  {
+    "model": 2,
+    "slow_c_today": 0.02132864170526731,
+    "fast_c_today": 0.8300153538098315,
+    "ratio_ck_over_H_at_k01": 6.394165922623398
+  },
+  {
+    "model": 3,
+    "slow_c_today": 0.032189789565819193,
+    "fast_c_today": 0.8945432125471399,
+    "ratio_ck_over_H_at_k01": 9.650256136439689
+  }
+]

@@ -1,0 +1,11 @@
+SMCharges (n : ℕ) : ACCSystemCharges
+SM.SMNoGrav (n : ℕ) : ACCSystem
+LorentzGroup.γ_sq (β : ℝ) (hβ : |β| < 1) : LorentzGroup.γ β ^ 2 = 1 / (1 - β ^ 2)
+Lorentz.Vector.boost_time_eq {d : ℕ} (i : Fin d) (β : ℝ) (hβ : |β| < 1) (p : Lorentz.Vector d) :
+  (LorentzGroup.boost i β hβ • p) (Sum.inl 0) = LorentzGroup.γ β * (p (Sum.inl 0) - β * p (Sum.inr i))
+Lorentz.Vector.minkowskiProductMap_symm {d : ℕ} (p q : Lorentz.Vector d) :
+  p.minkowskiProductMap q = q.minkowskiProductMap p
+Lorentz.Velocity.mem_iff {d : ℕ} {v : Lorentz.Vector d} :
+  v ∈ Lorentz.Velocity d ↔ (Lorentz.Vector.minkowskiProduct v) v = 1 ∧ 0 < v.timeComponent
+MState.{u_1} (d : Type u_1) [Fintype d] [DecidableEq d] : Type u_1
+Qubit.Z : ↥𝐔[Qubit]

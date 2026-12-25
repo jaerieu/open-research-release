@@ -1,0 +1,67 @@
+{
+  "schema": "1.0",
+  "project": "ccz",
+  "environment": {
+    "date_AEST": "2026-12-26",
+    "system": "Linux x86_64, AMD Ryzen 5 3500U",
+    "python": "3.14.4",
+    "packages": {
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "mpmath": "1.3.0",
+      "pytest": "9.2.0"
+    },
+    "gcc": "15.2.0",
+    "lean": [
+      "4.36.0",
+      "4.37.1"
+    ],
+    "openssl": "3.5.5",
+    "blas_threads": 1,
+    "note": "Local replay targets. Original device runs differ. See each README."
+  },
+  "experiment": {
+    "id": "ccz-audit",
+    "scope": "Entry command exercises one subset. Use README for full reproduction. Outputs from private archives are summaries only.",
+    "entry": "OPENBLAS_NUM_THREADS=1 python3 crosscheck.py",
+    "inputs_code_and_results": [
+      {
+        "path": "ccz/README.md",
+        "sha256": "ac7fa4dc4df552380251c5c8521328cb84a5825a80c11ebfc94c2277b2d44e7a"
+      },
+      {
+        "path": "ccz/crosscheck.py",
+        "sha256": "35331f01e1f4491fe3739cc3c43b05c8e46a0cf9290b1a85e3b10a0382c3c789"
+      },
+      {
+        "path": "ccz/pulse_ccz3_clean.csv",
+        "sha256": "b1f3763ee34dc233971e6179fe00a2bd2f85aa6938794dd0b175565c8f8d78e6"
+      },
+      {
+        "path": "ccz/reference.txt",
+        "sha256": "8a473755b4420d36ed477c58da0b640d6bb00b5f589e33445fa9c6420809dd5b"
+      },
+      {
+        "path": "ccz/results.json",
+        "sha256": "be710ae74f6ce6ebf90b47f36ebb59925b689b9bf3bfb78546a7bdb31cc95b6a"
+      },
+      {
+        "path": "ccz/verify_ccz3_scipy.py",
+        "sha256": "9c4f6d6f7ab87eb38f394915a22175a62a7ac115a675c9891a97c09e4e0e8479"
+      }
+    ]
+  },
+  "claims": [
+    "CCZ-01",
+    "CCZ-02",
+    "CCZ-03"
+  ],
+  "unresolved": [
+    "CCZ-03"
+  ],
+  "counterexamples": [
+    "CCZ-02"
+  ],
+  "release_tag": "v1.0.0",
+  "repository": "https://github.com/jaerieu/open-research-release"
+}

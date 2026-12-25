@@ -1,0 +1,20 @@
+16 q3_K weight_sqnr_db 16.405046
+q3_K 28.947063446044922
+q3_K_generic 28.947057723999023
+16 q3_zq weight_sqnr_db 16.321907
+q3_zq 36.64406204223633
+q3_zq_generic 36.64403533935547
+16 q3_K GW/s median min max 2.879 2.152 2.999
+16 q3_K_generic GW/s median min max 1.408 0.998 1.445
+16 q3_zq GW/s median min max 3.082 2.332 3.24
+16 q3_zq_generic GW/s median min max 1.606 1.586 1.749
+16384 q3_K weight_sqnr_db 16.431755
+q3_K 911.9917602539062
+q3_K_generic 911.9915771484375
+16384 q3_zq weight_sqnr_db 16.343922
+q3_zq 780.0169677734375
+q3_zq_generic 780.0160522460938
+16384 q3_K GW/s median min max 8.214 5.839 8.879
+16384 q3_K_generic GW/s median min max 2.003 1.512 2.314
+16384 q3_zq GW/s median min max 7.243 6.658 9.284
+16384 q3_zq_generic GW/s median min max 2.805 1.665 3.128

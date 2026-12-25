@@ -1,0 +1,210 @@
+{
+  "event": {
+    "bandwidth_reduction_pct_per_min_if_1_event": 99.8958,
+    "naive_continuous_400hz_60s_bytes": 384000,
+    "tier0_payload_bytes": 400,
+    "tier0_sensor_and_rpc_ms": 1303.91,
+    "tier2_llm_wall_ms": 596.13,
+    "total_e2e_ms": 1900.24
+  },
+  "intervals": {
+    "mobile": {
+      "interval_histogram_ms": {
+        "2.482608": 1,
+        "2.522460": 1,
+        "2.523584": 1,
+        "2.525936": 1,
+        "2.525952": 1,
+        "2.531072": 1,
+        "2.531561": 1,
+        "2.531712": 1,
+        "2.532248": 1,
+        "2.533749": 1,
+        "2.533751": 1,
+        "2.533760": 1,
+        "2.534016": 1,
+        "2.534065": 1,
+        "2.534218": 1,
+        "2.534436": 1,
+        "2.534639": 1,
+        "2.535217": 1,
+        "2.535680": 93,
+        "2.535730": 1,
+        "2.535776": 22,
+        "2.535808": 779,
+        "2.535840": 17,
+        "2.535856": 23,
+        "2.535872": 153,
+        "2.535904": 26,
+        "2.535936": 279,
+        "2.536512": 1,
+        "2.536571": 1,
+        "2.536576": 1,
+        "2.536650": 1,
+        "2.536672": 6,
+        "2.53668": 5,
+        "2.536688": 23,
+        "2.536839": 1,
+        "2.537195": 1,
+        "2.537205": 1,
+        "2.537216": 1,
+        "2.538085": 1,
+        "2.538094": 1,
+        "2.538210": 1,
+        "2.539552": 1,
+        "2.539881": 1,
+        "2.540015": 1,
+        "2.540128": 1,
+        "2.541222": 1,
+        "2.541636": 1,
+        "2.542717": 1,
+        "2.544129": 1,
+        "2.544384": 1,
+        "2.544629": 1,
+        "2.544768": 1,
+        "2.562997": 1,
+        "2.61168": 1,
+        "2.651102": 1
+      },
+      "n": 1471,
+      "recomputed_magnitude_mean_ms2": 9.99102,
+      "recomputed_magnitude_std_ms2": 0.03643,
+      "reported_jitter_ms": 0.004,
+      "reported_rate_hz": 394.33
+    },
+    "wearable_A": {
+      "interval_histogram_ms": {
+        "10.009765": 3,
+        "10.009766": 7,
+        "10.040283": 127,
+        "10.040284": 30,
+        "10.070800": 46,
+        "10.070801": 170,
+        "10.101318": 9,
+        "10.101319": 5
+      },
+      "n": 398,
+      "recomputed_magnitude_mean_ms2": 9.68272,
+      "recomputed_magnitude_std_ms2": 0.04539,
+      "reported_jitter_ms": 0.018,
+      "reported_rate_hz": 99.42
+    },
+    "wearable_B": {
+      "interval_histogram_ms": {
+        "10.009765": 4,
+        "10.009766": 9,
+        "10.040283": 143,
+        "10.040284": 32,
+        "10.070800": 42,
+        "10.070801": 155,
+        "10.101318": 6,
+        "10.101319": 6
+      },
+      "n": 398,
+      "recomputed_magnitude_mean_ms2": 9.91511,
+      "recomputed_magnitude_std_ms2": 0.02607,
+      "reported_jitter_ms": 0.019,
+      "reported_rate_hz": 99.44
+    }
+  },
+  "llm_cpu": {
+    "host": [
+      {
+        "avg_ts": 334.051601,
+        "backends": "CPU",
+        "build_commit": "38eff13",
+        "n_gen": 0,
+        "n_prompt": 64,
+        "n_threads": 4,
+        "samples_ts": [
+          330.758,
+          330.564,
+          340.833
+        ],
+        "stddev_ts": 5.87388
+      },
+      {
+        "avg_ts": 140.9938,
+        "backends": "CPU",
+        "build_commit": "38eff13",
+        "n_gen": 32,
+        "n_prompt": 0,
+        "n_threads": 4,
+        "samples_ts": [
+          136.481,
+          142.489,
+          144.012
+        ],
+        "stddev_ts": 3.981571
+      }
+    ],
+    "mobile": [
+      {
+        "avg_ts": 94.299059,
+        "backends": "CPU",
+        "build_commit": "38eff13",
+        "n_gen": 0,
+        "n_prompt": 64,
+        "n_threads": 4,
+        "samples_ts": [
+          93.8632,
+          94.4951,
+          94.5389
+        ],
+        "stddev_ts": 0.378143
+      },
+      {
+        "avg_ts": 51.139399,
+        "backends": "CPU",
+        "build_commit": "38eff13",
+        "n_gen": 32,
+        "n_prompt": 0,
+        "n_threads": 4,
+        "samples_ts": [
+          50.7384,
+          51.8413,
+          50.8385
+        ],
+        "stddev_ts": 0.609932
+      }
+    ]
+  },
+  "tinyml_legacy": {
+    "host": {
+      "fp32_latency_us": 10.563,
+      "fp32_weights_bytes": 3728,
+      "int8_latency_us": 7.96,
+      "int8_speedup": 1.327,
+      "int8_weights_bytes": 1100,
+      "iters": 10000,
+      "params": 932
+    },
+    "mobile": {
+      "fp32_latency_us": 15.493,
+      "fp32_weights_bytes": 3728,
+      "int8_latency_us": 4.854,
+      "int8_speedup": 3.192,
+      "int8_weights_bytes": 1100,
+      "iters": 5000,
+      "params": 932
+    },
+    "wearable_A": {
+      "fp32_latency_us": 64.169,
+      "fp32_weights_bytes": 3728,
+      "int8_latency_us": 42.152,
+      "int8_speedup": 1.522,
+      "int8_weights_bytes": 1100,
+      "iters": 5000,
+      "params": 932
+    },
+    "wearable_B": {
+      "fp32_latency_us": 60.546,
+      "fp32_weights_bytes": 3728,
+      "int8_latency_us": 56.483,
+      "int8_speedup": 1.072,
+      "int8_weights_bytes": 1100,
+      "iters": 5000,
+      "params": 932
+    }
+  }
+}

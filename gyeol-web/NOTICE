@@ -1,0 +1,11 @@
+Gyeol-Bench public-data reanalysis, Phase A (2026-12-25)
+Original Gyeol-Bench project by Jae, as named in the upstream pyproject.toml.
+Upstream source and license at https://github.com/jaerieu/gyeol-bench
+
+The two patch files contain modified excerpts under Apache License 2.0.
+balanced-units.patch changes the main 0b26593 unit and scale schedule.
+retain-precision.patch changes the f185df6 report writer to keep small p-values.
+The independent tests and commentary were prepared with OpenAI Codex.
+This folder contains no inference transcripts, project credentials or model weights.
+The Apache text here applies to software and patch excerpts in this folder.
+Redistribution of the research papers, site and data referenced by URL is outside its scope.

@@ -1,0 +1,65 @@
+{
+  "schema": "1.0",
+  "project": "pixel",
+  "environment": {
+    "date_AEST": "2026-12-26",
+    "system": "Linux x86_64, AMD Ryzen 5 3500U",
+    "python": "3.14.4",
+    "packages": {
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "mpmath": "1.3.0",
+      "pytest": "9.2.0"
+    },
+    "gcc": "15.2.0",
+    "lean": [
+      "4.36.0",
+      "4.37.1"
+    ],
+    "openssl": "3.5.5",
+    "blas_threads": 1,
+    "note": "Local replay targets. Original device runs differ. See each README."
+  },
+  "experiment": {
+    "id": "pixel-audit",
+    "scope": "Entry command exercises one subset. Use README for full reproduction. Outputs from private archives are summaries only.",
+    "entry": "python3 check.py",
+    "inputs_code_and_results": [
+      {
+        "path": "pixel/README.md",
+        "sha256": "f03164391279700fc20eff57288a6a9df454288d00cb756a57ff838be580ba36"
+      },
+      {
+        "path": "pixel/ZQ-Zeta-Cancellations-452-Plus-d32.csv",
+        "sha256": "05e9f3856ae38c6db96b6d822bd79981a4d4ca130c20ab3d58e11a00455a913d"
+      },
+      {
+        "path": "pixel/check.py",
+        "sha256": "2a6f1131c7c2cb075b1c379b0c493f101e9f62c376c6ab9ef1be2bb2b9ed5a05"
+      },
+      {
+        "path": "pixel/ratchet.csv",
+        "sha256": "d19ff27b866fdbf515b1b59c933deb2e154a0037287dec211d986dd2c18ab263"
+      },
+      {
+        "path": "pixel/results.json",
+        "sha256": "d2541251765aa801660506d4c52d527f2758803ce69cd7add437d686eb97751a"
+      }
+    ]
+  },
+  "claims": [
+    "PIX-01",
+    "PIX-02",
+    "PIX-03",
+    "PIX-04",
+    "PIX-05"
+  ],
+  "unresolved": [
+    "PIX-04"
+  ],
+  "counterexamples": [
+    "PIX-02"
+  ],
+  "release_tag": "v1.0.0",
+  "repository": "https://github.com/jaerieu/open-research-release"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "1.0",
+  "project": "epistemics",
+  "environment": {
+    "date_AEST": "2026-12-26",
+    "system": "Linux x86_64, AMD Ryzen 5 3500U",
+    "python": "3.14.4",
+    "packages": {
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "mpmath": "1.3.0",
+      "pytest": "9.2.0"
+    },
+    "gcc": "15.2.0",
+    "lean": [
+      "4.36.0",
+      "4.37.1"
+    ],
+    "openssl": "3.5.5",
+    "blas_threads": 1,
+    "note": "Local replay targets. Original device runs differ. See each README."
+  },
+  "experiment": {
+    "id": "epistemics-audit",
+    "scope": "Entry command exercises one subset. Use README for full reproduction. Outputs from private archives are summaries only.",
+    "entry": "python3 check.py",
+    "inputs_code_and_results": [
+      {
+        "path": "epistemics/README.md",
+        "sha256": "01077e1c42e6025992a1cbfe8e4583e568c2c898c0199974971556807c8c5b8d"
+      },
+      {
+        "path": "epistemics/cells.json",
+        "sha256": "f7032a8fdd355a327efc3dba197f792847d8ca927bb2b452d587c7eff907df2b"
+      },
+      {
+        "path": "epistemics/check.py",
+        "sha256": "33078e986ed291c426197b42dcb3e2b5e2cd14c1f1b83f23f3ad34dc2b2183d1"
+      },
+      {
+        "path": "epistemics/results.json",
+        "sha256": "115bc470b1cf0d3a8d9b17f417c6a18c4d77e12e9f29db9aeabfc837f278e605"
+      }
+    ]
+  },
+  "claims": [
+    "EPI-01",
+    "EPI-02"
+  ],
+  "unresolved": [
+    "EPI-02"
+  ],
+  "counterexamples": [],
+  "release_tag": "v1.0.0",
+  "repository": "https://github.com/jaerieu/open-research-release"
+}

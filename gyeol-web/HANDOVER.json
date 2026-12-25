@@ -1,0 +1,108 @@
+{
+  "schema": "1.0",
+  "project": "gyeol-web",
+  "environment": {
+    "date_AEST": "2026-12-26",
+    "system": "Linux x86_64, AMD Ryzen 5 3500U",
+    "python": "3.14.4",
+    "packages": {
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "mpmath": "1.3.0",
+      "pytest": "9.2.0"
+    },
+    "gcc": "15.2.0",
+    "lean": [
+      "4.36.0",
+      "4.37.1"
+    ],
+    "openssl": "3.5.5",
+    "blas_threads": 1,
+    "note": "Local replay targets. Original device runs differ. See each README."
+  },
+  "experiment": {
+    "id": "gyeol-web-audit",
+    "scope": "Entry command exercises one subset. Use README for full reproduction. Outputs from private archives are summaries only.",
+    "entry": "python3 audit.py && python3 selection.py",
+    "inputs_code_and_results": [
+      {
+        "path": "gyeol-web/LICENSE",
+        "sha256": "6ee243b42e237421ab30ae15e6c5dae33c923e3589fb6565a25ffe671d2c0d75"
+      },
+      {
+        "path": "gyeol-web/NOTICE",
+        "sha256": "d78769be0f81f358e55902070f5ae2c58c1fc84a9101f6b12b84c8fad5525860"
+      },
+      {
+        "path": "gyeol-web/README.md",
+        "sha256": "09a99921f2e27629153ddfd7e0ed1e5ed92331f66aa1ff78feb60384f5a5597c"
+      },
+      {
+        "path": "gyeol-web/audit.py",
+        "sha256": "6b897d06126fa94f191e02c3e432d5e8d30d10a8afabd28400707d1c49b473a6"
+      },
+      {
+        "path": "gyeol-web/balanced-units.patch",
+        "sha256": "73542a36f41d09d41c86e853a7ff4423e557975bae154571254aecb3aa2f4c69"
+      },
+      {
+        "path": "gyeol-web/candidate-units.json",
+        "sha256": "cfafbffe97647f620f07b238d37cfe283dd5ecad7faf2084fcf71412c9f6670e"
+      },
+      {
+        "path": "gyeol-web/coverage.py",
+        "sha256": "3f1bc697977c8152c3c06d351ea85cf92d67f1ae8dec74a75a0d0b8565882c12"
+      },
+      {
+        "path": "gyeol-web/demo-results.json",
+        "sha256": "f18428b69401cd3d019deceb879cb345933f6292c2d69b5b50e7077c9827aa32"
+      },
+      {
+        "path": "gyeol-web/demo.cjs",
+        "sha256": "009451e58d9e5ec93035fec92f8f0f5a023454b320f400d0a9f706642a87f4d9"
+      },
+      {
+        "path": "gyeol-web/main-units.json",
+        "sha256": "ee1d2422ab98434f880fb6291e240ba29d4587152bfe93839206a8681d8d81e6"
+      },
+      {
+        "path": "gyeol-web/results.json",
+        "sha256": "7c9e16985d53daf9af031ec46f8cbf4ea3f6ff793c22ead34bd9505118f8635e"
+      },
+      {
+        "path": "gyeol-web/retain-precision.patch",
+        "sha256": "edb5babd5018480222b48cd9811080cbbd8713610f0a9350808b74f3703a049a"
+      },
+      {
+        "path": "gyeol-web/selection.json",
+        "sha256": "a35ae3b78b9dc5fdfdf0280557d667f249403e0087c2c222955a62a438828e89"
+      },
+      {
+        "path": "gyeol-web/selection.py",
+        "sha256": "093883b4fbd6071c1ea05dc596fc426df0aa6c9c10079ff7fd464c46a67c1305"
+      }
+    ]
+  },
+  "claims": [
+    "GYC-01",
+    "GYC-02",
+    "GYC-03",
+    "GYC-04",
+    "GYW-01",
+    "GYW-02",
+    "GYW-03",
+    "GYW-04",
+    "GYW-05",
+    "GYW-06"
+  ],
+  "unresolved": [
+    "GYC-03",
+    "GYC-04",
+    "GYW-04"
+  ],
+  "counterexamples": [
+    "GYW-02"
+  ],
+  "release_tag": "v1.0.0",
+  "repository": "https://github.com/jaerieu/open-research-release"
+}

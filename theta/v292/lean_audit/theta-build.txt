@@ -1,0 +1,83 @@
+ℹ [4569/4605] Built ThetaV3.DeformedSemiring (6.1s)
+info: ThetaV3/DeformedSemiring.lean:164:0: 'phi_k_bijection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThetaV3/DeformedSemiring.lean:165:0: 'deformed_commutative_ring_laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThetaV3/DeformedSemiring.lean:166:0: 'two_leg_portal_zero_linear_coupling_and_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4585/4605] Built ThetaV3.CoreTier2Calculus (8.8s)
+info: ThetaV3/CoreTier2Calculus.lean:195:0: 'doran_smooth_horizon_calculus' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThetaV3/CoreTier2Calculus.lean:196:0: 'type_ii1_entropy_elasticity_and_telescoping' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThetaV3/CoreTier2Calculus.lean:197:0: 'maxwell_4d_conformal_uniqueness' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4631/4653] Built ThetaV3.CosmoAndScreening (6.4s)
+info: ThetaV3/CosmoAndScreening.lean:103:0: 'flrw_covariant_bianchi_conservation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThetaV3/CosmoAndScreening.lean:104:0: 'dark_sector_horndeski_and_jordan_isolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThetaV3/CosmoAndScreening.lean:105:0: 'model_v_apparent_eos_phantom_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThetaV3/CosmoAndScreening.lean:106:0: 'helmholtz_dirichlet_chamber_screening' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4634/4655] Built ThetaV3.CoreTier1 (35s)
+info: ThetaV3/CoreTier1.lean:123:0: 'doran_donut_buffer_inequalities' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThetaV3/CoreTier1.lean:124:0: 'clock_duality_and_curvature_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThetaV3/CoreTier1.lean:125:0: 'boltzmann_echo_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4643/4655] Built ThetaV3.ModelVDynamics (13s)
+info: ThetaV3/ModelVDynamics.lean:267:0: 'model_v_simplex_invariance_and_fixed_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThetaV3/ModelVDynamics.lean:268:0: 'model_v_jacobian_eigenvalues_and_lyapunov' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThetaV3/ModelVDynamics.lean:269:0: 'observer_apparent_eos_derivative_and_cmb_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThetaV3/ModelVDynamics.lean:270:0: 'continuity_consistent_rsd_velocity_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4647/4655] Built ThetaV3.QuantumFoundations (10s)
+info: ThetaV3/QuantumFoundations.lean:208:0: 'type_ii1_trace_and_uv_zeropoint_invariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThetaV3/QuantumFoundations.lean:209:0: 'unitary_energy_conservation_vip2_safety' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThetaV3/QuantumFoundations.lean:210:0: 'quantum_darwinism_redundancy_and_purification' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThetaV3/QuantumFoundations.lean:211:0: 'qutrit_qubit_offset_ratio_and_van_hove_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThetaV3/QuantumFoundations.lean:212:0: 'holographic_desitter_and_neutrino_scale_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4648/4661] Built ThetaV3.CurvedGravityAndAction (20s)
+info: ThetaV3/CurvedGravityAndAction.lean:316:0: 'lie_invariant_one_form_ode_uniqueness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThetaV3/CurvedGravityAndAction.lean:317:0: 'torsion_free_unit_gradient_geodesic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThetaV3/CurvedGravityAndAction.lean:318:0: 'master_action_euler_lagrange_dark_sector' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThetaV3/CurvedGravityAndAction.lean:319:0: 'painleve_gullstrand_metric_and_kretschmann' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThetaV3/CurvedGravityAndAction.lean:320:0: 'dirichlet_3d_cavity_helmholtz_eigenmode' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5012/5042] Built ThetaV3.PrimeGaugeKoide (13s)
+info: ThetaV3/PrimeGaugeKoide.lean:145:0: 'prime_waveguide_selects_2_3_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThetaV3/PrimeGaugeKoide.lean:146:0: 'adjoint_capacity_strict_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThetaV3/PrimeGaugeKoide.lean:147:0: 'sl_succ_zmod_traceless_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThetaV3/PrimeGaugeKoide.lean:148:0: 'sl2_f2_card_eq_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThetaV3/PrimeGaugeKoide.lean:149:0: 'koide_two_thirds_iff_equipartition' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5022/5042] Built ThetaV3.HorizonPerturbationBridge (17s)
+info: ThetaV3/HorizonPerturbationBridge.lean:186:0: 'model_v_entropy_rate_iff_vacuum_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThetaV3/HorizonPerturbationBridge.lean:187:0: 'cai_kim_apparent_horizon_attractor_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThetaV3/HorizonPerturbationBridge.lean:188:0: 'eq8_comoving_clock_perturbation_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5024/5042] Built ThetaV3.FailureRegimes (38s)
+info: ThetaV3/FailureRegimes.lean:448:0: 'doran_overextremal_and_overpumped_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThetaV3/FailureRegimes.lean:449:0: 'clock_duality_superluminal_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThetaV3/FailureRegimes.lean:450:0: 'maxwell_non4d_conformal_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThetaV3/FailureRegimes.lean:451:0: 'raw_portal_z2_parity_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThetaV3/FailureRegimes.lean:452:0: 'evanescent_primes_fail_waveguide' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThetaV3/FailureRegimes.lean:453:0: 'koide_negative_root_branch_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThetaV3/FailureRegimes.lean:454:0: 'model_v_pole_and_supercritical_unscreening' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThetaV3/FailureRegimes.lean:455:0: 'van_hove_endpoint_artifact_vs_midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5030/5042] Built ThetaV3.GaugeMetroAndSpectral (34s)
+info: ThetaV3/GaugeMetroAndSpectral.lean:615:0: 'gl2_f2_mulEquiv_perm_p1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThetaV3/GaugeMetroAndSpectral.lean:616:0: 'division_free_prime_counting_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThetaV3/GaugeMetroAndSpectral.lean:617:0: 'koide_positive_cone_quarter_circle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThetaV3/GaugeMetroAndSpectral.lean:618:0: 'prime_gauge_electroweak_and_freezeout_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThetaV3/GaugeMetroAndSpectral.lean:619:0: 'symmetron_screening_and_orbital_jump_invariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThetaV3/GaugeMetroAndSpectral.lean:620:0: 'lax_phillips_scattering_operator_identities' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5032/5042] Built ThetaV3.MasterBridge (16s)
+info: ThetaV3/MasterBridge.lean:192:0: 'master_integer_chain_and_uv_ir_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThetaV3/MasterBridge.lean:193:0: 'horndeski_g4_g5_gw_speed_and_screening_hierarchy' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5034/5042] Built ThetaV3.FlavorAndAnomaly (40s)
+info: ThetaV3/FlavorAndAnomaly.lean:390:0: 'sm_chiral_hypercharge_anomaly_uniqueness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThetaV3/FlavorAndAnomaly.lean:391:0: 'majorana_seesaw_charge_quantization_and_bl_drift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThetaV3/FlavorAndAnomaly.lean:392:0: 'canonical_hypercharge_normalization_and_24_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThetaV3/FlavorAndAnomaly.lean:393:0: 's3_quark_ckm_identity_and_weinberg_nni_rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThetaV3/FlavorAndAnomaly.lean:394:0: 'tm1_cobimaximal_pmns_sum_rules_and_tbm_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThetaV3/FlavorAndAnomaly.lean:395:0: 'sm_higgs_anomalous_dimension_sign_and_rg_overshoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5036/5042] Built ThetaV3.SpectralModularBridge (21s)
+info: ThetaV3/SpectralModularBridge.lean:299:0: 'ccm_finite_algebra_dim_24_and_unimodular_hypercharges' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThetaV3/SpectralModularBridge.lean:300:0: 's3_modular_koide_equipartition_and_fixed_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThetaV3/SpectralModularBridge.lean:301:0: 'sirlin_pdg_vev_ratio_nielsen_and_orbit_stabilizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5038/5042] Built ThetaV3.NonVacuityAudit (8.2s)
+info: ThetaV3/NonVacuityAudit.lean:163:0: 'nonvacuity_tier1_witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThetaV3/NonVacuityAudit.lean:164:0: 'nonvacuity_tier2_and_pillars_witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThetaV3/NonVacuityAudit.lean:165:0: 'nonvacuity_failure_regimes_witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThetaV3/NonVacuityAudit.lean:166:0: 'nonvacuity_complete_extensions_witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThetaV3/NonVacuityAudit.lean:191:0: 'nonvacuity_flavor_and_anomaly_witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ThetaV3/NonVacuityAudit.lean:243:0: 'nonvacuity_external_bridges_witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [5040/5042] Built ThetaV3 (2.9s)
+Build completed successfully (5042 jobs).

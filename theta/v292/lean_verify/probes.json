@@ -1,0 +1,53 @@
+{
+  "positive_control": true,
+  "diagnostics": {
+    "1": [
+      "unsolved goals"
+    ],
+    "2": [
+      "unsolved goals"
+    ],
+    "3": [
+      "unsolved goals"
+    ],
+    "4": [
+      "unsolved goals"
+    ],
+    "5": [
+      "Tactic `decide` proved that the proposition"
+    ],
+    "6": [
+      "linarith failed to find a contradiction"
+    ],
+    "7": [
+      "unsolved goals"
+    ],
+    "8": [
+      "linarith failed to find a contradiction"
+    ],
+    "9": [
+      "linarith failed to find a contradiction"
+    ],
+    "10": [
+      "unsolved goals"
+    ],
+    "11": [
+      "unsolved goals"
+    ],
+    "12": [
+      "unsolved goals"
+    ],
+    "13": [
+      "unsolved goals"
+    ],
+    "14": [
+      "unsolved goals"
+    ],
+    "15": [
+      "unsolved goals"
+    ],
+    "16": [
+      "unsolved goals"
+    ]
+  }
+}

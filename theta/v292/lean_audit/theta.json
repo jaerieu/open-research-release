@@ -1,0 +1,206 @@
+{
+  "audit_date": "2026-12-26",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "build": {
+    "command": "lake build",
+    "jobs": 5042,
+    "mathlib_cache": true,
+    "modules": 15,
+    "private_lemmas": 3,
+    "project_oleans_reused": false,
+    "public_theorems": 66,
+    "success": true,
+    "tolerance": null
+  },
+  "dependencies": {
+    "Cli": "50810f72af7618bee62fe9800dc26e806c188703",
+    "LeanSearchClient": "4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9",
+    "Qq": "ff055a2fcc835935e0ae607339b455a5f5896b4b",
+    "aesop": "66ff77cf0c4c898799e4b94d14db55f7a02d0c5a",
+    "batteries": "b4b25a3886a16daacaf6615c2eea7170a6e8f458",
+    "importGraph": "8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "plausible": "054b228ce0ac61d767c6e71ba73a24728f191b72",
+    "proofwidgets": "2f0f3520daeac2d9310ff25b7a877a0e5cdaa203"
+  },
+  "diagnostics": {
+    "claim_errors": 16,
+    "decide_failure": 1,
+    "linarith_failure": 3,
+    "positive_control": true,
+    "unsolved_goals": 12
+  },
+  "excluded": [
+    "v2.9.5 proofs",
+    "PhyslibBridge proofs",
+    "physical applicability"
+  ],
+  "git_commit": "a04ec49f63e8945ef69e2f16f3658c3bb511cf5e",
+  "git_describe": "v2.9.1-10-ga04ec49",
+  "lake_version": "5.0.0-src+611c117",
+  "lakefile_version": "0.1.0",
+  "lean_commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "origin": "v2.9.2-deductive-hardening",
+  "original_files_compared_with_git": 20,
+  "original_package_inputs": [
+    "lean_verify/ThetaV3/CoreTier1.lean",
+    "lean_verify/ThetaV3/CoreTier2Calculus.lean",
+    "lean_verify/ThetaV3/CosmoAndScreening.lean",
+    "lean_verify/ThetaV3/CurvedGravityAndAction.lean",
+    "lean_verify/ThetaV3/DeformedSemiring.lean",
+    "lean_verify/ThetaV3/FailureRegimes.lean",
+    "lean_verify/ThetaV3/FlavorAndAnomaly.lean",
+    "lean_verify/ThetaV3/GaugeMetroAndSpectral.lean",
+    "lean_verify/ThetaV3/HorizonPerturbationBridge.lean",
+    "lean_verify/ThetaV3/MasterBridge.lean",
+    "lean_verify/ThetaV3/ModelVDynamics.lean",
+    "lean_verify/ThetaV3/NonVacuityAudit.lean",
+    "lean_verify/ThetaV3/PrimeGaugeKoide.lean",
+    "lean_verify/ThetaV3/QuantumFoundations.lean",
+    "lean_verify/ThetaV3/SpectralModularBridge.lean",
+    "lean_verify/ThetaV3.lean",
+    "lean_verify/lake-manifest.json",
+    "lean_verify/lakefile.toml",
+    "lean_verify/lean-toolchain",
+    "lean_verify/verify_compiler_rejects_false.sh"
+  ],
+  "package_version": "2.9.1",
+  "platform": "x86_64-unknown-linux-gnu",
+  "python": "3.14.4",
+  "sha256": {
+    "lean_audit/ProbeNegations.lean": "0d248fc644f0f17aa1619a14ba14994f5ba293a14a0a2ea249907bdf5f903732",
+    "lean_audit/probe-negations.txt": "f80e01d4aadd113a86ea53c9a3fa032389070cc3890c26ef9d4e0201959d9350",
+    "lean_audit/theta-build.txt": "8e69e680558a7ccc2692ff7aeba6f9ed6d0e6fc93e58d37e75631296cc9759b0",
+    "lean_verify/ThetaV3.lean": "c54615f2bf53bd4e6ced5759e48f12564eef25f1dea22bad1eaf81494da6a80a",
+    "lean_verify/ThetaV3/CoreTier1.lean": "fca9a99308ef727e0fbe00278b37facd31bf67153aa704ec388be6b812c879cf",
+    "lean_verify/ThetaV3/CoreTier2Calculus.lean": "514c0ccecce64d1fe3ec3a55ab0ea385ce03f76a80fb8d91b51489c8e1ae6fc5",
+    "lean_verify/ThetaV3/CosmoAndScreening.lean": "d73baaebba063090bd1ed9e3a760633ca22f286703bcecf611f5e68c5907f51c",
+    "lean_verify/ThetaV3/CurvedGravityAndAction.lean": "14e58ff2e6e0526bd6b7460ca148a9f95e064a539e195d74885bb62754734397",
+    "lean_verify/ThetaV3/DeformedSemiring.lean": "1e523487ecdf39a27eb8a20342569051e8ff1c817c576dab5329d31fe25627e5",
+    "lean_verify/ThetaV3/FailureRegimes.lean": "c2a5b680cb941cd361ed3effa8b9878609c23db51a02b8030a661003dcb3868d",
+    "lean_verify/ThetaV3/FlavorAndAnomaly.lean": "b6c78403ff9ee852e261bc6143c0003c3fb16769a92b26d101a905033a1e699a",
+    "lean_verify/ThetaV3/GaugeMetroAndSpectral.lean": "e8e815ee99223cbe2566528f6676b417bbbffac9fd7e039c7c9542cdabb4fda2",
+    "lean_verify/ThetaV3/HorizonPerturbationBridge.lean": "39f9d5f5c5950b5870c897e4f9663c676f3f74e8264790ea645b7b51f58d1c38",
+    "lean_verify/ThetaV3/MasterBridge.lean": "fc5bd3a5a2021550d5e7f373ae95580ace57873711e43832c413af6245645c41",
+    "lean_verify/ThetaV3/ModelVDynamics.lean": "b20357f51a3e12462e5911ad86966024865272f67f681e2bfbc71e262e55fb93",
+    "lean_verify/ThetaV3/NonVacuityAudit.lean": "f75b280c48fb13e9e5f5337f9beb57d56408fbf06f556a464ca0465a3ecc87c0",
+    "lean_verify/ThetaV3/PrimeGaugeKoide.lean": "b12c7301757858e34489c1306d72ba326fc1df067d96f81441f2e34f05fc4468",
+    "lean_verify/ThetaV3/QuantumFoundations.lean": "836251f669bd07d2989429d1e3cb32b2f37e27278d713ea4d104e03e0bda55ac",
+    "lean_verify/ThetaV3/SpectralModularBridge.lean": "3bb67b56ecc57b66b6721d63ccd219b87b3b8b0c5d19c0ecd19590b4d31a08ff",
+    "lean_verify/check_probes.py": "36c66e9c7bb4803ec30ab41c43a851b35ada3ea26721297b856c8a3087e065fa",
+    "lean_verify/lake-manifest.json": "b40dc59286fb970a09bc8336de5804c7ef05327193ee6d0d293680035cd4c6fd",
+    "lean_verify/lakefile.toml": "f71e690514522652af0d2e55002f78367a568c58d42691149c35ed55e20cde81",
+    "lean_verify/lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+    "lean_verify/probes.json": "fcf36e0a1c4cf80aa2c893dcf55e462a20f31ddd68d97757303a96ff693aae03",
+    "lean_verify/verify_compiler_rejects_false.sh": "4b964daa6a8448b26f4127f405d1b520f3ca7ddeb22768f3d83a7cd3d486ed17"
+  },
+  "supplement": {
+    "authoring": "AI-assisted audit",
+    "certified_negations": 16,
+    "counts_towards_original_theorems": false
+  },
+  "theorem_names": {
+    "CoreTier1": [
+      "boltzmann_echo_invariant",
+      "clock_duality_and_curvature_cancellation",
+      "doran_donut_buffer_inequalities"
+    ],
+    "CoreTier2Calculus": [
+      "doran_smooth_horizon_calculus",
+      "maxwell_4d_conformal_uniqueness",
+      "type_ii1_entropy_elasticity_and_telescoping"
+    ],
+    "CosmoAndScreening": [
+      "dark_sector_horndeski_and_jordan_isolation",
+      "flrw_covariant_bianchi_conservation",
+      "helmholtz_dirichlet_chamber_screening",
+      "model_v_apparent_eos_phantom_crossing"
+    ],
+    "CurvedGravityAndAction": [
+      "dirichlet_3d_cavity_helmholtz_eigenmode",
+      "lie_invariant_one_form_ode_uniqueness",
+      "master_action_euler_lagrange_dark_sector",
+      "painleve_gullstrand_metric_and_kretschmann",
+      "torsion_free_unit_gradient_geodesic"
+    ],
+    "DeformedSemiring": [
+      "deformed_commutative_ring_laws",
+      "phi_k_bijection",
+      "two_leg_portal_zero_linear_coupling_and_parity"
+    ],
+    "FailureRegimes": [
+      "clock_duality_superluminal_failure",
+      "doran_overextremal_and_overpumped_failure",
+      "evanescent_primes_fail_waveguide",
+      "koide_negative_root_branch_failure",
+      "maxwell_non4d_conformal_failure",
+      "model_v_pole_and_supercritical_unscreening",
+      "raw_portal_z2_parity_failure",
+      "van_hove_endpoint_artifact_vs_midpoint"
+    ],
+    "FlavorAndAnomaly": [
+      "canonical_hypercharge_normalization_and_24_split",
+      "majorana_seesaw_charge_quantization_and_bl_drift",
+      "s3_quark_ckm_identity_and_weinberg_nni_rotation",
+      "sm_chiral_hypercharge_anomaly_uniqueness",
+      "sm_higgs_anomalous_dimension_sign_and_rg_overshoot",
+      "tm1_cobimaximal_pmns_sum_rules_and_tbm_boundary"
+    ],
+    "GaugeMetroAndSpectral": [
+      "division_free_prime_counting_identity",
+      "gl2_f2_mulEquiv_perm_p1",
+      "koide_positive_cone_quarter_circle",
+      "lax_phillips_scattering_operator_identities",
+      "prime_gauge_electroweak_and_freezeout_bounds",
+      "symmetron_screening_and_orbital_jump_invariance"
+    ],
+    "HorizonPerturbationBridge": [
+      "cai_kim_apparent_horizon_attractor_iff",
+      "eq8_comoving_clock_perturbation_closure",
+      "model_v_entropy_rate_iff_vacuum_decay"
+    ],
+    "MasterBridge": [
+      "horndeski_g4_g5_gw_speed_and_screening_hierarchy",
+      "master_integer_chain_and_uv_ir_bridge"
+    ],
+    "ModelVDynamics": [
+      "continuity_consistent_rsd_velocity_identity",
+      "model_v_jacobian_eigenvalues_and_lyapunov",
+      "model_v_simplex_invariance_and_fixed_points",
+      "observer_apparent_eos_derivative_and_cmb_crossing"
+    ],
+    "NonVacuityAudit": [
+      "nonvacuity_complete_extensions_witnesses",
+      "nonvacuity_external_bridges_witnesses",
+      "nonvacuity_failure_regimes_witnesses",
+      "nonvacuity_flavor_and_anomaly_witnesses",
+      "nonvacuity_tier1_witnesses",
+      "nonvacuity_tier2_and_pillars_witnesses"
+    ],
+    "PrimeGaugeKoide": [
+      "adjoint_capacity_strict_mono",
+      "koide_two_thirds_iff_equipartition",
+      "prime_waveguide_selects_2_3_5",
+      "sl2_f2_card_eq_six",
+      "sl_succ_zmod_traceless_card"
+    ],
+    "QuantumFoundations": [
+      "holographic_desitter_and_neutrino_scale_identity",
+      "quantum_darwinism_redundancy_and_purification",
+      "qutrit_qubit_offset_ratio_and_van_hove_recurrence",
+      "type_ii1_trace_and_uv_zeropoint_invariance",
+      "unitary_energy_conservation_vip2_safety"
+    ],
+    "SpectralModularBridge": [
+      "ccm_finite_algebra_dim_24_and_unimodular_hypercharges",
+      "s3_modular_koide_equipartition_and_fixed_points",
+      "sirlin_pdg_vev_ratio_nielsen_and_orbit_stabilizer"
+    ]
+  },
+  "timezone": "Australia/Brisbane"
+}

@@ -1,0 +1,141 @@
+{
+  "schema": "1.0",
+  "project": "avs",
+  "environment": {
+    "date_AEST": "2026-12-26",
+    "system": "Linux x86_64, AMD Ryzen 5 3500U",
+    "python": "3.14.4",
+    "packages": {
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "mpmath": "1.3.0",
+      "pytest": "9.2.0"
+    },
+    "gcc": "15.2.0",
+    "lean": [
+      "4.36.0",
+      "4.37.1"
+    ],
+    "openssl": "3.5.5",
+    "blas_threads": 1,
+    "note": "Local replay targets. Original device runs differ. See each README."
+  },
+  "experiment": {
+    "id": "avs-audit",
+    "scope": "Entry command exercises one subset. Use README for full reproduction. Outputs from private archives are summaries only.",
+    "entry": "python3 -B -m unittest discover -s tests -t . -v",
+    "inputs_code_and_results": [
+      {
+        "path": "avs/README.md",
+        "sha256": "58279b0c9ddca04f157b2fa2799c874b6927d4d2fa62073e0d86974d174cb851"
+      },
+      {
+        "path": "avs/avs_quota/__init__.py",
+        "sha256": "1d170457571909153f1c7aad982825b7e3d7eeead0910498e1db66d19ba759f4"
+      },
+      {
+        "path": "avs/avs_quota/__main__.py",
+        "sha256": "dcd1e775eabc10c6a7cc0c07118b0e7eeac3db41e392c84fe108066a1c25b026"
+      },
+      {
+        "path": "avs/avs_quota/agy_collector.py",
+        "sha256": "7688ef484b30e1ba90b40ba4d779c7b1afdcf77332bd651f4811cb4c8815fa02"
+      },
+      {
+        "path": "avs/avs_quota/cli.py",
+        "sha256": "675735bb7a96178e875fc6951e59fa10312620e4976f95d2309e0d62bab547ba"
+      },
+      {
+        "path": "avs/avs_quota/formatter.py",
+        "sha256": "00ae9e0993e5ae822517216c8aa5102e0d8447d71f6e87c951d88ed01091628c"
+      },
+      {
+        "path": "avs/avs_quota/manual_snapshot.py",
+        "sha256": "550cc010398a13896856e5daccc75fa685c86f949f1cdb97c1e50e814dc7ff51"
+      },
+      {
+        "path": "avs/avs_quota/models.py",
+        "sha256": "f9ca57fb3d2950b3b0b0c32745da6b53c9994bd2cb9524c4d8d25f4fed7e6cfb"
+      },
+      {
+        "path": "avs/avs_quota/openclaw_collector.py",
+        "sha256": "6cffe7233fae6c91e1c8217d8a72d06fe9e97086d150368ed3f63d7681397b2b"
+      },
+      {
+        "path": "avs/avs_quota/pools.py",
+        "sha256": "8df77d2c16a9a31c1ac721220c6a94fd91a43e0dd5c1771c93035391a034d4a7"
+      },
+      {
+        "path": "avs/avs_quota/recommender.py",
+        "sha256": "7492ff423573e9137ccff2d21a14d33a77b0bb2707683ac683f3c876b4ac7a0c"
+      },
+      {
+        "path": "avs/avs_quota/security.py",
+        "sha256": "852f3d973b947086a79359caf0656389f4eb1a8c9ca7e0351851ada165466512"
+      },
+      {
+        "path": "avs/avs_quota/storage.py",
+        "sha256": "ef9d1604b2b59c2799a96364970a5c57b213ddc5a4b18193e91cc55f903a7602"
+      },
+      {
+        "path": "avs/avs_quota/time_utils.py",
+        "sha256": "2729b53af10b7e6de350ba1a4eddb01e2c1b8dc165ce17a0779e48beef0197a3"
+      },
+      {
+        "path": "avs/avs_quota_cli.py",
+        "sha256": "dab52afc959ba1aeec19d062f70da5d500e3b50ea6277a09cf02af9259f0ebed"
+      },
+      {
+        "path": "avs/tests/__init__.py",
+        "sha256": "031ef9891a9d48e3ffb494a4b8ad2dc495b5a439afd339de6467e5cf90b607fd"
+      },
+      {
+        "path": "avs/tests/helpers.py",
+        "sha256": "d4e34d3d6f709599011070c85c9f1e5a820cc765df0a2311f839e892c296e6c8"
+      },
+      {
+        "path": "avs/tests/test_agy_collector.py",
+        "sha256": "87c881b6354a295b5db139b8ce6aa3e6928eb20c54a67e73e648e387d8a86e26"
+      },
+      {
+        "path": "avs/tests/test_cli.py",
+        "sha256": "24312965e3fb6b0dfb489656c7f9d7aec72f255eb59083a7da040fb694160bc4"
+      },
+      {
+        "path": "avs/tests/test_manual_and_storage.py",
+        "sha256": "04379e85733d135578d53d9f88c0c6e613fe2467b941c919c89cbdd0e4fdf3a6"
+      },
+      {
+        "path": "avs/tests/test_openclaw_collector.py",
+        "sha256": "f60a89b75e4968d23f295c5bff44fe0300bcba6851e973ba7b8571f64c43676d"
+      },
+      {
+        "path": "avs/tests/test_pools_and_recommender.py",
+        "sha256": "e677efd53987a9d209f3705fd8efc27fa21d483a7fdbf6c37e5c5ef6f31dce57"
+      },
+      {
+        "path": "avs/tests/test_time_and_security.py",
+        "sha256": "7a54d6efeb3d6882aa090e629eb56a1e42e0210ce00d80c82e72af0d6a5896c4"
+      }
+    ]
+  },
+  "claims": [
+    "AVS-01",
+    "AVS-02",
+    "AVS-03",
+    "AVS-04",
+    "AVS-05",
+    "AVS-06",
+    "AVS-07",
+    "AVS-08",
+    "AVS-09",
+    "AVS-10"
+  ],
+  "unresolved": [
+    "AVS-05",
+    "AVS-08"
+  ],
+  "counterexamples": [],
+  "release_tag": "v1.0.0",
+  "repository": "https://github.com/jaerieu/open-research-release"
+}

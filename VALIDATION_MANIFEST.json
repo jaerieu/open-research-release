@@ -1,0 +1,285 @@
+{
+  "release_tag": "v1.0.0",
+  "runs": [
+    {
+      "project": "zq-engine",
+      "gate_id": "gate:zq-engine",
+      "edition": "public",
+      "command": "python3 check.py",
+      "cwd": "zq-engine",
+      "tolerance": "로그 차원 절대 0.001, 행 수와 빈도 정확",
+      "inputs": [
+        {
+          "path": "zq-engine/README.md",
+          "sha256": "d2c6ed885e10c83d4d2d6f116d0fceefd1c09a6223a23535950cfce7d5c3310f"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "zq-engine/results.json",
+          "sha256": "0a07752de2bcb5a4327016d15954ae73c93caca14d6e43f5a440c6b8f2ade2a0"
+        }
+      ]
+    },
+    {
+      "project": "ccz",
+      "gate_id": "gate:ccz",
+      "edition": "public",
+      "command": "OPENBLAS_NUM_THREADS=1 python3 crosscheck.py",
+      "cwd": "ccz",
+      "tolerance": "기준 반올림과 절대 6e-9 이내",
+      "inputs": [
+        {
+          "path": "ccz/README.md",
+          "sha256": "ac7fa4dc4df552380251c5c8521328cb84a5825a80c11ebfc94c2277b2d44e7a"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "ccz/results.json",
+          "sha256": "be710ae74f6ce6ebf90b47f36ebb59925b689b9bf3bfb78546a7bdb31cc95b6a"
+        }
+      ]
+    },
+    {
+      "project": "zq-cpu",
+      "gate_id": "gate:zq-cpu",
+      "edition": "public",
+      "command": "sh test.sh",
+      "cwd": "zq-cpu",
+      "tolerance": "직렬화 크기·CRC 및 612개 블록 정확 비교, 처리량은 관찰값",
+      "inputs": [
+        {
+          "path": "zq-cpu/README.md",
+          "sha256": "20647ea86be9341d946e5cecd13921ae229c3d6d9c27dedda55f092e1bf7ed7a"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "zq-cpu/HANDOVER.json",
+          "sha256": "7bab004016cbbc3e14d824df4d0e5c0ca84e63b6c90eca6f1c640633eb735ab2"
+        }
+      ]
+    },
+    {
+      "project": "defensive",
+      "gate_id": "gate:defensive",
+      "edition": "public",
+      "command": "python3 roundtrip.py",
+      "cwd": "defensive",
+      "tolerance": "각 32바이트 완전 일치",
+      "inputs": [
+        {
+          "path": "defensive/README.md",
+          "sha256": "f0b8548373d8dade5b2cdd9e014ac8aed049d93bb4319f46971cd460b7dd8545"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "defensive/roundtrip.json",
+          "sha256": "ea9dcee83a1a1fe83290ae3cfee3d12ca16946d531f3182610b33a8fb3fea244"
+        }
+      ]
+    },
+    {
+      "project": "theta",
+      "gate_id": "gate:theta",
+      "edition": "public",
+      "command": "cd v292 && PYTHONPATH=src python3 -B -m pytest -p no:cacheprovider",
+      "cwd": "theta",
+      "tolerance": "pytest 각 테스트 기준, Lean 오류 0, W4 절대 1e-7 상대 1e-8",
+      "inputs": [
+        {
+          "path": "theta/README.md",
+          "sha256": "0247dfeb66b91095a5a761e9fb94ff08052f64adbbb436f2143f1085104460c7"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "theta/w4/replay.json",
+          "sha256": "be81a705a058265a61c360e2af99f045ba178f011512e908f8cf2e95c2e35a67"
+        }
+      ]
+    },
+    {
+      "project": "colab",
+      "gate_id": "gate:colab",
+      "edition": "public",
+      "command": "OPENBLAS_NUM_THREADS=1 python3 -B check.py",
+      "cwd": "colab",
+      "tolerance": "SU(5) 1e-11, 소규모 진화 평균 1e-6, 각 세부 기준은 본문",
+      "inputs": [
+        {
+          "path": "colab/README.md",
+          "sha256": "06774bb58b324b28651b35ac94b45a6d32014d8d56323962f7de9ba7ee08f2fa"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "colab/results.json",
+          "sha256": "ce0cf5f6f6f650f308c54c0f940814f33c5931519c762b9294c7e72a9a12ebd7"
+        }
+      ]
+    },
+    {
+      "project": "pixel",
+      "gate_id": "gate:pixel",
+      "edition": "public",
+      "command": "python3 check.py",
+      "cwd": "pixel",
+      "tolerance": "45자리, 최대 잔차 약 1.05e-11. 좌표 전수성과는 별개",
+      "inputs": [
+        {
+          "path": "pixel/README.md",
+          "sha256": "f03164391279700fc20eff57288a6a9df454288d00cb756a57ff838be580ba36"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "pixel/results.json",
+          "sha256": "d2541251765aa801660506d4c52d527f2758803ce69cd7add437d686eb97751a"
+        }
+      ]
+    },
+    {
+      "project": "codes",
+      "gate_id": "gate:codes",
+      "edition": "public",
+      "command": "python3 -B -m unittest -v test_codes test_full",
+      "cwd": "codes",
+      "tolerance": "정수와 유리수 정확, JSON 구조·해시 비교",
+      "inputs": [
+        {
+          "path": "codes/README.md",
+          "sha256": "c3948fdb44b7cd4365b294e89659373b1e57fd6fb1c616d37958a78b2f7d1662"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "codes/results.json",
+          "sha256": "814586f668904a67fce3c176c0f4aa5a3d460cd3b2c3cd1dbec99cc23820063b"
+        }
+      ]
+    },
+    {
+      "project": "gyeol-web",
+      "gate_id": "gate:gyeol-web",
+      "edition": "public",
+      "command": "python3 audit.py && python3 selection.py",
+      "cwd": "gyeol-web",
+      "tolerance": "정수 정확, 대응표 상대 오차 1e-12. 웹과 원표 재실행은 README 참조",
+      "inputs": [
+        {
+          "path": "gyeol-web/README.md",
+          "sha256": "5f79bb92e50e90c795923a72fec1c67aa81f7bb43823c0a234a8f9b1f7cc8577"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "gyeol-web/results.json",
+          "sha256": "7c9e16985d53daf9af031ec46f8cbf4ea3f6ff793c22ead34bd9505118f8635e"
+        }
+      ]
+    },
+    {
+      "project": "epistemics",
+      "gate_id": "gate:epistemics",
+      "edition": "public",
+      "command": "python3 check.py",
+      "cwd": "epistemics",
+      "tolerance": "원 집계 재채점 1e-12, 정산 수 정확",
+      "inputs": [
+        {
+          "path": "epistemics/README.md",
+          "sha256": "01077e1c42e6025992a1cbfe8e4583e568c2c898c0199974971556807c8c5b8d"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "epistemics/results.json",
+          "sha256": "115bc470b1cf0d3a8d9b17f417c6a18c4d77e12e9f29db9aeabfc837f278e605"
+        }
+      ]
+    },
+    {
+      "project": "avs",
+      "gate_id": "gate:avs",
+      "edition": "public",
+      "command": "python3 -B -m unittest discover -s tests -t . -v",
+      "cwd": "avs",
+      "tolerance": "39개 테스트와 별도 경계 5건 정확",
+      "inputs": [
+        {
+          "path": "avs/README.md",
+          "sha256": "28c1df34078f4595f07c9509eaed665aedcbc15704be3bb455f98b3d02b9b635"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "avs/HANDOVER.json",
+          "sha256": "050f8f854374e2a306753c48403bcbc7300f1029f5db538ea20c9e6c430fc192"
+        }
+      ]
+    },
+    {
+      "project": "heri",
+      "gate_id": "gate:heri",
+      "edition": "public",
+      "command": "python3 -B -m unittest -v test_metrics && python3 metrics.py",
+      "cwd": "heri",
+      "tolerance": "요약 오차 0.00000501 m/s² 이내, 합성 일치 수 정확",
+      "inputs": [
+        {
+          "path": "heri/README.md",
+          "sha256": "e81ecfb1b593fb891a93d6b8dced7f11645ce30d844dd0f0a8c5b1c74383d9a3"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "heri/summary.json",
+          "sha256": "c12d96b6c581a4cbedc2e4112db57f0be58c946c59589b043bb99671fbb14ac2"
+        }
+      ]
+    },
+    {
+      "project": "qvm",
+      "gate_id": "gate:qvm",
+      "edition": "public",
+      "command": "python3 check.py",
+      "cwd": "qvm",
+      "tolerance": "bpw 0.005, 계측 비율 0.01, 수락 비율 0.002 이내",
+      "inputs": [
+        {
+          "path": "qvm/README.md",
+          "sha256": "5c5ec2ea6cc6b7174d858aa504ea736c4f98072a032d13b7d00acbc180cdf452"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "qvm/results.json",
+          "sha256": "f43dbfec6a6c8f55fc9638291569f5a971515ad53d8658b9532b2a7a209e8091"
+        }
+      ]
+    },
+    {
+      "project": "theta-ai",
+      "gate_id": "gate:theta-ai",
+      "edition": "public",
+      "command": "python3 check.py",
+      "cwd": "theta-ai",
+      "tolerance": "부호 순열 비교 1e-15 여유, 세부 평균은 JSON",
+      "inputs": [
+        {
+          "path": "theta-ai/README.md",
+          "sha256": "fc8b88e1495dea717fe8b8ac1648b9abaa4c03d6454f44ce45001076a85c84fd"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "theta-ai/results.json",
+          "sha256": "af667ac472f61ec199c5c7a4367b2449aad31457c58542dabb9ef067024736f2"
+        }
+      ]
+    }
+  ]
+}
