@@ -1,4 +1,4 @@
-# Claim Ledger (`v1.1.0` · 90 Scoped Research Claims)
+# Claim Ledger (`v1.1.1` · 90 Scoped Research Claims)
 
 Concept DOI: `https://doi.org/10.5281/zenodo.25645298`
 

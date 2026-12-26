@@ -6,7 +6,7 @@ authors:
   - family-names: Rieu
     given-names: Jaehoon
     orcid: "https://orcid.org/0009-0004-2111-918X"
-version: "1.1.0"
+version: "1.1.1"
 date-released: "2026-12-26"
 doi: "10.5281/zenodo.25645298"
 identifiers:

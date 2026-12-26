@@ -60,6 +60,6 @@
   "counterexamples": [
     "PIX-02"
   ],
-  "release_tag": "v1.1.0",
+  "release_tag": "v1.1.1",
   "repository": "https://github.com/jaerieu/open-research-release"
 }
