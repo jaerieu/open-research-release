@@ -1,6 +1,6 @@
 {
   "title": "Open Research Release — Verification Archives, Counterexamples, and Dual-Site Portals",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "upload_type": "software",
   "access_right": "open",
   "license": "other-open",
@@ -11,7 +11,7 @@
       "orcid": "0009-0004-2111-918X"
     }
   ],
-  "description": "<p>Unified open research archive comprising 14 research bundles and 90 scoped claims (40 VERIFIED, 2 FORMALLY_PROVEN, 9 REPRODUCED, 8 PARTIALLY_VERIFIED, 15 UNVERIFIED, 1 HYPOTHESIS, 14 REFUTED, 1 DEPRECATED) with offline verification scripts, SHA-256 manifests, per-file license map (<code>LICENSES/map.json</code>), and dual-site portals at <a href=\"https://zerothquint.dev/\">zerothquint.dev</a> and <a href=\"https://gyeol.link/\">gyeol.link</a>.</p><p><strong>Scope &amp; Boundaries:</strong> Local reproduction does not imply external peer review; author-specific <code>0 = &Theta;</code> Physlib bridges remain 0/3 verified (3/3 unverified, commit <code>5a77dced</code> unrecovered). Mixed-license archive: see <code>LICENSE</code>, <code>NOTICE</code>, and <code>LICENSES/map.json</code> for per-path SPDX terms (MIT, Apache-2.0, CC-BY-4.0, upstream ggml/Theta notices).</p>",
+  "description": "<p><strong>Open Research Release v1.1.0</strong> — 3-model editorial redesign (Gemini, Astra 6.3, Claude Opus 5.5) of both live research portals (<a href=\"https://zerothquint.dev/\">zerothquint.dev</a> and <a href=\"https://gyeol.link/\">gyeol.link</a>), full bilingual KO/EN parity, strict zero-inline CSP + HSTS, 100% JSON-derived scientific exhibits fixing 7 v1.0.0 data/visual defects, and embedded Zenodo Concept DOIs.</p><p>Comprises 14 research bundles and 90 scoped claims (40 VERIFIED, 2 FORMALLY_PROVEN, 9 REPRODUCED, 8 PARTIALLY_VERIFIED, 15 UNVERIFIED, 1 HYPOTHESIS, 14 REFUTED, 1 DEPRECATED). Local reproduction does not imply external peer review; author-specific <code>0 = &Theta;</code> Physlib bridges remain 0/3 verified (3/3 unverified).</p>",
   "keywords": [
     "Open Research",
     "Reproducibility",
@@ -26,7 +26,7 @@
   "language": "eng",
   "related_identifiers": [
     {
-      "identifier": "https://github.com/jaerieu/open-research-release",
+      "identifier": "https://github.com/jaerieu/open-research-release/releases/tag/v1.1.0",
       "relation": "isSupplementTo",
       "scheme": "url"
     },
@@ -46,5 +46,5 @@
       "scheme": "doi"
     }
   ],
-  "notes": "Mixed-license archive governed per path by LICENSES/map.json (MIT, Apache-2.0, CC-BY-4.0). AI-assisted audit & verification prepared with OpenAI Codex and Google Antigravity."
+  "notes": "Mixed-license archive governed per path by LICENSES/map.json (MIT, Apache-2.0, CC-BY-4.0)."
 }

@@ -1,6 +1,6 @@
 {
-  "schema_version": "1.0.0",
-  "release_tag": "v1.0.0",
+  "schema_version": "1.1.0",
+  "release_tag": "v1.1.0",
   "repository": "https://github.com/jaerieu/open-research-release",
   "portal": "https://zerothquint.dev/",
   "count": 90,
@@ -21,8 +21,10 @@
         }
       ],
       "method": "Offline replay and audit under zq-engine/README.md (zq-engine-audit).",
-      "limitations": "Scoped to pinned inputs in zq-engine/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "ZQ-02",
@@ -40,8 +42,10 @@
         }
       ],
       "method": "Offline replay and audit under zq-engine/README.md (zq-engine-audit).",
-      "limitations": "Scoped to pinned inputs in zq-engine/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "47 of 80 historical WINs lacked an external comparator; 22 speed wins also beat full wall time.",
+      "related": [],
+      "limitations_ko": "과거 WIN 80건 중 47건은 외부 비교 상대 없음; 속도 승리 중 전체 시간 우세는 22건.",
+      "limitations_en": "47 of 80 historical WINs lacked an external comparator; 22 speed wins also beat full wall time."
     },
     {
       "id": "ZQ-03",
@@ -59,8 +63,10 @@
         }
       ],
       "method": "Offline replay and audit under zq-engine/README.md (zq-engine-audit).",
-      "limitations": "Scoped to pinned inputs in zq-engine/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "ZQ-04",
@@ -78,8 +84,10 @@
         }
       ],
       "method": "Offline replay and audit under zq-engine/README.md (zq-engine-audit).",
-      "limitations": "Scoped to pinned inputs in zq-engine/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "ZQ-05",
@@ -97,8 +105,10 @@
         }
       ],
       "method": "Offline replay and audit under zq-engine/README.md (zq-engine-audit).",
-      "limitations": "Scoped to pinned inputs in zq-engine/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "ZQ-06",
@@ -116,8 +126,10 @@
         }
       ],
       "method": "Offline replay and audit under zq-engine/README.md (zq-engine-audit).",
-      "limitations": "Scoped to pinned inputs in zq-engine/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "CCZ-01",
@@ -139,8 +151,10 @@
         }
       ],
       "method": "Offline replay and audit under ccz/README.md (ccz-audit).",
-      "limitations": "Scoped to pinned inputs in ccz/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "CCZ-02",
@@ -162,8 +176,10 @@
         }
       ],
       "method": "Offline replay and audit under ccz/README.md (ccz-audit).",
-      "limitations": "Scoped to pinned inputs in ccz/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Measured: 0.99 (0.999029, 0.000108), 1.01 (0.999019, 0.000109); physical hardware unverified.",
+      "related": [],
+      "limitations_ko": "실측: 0.99(0.999029, 0.000108), 1.01(0.999019, 0.000109); 실기기 검증 미수행.",
+      "limitations_en": "Measured: 0.99 (0.999029, 0.000108), 1.01 (0.999019, 0.000109); physical hardware unverified."
     },
     {
       "id": "CCZ-03",
@@ -185,8 +201,10 @@
         }
       ],
       "method": "Offline replay and audit under ccz/README.md (ccz-audit).",
-      "limitations": "Scoped to pinned inputs in ccz/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "CPU-01",
@@ -204,8 +222,10 @@
         }
       ],
       "method": "Offline replay and audit under zq-cpu/README.md (zq-cpu-audit).",
-      "limitations": "Scoped to pinned inputs in zq-cpu/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "CPU-02",
@@ -227,8 +247,10 @@
         }
       ],
       "method": "Offline replay and audit under zq-cpu/README.md (zq-cpu-audit).",
-      "limitations": "Scoped to pinned inputs in zq-cpu/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "CPU-03",
@@ -254,8 +276,10 @@
         }
       ],
       "method": "Offline replay and audit under zq-cpu/README.md (zq-cpu-audit).",
-      "limitations": "Scoped to pinned inputs in zq-cpu/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "CPU-04",
@@ -281,8 +305,10 @@
         }
       ],
       "method": "Offline replay and audit under zq-cpu/README.md (zq-cpu-audit).",
-      "limitations": "Scoped to pinned inputs in zq-cpu/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Ryzen 5 3500U AVX2 16,384-block median only; ARM NEON and full-model quality unverified.",
+      "related": [],
+      "limitations_ko": "Ryzen 5 3500U AVX2 16,384블록 중앙값 기준; ARM NEON 및 전체 모델 품질 미검증.",
+      "limitations_en": "Ryzen 5 3500U AVX2 16,384-block median only; ARM NEON and full-model quality unverified."
     },
     {
       "id": "CPU-05",
@@ -308,8 +334,10 @@
         }
       ],
       "method": "Offline replay and audit under zq-cpu/README.md (zq-cpu-audit).",
-      "limitations": "Scoped to pinned inputs in zq-cpu/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "DEF-01",
@@ -327,8 +355,10 @@
         }
       ],
       "method": "Offline replay and audit under defensive/README.md (defensive-audit).",
-      "limitations": "Scoped to pinned inputs in defensive/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "DEF-02",
@@ -346,8 +376,10 @@
         }
       ],
       "method": "Offline replay and audit under defensive/README.md (defensive-audit).",
-      "limitations": "Scoped to pinned inputs in defensive/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "DEF-03",
@@ -365,8 +397,10 @@
         }
       ],
       "method": "Offline replay and audit under defensive/README.md (defensive-audit).",
-      "limitations": "Scoped to pinned inputs in defensive/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "DEF-04",
@@ -384,8 +418,10 @@
         }
       ],
       "method": "Offline replay and audit under defensive/README.md (defensive-audit).",
-      "limitations": "Scoped to pinned inputs in defensive/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "DEF-05",
@@ -403,8 +439,10 @@
         }
       ],
       "method": "Offline replay and audit under defensive/README.md (defensive-audit).",
-      "limitations": "Scoped to pinned inputs in defensive/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "TH-01",
@@ -442,8 +480,10 @@
         }
       ],
       "method": "Offline replay and audit under theta/README.md (theta-audit).",
-      "limitations": "Scoped to pinned inputs in theta/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "TH-02",
@@ -465,8 +505,10 @@
         }
       ],
       "method": "Offline replay and audit under theta/README.md (theta-audit).",
-      "limitations": "Scoped to pinned inputs in theta/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "TH-03",
@@ -484,8 +526,10 @@
         }
       ],
       "method": "Offline replay and audit under theta/README.md (theta-audit).",
-      "limitations": "Scoped to pinned inputs in theta/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Original commit 5a77dced unrecovered; author-specific Physlib bridges remain 0/3 verified (3/3 unverified).",
+      "related": [],
+      "limitations_ko": "원본 커밋 5a77dced 미회수로 저자 고유 Physlib 브리지 0/3 검증(3/3 미검증).",
+      "limitations_en": "Original commit 5a77dced unrecovered; author-specific Physlib bridges remain 0/3 verified (3/3 unverified)."
     },
     {
       "id": "TH-04",
@@ -503,8 +547,10 @@
         }
       ],
       "method": "Offline replay and audit under theta/README.md (theta-audit).",
-      "limitations": "Scoped to pinned inputs in theta/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "TH-05",
@@ -542,8 +588,10 @@
         }
       ],
       "method": "Offline replay and audit under theta/README.md (theta-audit).",
-      "limitations": "Scoped to pinned inputs in theta/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "TH-06",
@@ -581,8 +629,10 @@
         }
       ],
       "method": "Offline replay and audit under theta/README.md (theta-audit).",
-      "limitations": "Scoped to pinned inputs in theta/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "TH-07",
@@ -620,8 +670,10 @@
         }
       ],
       "method": "Offline replay and audit under theta/README.md (theta-audit).",
-      "limitations": "Scoped to pinned inputs in theta/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "TH-08",
@@ -639,8 +691,10 @@
         }
       ],
       "method": "Offline replay and audit under theta/README.md (theta-audit).",
-      "limitations": "Scoped to pinned inputs in theta/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "TH-09",
@@ -659,7 +713,9 @@
       ],
       "method": "Offline replay and audit under theta/README.md (theta-audit).",
       "limitations": "Original W4 emcee certificate records max_r_hat=1.01002 and r_hat_pass_lt_1p01=false (fails strict <1.01 criterion).",
-      "related": []
+      "related": [],
+      "limitations_ko": "원 W4 emcee 인증서 기록: max_r_hat = 1.01002, r_hat_pass_lt_1p01 = false (엄격 <1.01 미달).",
+      "limitations_en": "Original W4 emcee certificate records max_r_hat=1.01002 and r_hat_pass_lt_1p01=false (fails strict <1.01 criterion)."
     },
     {
       "id": "TH-10",
@@ -681,8 +737,10 @@
         }
       ],
       "method": "Offline replay and audit under theta/README.md (theta-audit).",
-      "limitations": "Scoped to pinned inputs in theta/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "TH-11",
@@ -700,8 +758,10 @@
         }
       ],
       "method": "Offline replay and audit under theta/README.md (theta-audit).",
-      "limitations": "Scoped to pinned inputs in theta/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "TH-12",
@@ -735,8 +795,10 @@
         }
       ],
       "method": "Offline replay and audit under theta/README.md (theta-audit).",
-      "limitations": "Scoped to pinned inputs in theta/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Upstream Physlib 98/98 .olean cache hashes match; 3 author-specific bridges remain untyped/unverified.",
+      "related": [],
+      "limitations_ko": "상위 Physlib 98/98 .olean 캐시 해시는 일치하지만 저자 고유 브리지 3건은 타입 미검사.",
+      "limitations_en": "Upstream Physlib 98/98 .olean cache hashes match; 3 author-specific bridges remain untyped/unverified."
     },
     {
       "id": "COL-01",
@@ -758,8 +820,10 @@
         }
       ],
       "method": "Offline replay and audit under colab/README.md (colab-audit).",
-      "limitations": "Scoped to pinned inputs in colab/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "COL-02",
@@ -781,8 +845,10 @@
         }
       ],
       "method": "Offline replay and audit under colab/README.md (colab-audit).",
-      "limitations": "Scoped to pinned inputs in colab/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "COL-03",
@@ -804,8 +870,10 @@
         }
       ],
       "method": "Offline replay and audit under colab/README.md (colab-audit).",
-      "limitations": "Scoped to pinned inputs in colab/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "COL-04",
@@ -827,8 +895,10 @@
         }
       ],
       "method": "Offline replay and audit under colab/README.md (colab-audit).",
-      "limitations": "Scoped to pinned inputs in colab/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "COL-05",
@@ -850,8 +920,10 @@
         }
       ],
       "method": "Offline replay and audit under colab/README.md (colab-audit).",
-      "limitations": "Scoped to pinned inputs in colab/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "COL-06",
@@ -873,8 +945,10 @@
         }
       ],
       "method": "Offline replay and audit under colab/README.md (colab-audit).",
-      "limitations": "Scoped to pinned inputs in colab/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "COL-07",
@@ -896,8 +970,10 @@
         }
       ],
       "method": "Offline replay and audit under colab/README.md (colab-audit).",
-      "limitations": "Scoped to pinned inputs in colab/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "COL-08",
@@ -919,8 +995,10 @@
         }
       ],
       "method": "Offline replay and audit under colab/README.md (colab-audit).",
-      "limitations": "Scoped to pinned inputs in colab/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "PIX-01",
@@ -938,8 +1016,10 @@
         }
       ],
       "method": "Offline replay and audit under pixel/README.md (pixel-audit).",
-      "limitations": "Scoped to pinned inputs in pixel/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "PIX-02",
@@ -957,8 +1037,10 @@
         }
       ],
       "method": "Offline replay and audit under pixel/README.md (pixel-audit).",
-      "limitations": "Scoped to pinned inputs in pixel/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "At zeta(s)=0 the geometric sum equals 1; provides no evidence for or against the Riemann Hypothesis.",
+      "related": [],
+      "limitations_ko": "ζ(s)=0일 때 유한 기하급수 합은 1이며 리만 가설(RH)의 증명·반례가 아닙니다.",
+      "limitations_en": "At zeta(s)=0 the geometric sum equals 1; provides no evidence for or against the Riemann Hypothesis."
     },
     {
       "id": "PIX-03",
@@ -976,8 +1058,10 @@
         }
       ],
       "method": "Offline replay and audit under pixel/README.md (pixel-audit).",
-      "limitations": "Scoped to pinned inputs in pixel/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "PIX-04",
@@ -995,8 +1079,10 @@
         }
       ],
       "method": "Offline replay and audit under pixel/README.md (pixel-audit).",
-      "limitations": "Scoped to pinned inputs in pixel/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "PIX-05",
@@ -1014,8 +1100,10 @@
         }
       ],
       "method": "Offline replay and audit under pixel/README.md (pixel-audit).",
-      "limitations": "Scoped to pinned inputs in pixel/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "CWC-01",
@@ -1045,8 +1133,10 @@
         }
       ],
       "method": "Offline replay and audit under codes/README.md (codes-audit).",
-      "limitations": "Scoped to pinned inputs in codes/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "CWC-02",
@@ -1076,8 +1166,10 @@
         }
       ],
       "method": "Offline replay and audit under codes/README.md (codes-audit).",
-      "limitations": "Scoped to pinned inputs in codes/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "CWC-03",
@@ -1107,8 +1199,10 @@
         }
       ],
       "method": "Offline replay and audit under codes/README.md (codes-audit).",
-      "limitations": "Scoped to pinned inputs in codes/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "CWC-04",
@@ -1138,8 +1232,10 @@
         }
       ],
       "method": "Offline replay and audit under codes/README.md (codes-audit).",
-      "limitations": "Scoped to pinned inputs in codes/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "CWC-05",
@@ -1169,8 +1265,10 @@
         }
       ],
       "method": "Offline replay and audit under codes/README.md (codes-audit).",
-      "limitations": "Scoped to pinned inputs in codes/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "CWC-06",
@@ -1200,8 +1298,10 @@
         }
       ],
       "method": "Offline replay and audit under codes/README.md (codes-audit).",
-      "limitations": "Scoped to pinned inputs in codes/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "CWC-07",
@@ -1219,8 +1319,10 @@
         }
       ],
       "method": "Offline replay and audit under codes/README.md (codes-audit).",
-      "limitations": "Scoped to pinned inputs in codes/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "CWC-08",
@@ -1238,8 +1340,10 @@
         }
       ],
       "method": "Offline replay and audit under codes/README.md (codes-audit).",
-      "limitations": "Scoped to pinned inputs in codes/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Applies strictly to single exchanges removing 0–6 words from fixed 646H; global optimum and multi-step moves remain open.",
+      "related": [],
+      "limitations_ko": "고정 646H에서 0–6개 제거 단일 교환에만 해당하며, 전역 최적 크기 및 다단계 교환은 미해결.",
+      "limitations_en": "Applies strictly to single exchanges removing 0–6 words from fixed 646H; global optimum and multi-step moves remain open."
     },
     {
       "id": "CWC-09",
@@ -1257,8 +1361,10 @@
         }
       ],
       "method": "Offline replay and audit under codes/README.md (codes-audit).",
-      "limitations": "Scoped to pinned inputs in codes/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "CWC-10",
@@ -1276,8 +1382,10 @@
         }
       ],
       "method": "Offline replay and audit under codes/README.md (codes-audit).",
-      "limitations": "Scoped to pinned inputs in codes/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "CWC-11",
@@ -1295,8 +1403,10 @@
         }
       ],
       "method": "Offline replay and audit under codes/README.md (codes-audit).",
-      "limitations": "Scoped to pinned inputs in codes/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "CWC-12",
@@ -1314,8 +1424,10 @@
         }
       ],
       "method": "Offline replay and audit under codes/README.md (codes-audit).",
-      "limitations": "Scoped to pinned inputs in codes/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Distance-8 count favors 646H (465 vs 620), but total conflict density reverses (2.321% vs 1.597%).",
+      "related": [],
+      "limitations_ko": "거리 8 차분만 보면 646H(465)<527(620)이나, 전체 충돌 밀도는 2.321% vs 1.597%로 역전됨.",
+      "limitations_en": "Distance-8 count favors 646H (465 vs 620), but total conflict density reverses (2.321% vs 1.597%)."
     },
     {
       "id": "GYC-01",
@@ -1333,8 +1445,10 @@
         }
       ],
       "method": "Offline replay and audit under gyeol-web/README.md (gyeol-web-audit).",
-      "limitations": "Scoped to pinned inputs in gyeol-web/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "GYC-02",
@@ -1352,8 +1466,10 @@
         }
       ],
       "method": "Offline replay and audit under gyeol-web/README.md (gyeol-web-audit).",
-      "limitations": "Scoped to pinned inputs in gyeol-web/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "GYC-03",
@@ -1371,8 +1487,10 @@
         }
       ],
       "method": "Offline replay and audit under gyeol-web/README.md (gyeol-web-audit).",
-      "limitations": "Scoped to pinned inputs in gyeol-web/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "GYC-04",
@@ -1390,8 +1508,10 @@
         }
       ],
       "method": "Offline replay and audit under gyeol-web/README.md (gyeol-web-audit).",
-      "limitations": "Scoped to pinned inputs in gyeol-web/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Stage 2B confirmed only up to audit_gen 4/96; main-gate status remains undetermined.",
+      "related": [],
+      "limitations_ko": "Stage 2B는 audit_gen 4/96까지만 확인됨; 본관문 통과 여부 미정.",
+      "limitations_en": "Stage 2B confirmed only up to audit_gen 4/96; main-gate status remains undetermined."
     },
     {
       "id": "GYW-01",
@@ -1417,8 +1537,10 @@
         }
       ],
       "method": "Offline replay and audit under gyeol-web/README.md (gyeol-web-audit).",
-      "limitations": "Scoped to pinned inputs in gyeol-web/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "GYW-02",
@@ -1440,8 +1562,10 @@
         }
       ],
       "method": "Offline replay and audit under gyeol-web/README.md (gyeol-web-audit).",
-      "limitations": "Scoped to pinned inputs in gyeol-web/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to main 0b265935 seed 20261122; balanced-units.patch creates a separate dataset version.",
+      "related": [],
+      "limitations_ko": "main 0b265935 시드 20261122 기준; balanced-units.patch 적용 시 별도 데이터셋 버전이 됨.",
+      "limitations_en": "Scoped to main 0b265935 seed 20261122; balanced-units.patch creates a separate dataset version."
     },
     {
       "id": "GYW-03",
@@ -1467,8 +1591,10 @@
         }
       ],
       "method": "Offline replay and audit under gyeol-web/README.md (gyeol-web-audit).",
-      "limitations": "Scoped to pinned inputs in gyeol-web/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Premature 8-decimal rounding truncation (round(..., 8)), not IEEE-754 floating-point underflow.",
+      "related": [],
+      "limitations_ko": "IEEE-754 binary64 언더플로가 아니라 8자리 반올림 절단(round(..., 8)) 문제임.",
+      "limitations_en": "Premature 8-decimal rounding truncation (round(..., 8)), not IEEE-754 floating-point underflow."
     },
     {
       "id": "GYW-04",
@@ -1494,8 +1620,10 @@
         }
       ],
       "method": "Offline replay and audit under gyeol-web/README.md (gyeol-web-audit).",
-      "limitations": "Scoped to pinned inputs in gyeol-web/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "GYW-05",
@@ -1513,8 +1641,10 @@
         }
       ],
       "method": "Offline replay and audit under gyeol-web/README.md (gyeol-web-audit).",
-      "limitations": "Scoped to pinned inputs in gyeol-web/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "GYW-06",
@@ -1532,8 +1662,10 @@
         }
       ],
       "method": "Offline replay and audit under gyeol-web/README.md (gyeol-web-audit).",
-      "limitations": "Scoped to pinned inputs in gyeol-web/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Synthetic N=96/20-error/8-abstention counterexample; selection p-value does not establish genuine repair.",
+      "related": [],
+      "limitations_ko": "합성 N=96/오류 20/기권 8 반례; 선택 검정 p값을 실제 오류 교정으로 해석 불가.",
+      "limitations_en": "Synthetic N=96/20-error/8-abstention counterexample; selection p-value does not establish genuine repair."
     },
     {
       "id": "EPI-01",
@@ -1551,8 +1683,10 @@
         }
       ],
       "method": "Offline replay and audit under epistemics/README.md (epistemics-audit).",
-      "limitations": "Scoped to pinned inputs in epistemics/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "EPI-02",
@@ -1574,8 +1708,10 @@
         }
       ],
       "method": "Offline replay and audit under epistemics/README.md (epistemics-audit).",
-      "limitations": "Scoped to pinned inputs in epistemics/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "AVS-01",
@@ -1593,8 +1729,10 @@
         }
       ],
       "method": "Offline replay and audit under avs/README.md (avs-audit).",
-      "limitations": "Scoped to pinned inputs in avs/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "AVS-02",
@@ -1612,8 +1750,10 @@
         }
       ],
       "method": "Offline replay and audit under avs/README.md (avs-audit).",
-      "limitations": "Scoped to pinned inputs in avs/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "AVS-03",
@@ -1631,8 +1771,10 @@
         }
       ],
       "method": "Offline replay and audit under avs/README.md (avs-audit).",
-      "limitations": "Scoped to pinned inputs in avs/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "AVS-04",
@@ -1650,8 +1792,10 @@
         }
       ],
       "method": "Offline replay and audit under avs/README.md (avs-audit).",
-      "limitations": "Scoped to pinned inputs in avs/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "AVS-05",
@@ -1669,8 +1813,10 @@
         }
       ],
       "method": "Offline replay and audit under avs/README.md (avs-audit).",
-      "limitations": "Scoped to pinned inputs in avs/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "AVS-06",
@@ -1688,8 +1834,10 @@
         }
       ],
       "method": "Offline replay and audit under avs/README.md (avs-audit).",
-      "limitations": "Scoped to pinned inputs in avs/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "AVS-07",
@@ -1707,8 +1855,10 @@
         }
       ],
       "method": "Offline replay and audit under avs/README.md (avs-audit).",
-      "limitations": "Scoped to pinned inputs in avs/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "AVS-08",
@@ -1726,8 +1876,10 @@
         }
       ],
       "method": "Offline replay and audit under avs/README.md (avs-audit).",
-      "limitations": "Scoped to pinned inputs in avs/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "AVS-09",
@@ -1745,8 +1897,10 @@
         }
       ],
       "method": "Offline replay and audit under avs/README.md (avs-audit).",
-      "limitations": "Scoped to pinned inputs in avs/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "AVS-10",
@@ -1764,8 +1918,10 @@
         }
       ],
       "method": "Offline replay and audit under avs/README.md (avs-audit).",
-      "limitations": "Scoped to pinned inputs in avs/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "HERI-01",
@@ -1787,8 +1943,10 @@
         }
       ],
       "method": "Offline replay and audit under heri/README.md (heri-audit).",
-      "limitations": "Scoped to pinned inputs in heri/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "HERI-02",
@@ -1810,8 +1968,10 @@
         }
       ],
       "method": "Offline replay and audit under heri/README.md (heri-audit).",
-      "limitations": "Scoped to pinned inputs in heri/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "HERI-03",
@@ -1833,8 +1993,10 @@
         }
       ],
       "method": "Offline replay and audit under heri/README.md (heri-audit).",
-      "limitations": "Scoped to pinned inputs in heri/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "HERI-04",
@@ -1856,8 +2018,10 @@
         }
       ],
       "method": "Offline replay and audit under heri/README.md (heri-audit).",
-      "limitations": "Scoped to pinned inputs in heri/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "HERI-05",
@@ -1879,8 +2043,10 @@
         }
       ],
       "method": "Offline replay and audit under heri/README.md (heri-audit).",
-      "limitations": "Scoped to pinned inputs in heri/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "HERI-06",
@@ -1902,8 +2068,10 @@
         }
       ],
       "method": "Offline replay and audit under heri/README.md (heri-audit).",
-      "limitations": "Scoped to pinned inputs in heri/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "QVM-01",
@@ -1925,8 +2093,10 @@
         }
       ],
       "method": "Offline replay and audit under qvm/README.md (qvm-audit).",
-      "limitations": "Scoped to pinned inputs in qvm/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "QVM-02",
@@ -1948,8 +2118,10 @@
         }
       ],
       "method": "Offline replay and audit under qvm/README.md (qvm-audit).",
-      "limitations": "Scoped to pinned inputs in qvm/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "QVM-03",
@@ -1971,8 +2143,10 @@
         }
       ],
       "method": "Offline replay and audit under qvm/README.md (qvm-audit).",
-      "limitations": "Scoped to pinned inputs in qvm/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "TAI-01",
@@ -1994,8 +2168,10 @@
         }
       ],
       "method": "Offline replay and audit under theta-ai/README.md (theta-ai-audit).",
-      "limitations": "Scoped to pinned inputs in theta-ai/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     },
     {
       "id": "TAI-02",
@@ -2018,7 +2194,9 @@
       ],
       "method": "Offline replay and audit under theta-ai/README.md (theta-ai-audit).",
       "limitations": "Erratum: Lorenz-96 control is neural_ode_resnet; projected_neural_ode is used for reaction-diffusion and Lindblad. Refutation of universal superiority stands.",
-      "related": []
+      "related": [],
+      "limitations_ko": "정정(Erratum): Lorenz-96 대조군은 neural_ode_resnet이며 projected_neural_ode는 반응확산·Lindblad에 사용됨. 보편 우위 반박은 유지됩니다.",
+      "limitations_en": "Erratum: Lorenz-96 control is neural_ode_resnet; projected_neural_ode is used for reaction-diffusion and Lindblad. Refutation of universal superiority stands."
     },
     {
       "id": "TAI-03",
@@ -2040,8 +2218,11 @@
         }
       ],
       "method": "Offline replay and audit under theta-ai/README.md (theta-ai-audit).",
-      "limitations": "Scoped to pinned inputs in theta-ai/HANDOVER.json; see README for boundaries and negative controls.",
-      "related": []
+      "limitations": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review.",
+      "related": [],
+      "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
+      "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
     }
-  ]
+  ],
+  "concept_doi": "10.5281/zenodo.25645298"
 }

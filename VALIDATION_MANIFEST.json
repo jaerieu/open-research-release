@@ -1,5 +1,5 @@
 {
-  "release_tag": "v1.0.0",
+  "release_tag": "v1.1.0",
   "runs": [
     {
       "project": "zq-engine",
@@ -57,7 +57,7 @@
       "outputs": [
         {
           "path": "zq-cpu/HANDOVER.json",
-          "sha256": "7bab004016cbbc3e14d824df4d0e5c0ca84e63b6c90eca6f1c640633eb735ab2"
+          "sha256": "d350bd1c669745c32dffc5b6ef8b43edf70268f9f5c036b5e7cc106bfc9d8a51"
         }
       ]
     },
@@ -217,7 +217,7 @@
       "outputs": [
         {
           "path": "avs/HANDOVER.json",
-          "sha256": "050f8f854374e2a306753c48403bcbc7300f1029f5db538ea20c9e6c430fc192"
+          "sha256": "f67e270bdf18a3576cc1a52817c0f643be6be7aefa4cea7f922ebe97b183b555"
         }
       ]
     },
