@@ -6,8 +6,8 @@ authors:
   - family-names: Rieu
     given-names: Jaehoon
     orcid: "https://orcid.org/0009-0004-2111-918X"
-version: "1.1.1"
-date-released: "2026-12-26"
+version: "1.2.0"
+date-released: "2026-12-27"
 doi: "10.5281/zenodo.25645298"
 identifiers:
   - type: doi
@@ -15,4 +15,4 @@ identifiers:
     description: "Zenodo Concept DOI (always resolves to latest version)"
 repository-code: "https://github.com/jaerieu/open-research-release"
 url: "https://zerothquint.dev/"
-abstract: "Reproducible checks, bounded claims, documented failures, and dual editorial portals (zerothquint.dev and gyeol.link). See LICENSES/map.json for per-path license terms."
+abstract: "Reproducible checks, bounded claims, documented failures (15 bundles, 98 claims including 17 refutations), and dual editorial portals (zerothquint.dev and gyeol.link). See LICENSES/map.json for per-path license terms."

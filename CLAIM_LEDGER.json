@@ -1,9 +1,9 @@
 {
-  "schema_version": "1.1.1",
-  "release_tag": "v1.1.1",
+  "schema_version": "1.2.0",
+  "release_tag": "v1.2.0",
   "repository": "https://github.com/jaerieu/open-research-release",
   "portal": "https://zerothquint.dev/",
-  "count": 90,
+  "count": 98,
   "claims": [
     {
       "id": "ZQ-01",
@@ -2222,6 +2222,247 @@
       "related": [],
       "limitations_ko": "고정된 공개 입력과 로컬 CPU 재현 범위에 한정되며 외부 동료 심사를 대체하지 않습니다.",
       "limitations_en": "Scoped to pinned public inputs and local CPU replay; does not imply external peer review."
+    },
+    {
+      "id": "MAG-01",
+      "project": "maglev",
+      "status": "REPRODUCED",
+      "statement_ko": "[계산값] 다면체 구체 4,800건 충격 시뮬레이션(최대 절대차 1.865e-14 mm), 24건 단일 방향(최대차 2.487e-14 µm), 4건 경계 시간 간격(3.775e-15 mm), 162건 0차 팬 계산(1.421e-14 N)을 모두 1e-7 허용오차 안에서 독립 Python 이식본으로 재현했으며, 2,400쌍(50 대 25 µs) 중 접촉 판정이 바뀐 사례는 정확히 1쌍(20개 코일, PID_residual, 0.10 N·s, dir=99)이다.",
+      "statement_en": "[Computed] Independently reproduced all 4,800 polyhedral sphere impulse runs (max abs diff 1.865e-14 mm), 24 single-direction traces (2.487e-14 um), 4 dt-boundary runs (3.775e-15 mm), and 162 0D fan scenarios (1.421e-14 N) in Python within 1e-7 tolerance; across 2,400 dt pairs (50 vs 25 us), contact classification changes in 1 pair (20 coils, PID_residual, 0.10 N*s, dir=99).",
+      "scope_ko": "MaglevLab v0.1 기준 ODE 및 0차 운동량식 수치 재현 범위 (물리 실측 0건)",
+      "scope_en": "MaglevLab v0.1 baseline ODE and 0D actuator-disk numerical replay scope (0 physical plant measurements)",
+      "evidence_scope": "see_method_and_limits",
+      "evidence": [
+        {
+          "path": "maglev/results.json",
+          "sha256": "c7e643e01a9123563d6d92ce9d0bc33b6a3f0323c2f6d4736eb88049b660ffdc"
+        },
+        {
+          "path": "maglev/baseline_reference.json",
+          "sha256": "db2341a1f64de5d851c58d05c56ea541e4fc6996434735343ed2704f73a11431"
+        },
+        {
+          "path": "maglev/check.py",
+          "sha256": "a54056d124815083747d31d81b246b7b408c01f656426dbea23e895a5e8f2f03"
+        }
+      ],
+      "method": "Offline stdlib ODE and 0D momentum replay under maglev/README.md (python3 -B check.py).",
+      "limitations": "Discrete numerical ODE replay only (0 physical tests); boundary case dir=99 is recorded as contact based on classification agreement across tested finer steps (25, 12.5, 6.25 us; +0.056 um over 2.000 mm at 6.25 us) without claiming continuum convergence.",
+      "related": [],
+      "limitations_ko": "고정된 이산 시간 적분 수치 재현이며 실물 자기부상 시험(0건)이 아닙니다. 경계 사례(dir=99)는 세밀 간격(25·12.5·6.25 µs, 6.25 µs에서 2.000056 mm로 2 mm 경계를 +0.056 µm 초과) 판정 일치에 따라 접촉으로 기록하며 연속 극한 수렴 증명을 뜻하지 않습니다.",
+      "limitations_en": "Discrete numerical ODE replay only (0 physical tests); boundary case dir=99 is recorded as contact based on classification agreement across tested finer steps (25, 12.5, 6.25 us; +0.056 um over 2.000 mm at 6.25 us) without claiming continuum convergence."
+    },
+    {
+      "id": "MAG-02",
+      "project": "maglev",
+      "status": "VERIFIED",
+      "statement_ko": "[계산값·가정] 기준 합성 익형 극선(Cl_max=1.45, 민감도 범위 1.15–1.65)과 BEMT+캐스케이드 유효 범위(평균 솔리디티 σ <= 1.2) 안의 모형 내부 계산에서, 300 mm·3,000 rpm·합산 1,000 W(±0.1 W) 정지 추력은 짧은 독립 역회전 2단 D(L/D=0.60, 50/50 배분)가 30.40 N(30.40 N/kW, σ=0.99)을 예측하며, 단축 단일단 A·A_mag·B(L/D=0.25)는 1,000 W 도달 전 실속 포화된다(A→A_mag 베어링 단독 교체 증분 +8.66 W).",
+      "statement_en": "[Computed/Assumed] Within the model under nominal synthetic polar Cl_max=1.45 (sensitivity 1.15-1.65) and BEMT+cascade validity (mean solidity sigma <= 1.2) at 300 mm, 3,000 rpm, and 1,000 W (+/-0.1 W) summed input, counter-rotating 2-stage D (L/D=0.60, 50/50 split) predicts 30.40 N (30.40 N/kW, sigma=0.99), whereas single-stage short fans A, A_mag, and B saturate (stall) before reaching 1,000 W (bearing-only swap A->A_mag adds +8.66 W).",
+      "scope_ko": "환형 추진기 반경별 40구간 BEMT+캐스케이드 모형 내부 계산 범위 (물리 실측 0건)",
+      "scope_en": "Model-internal radial 40-station BEMT+cascade energy-balanced annular fan scope (0 physical plant measurements)",
+      "evidence_scope": "see_method_and_limits",
+      "evidence": [
+        {
+          "path": "maglev/results.json",
+          "sha256": "c7e643e01a9123563d6d92ce9d0bc33b6a3f0323c2f6d4736eb88049b660ffdc"
+        },
+        {
+          "path": "maglev/fan_equal_power_1kw.csv",
+          "sha256": "f4db1dffe347f7f594d2797149a04437abbace2cc8edca0e065c4b3422702c68"
+        },
+        {
+          "path": "maglev/fan_equal_thrust.csv",
+          "sha256": "35afb811b900bb28c7b2edccda847107583ce092d64257a222ba4e30ca2156fb"
+        }
+      ],
+      "method": "Radial 40-station BEMT with Prandtl tip/hub loss, Weinig cascade factor, open-core bypass leakage, and closed EM/AMB loss loop (energy residual < 1e-5 W).",
+      "limitations": "Model-internal prediction conditional on synthetic polars and inter-stage mixing factor (k_mix=0.10); at 6,000 rpm low-thrust points (15-25 N) D requires more power than single-stage A. Unsteady URANS CFD and bench thrust tests (0) remain unexecuted.",
+      "related": [
+        "MAG-03"
+      ],
+      "limitations_ko": "모형 내부 예측값이며 합성 익형 극선과 단간 혼합 계수(k_mix=0.10) 가정에 의존합니다. 6,000 rpm 저추력(15–25 N) 구간에서는 D가 단일단 A보다 전력을 더 소비하며, 단간 비정상 간섭 URANS CFD 및 시제품 풍동 실측(0건)은 미수행입니다.",
+      "limitations_en": "Model-internal prediction conditional on synthetic polars and inter-stage mixing factor (k_mix=0.10); at 6,000 rpm low-thrust points (15-25 N) D requires more power than single-stage A. Unsteady URANS CFD and bench thrust tests (0) remain unexecuted."
+    },
+    {
+      "id": "MAG-03",
+      "project": "maglev",
+      "status": "UNVERIFIED",
+      "statement_ko": "[미검증·판정보류] 장축 연속 나선형 환형 팬 C(L/D=0.5, 1.0, 2.0)가 단축 팬보다 동일 추력 전력·발열을 줄인다는 핵심 가설은 미결이다. 평균 솔리디티(1.77, 3.81, 8.27 > 1.2)가 익형 요소 모형 유효 범위를 벗어나 순위 산정에서 제외(rank_valid=false)했으며, 탐색적 1D 나선 채널 상계에서는 벽면 마찰 압력 강하 비중이 4.5%→8.7%→16.1%로 증가한다.",
+      "statement_en": "[Unverified/Rank-Deferred] Whether continuous long helical fans C (L/D=0.5, 1.0, 2.0) reduce equal-thrust power and heat versus short fans remains unresolved: mean solidities (1.77, 3.81, 8.27 > 1.2) exceed airfoil-element validity (rank_valid=false), and in the exploratory 1D helical-channel bound wall-friction pressure-drop share rises from 4.5% to 8.7% to 16.1% with L/D.",
+      "scope_ko": "장축 나선 추진기 저차 모형 유효성 경계 및 3D CFD 미실행 범위",
+      "scope_en": "Long helical propulsor model-validity boundary and unexecuted 3D CFD scope",
+      "evidence_scope": "see_method_and_limits",
+      "evidence": [
+        {
+          "path": "maglev/results.json",
+          "sha256": "c7e643e01a9123563d6d92ce9d0bc33b6a3f0323c2f6d4736eb88049b660ffdc"
+        },
+        {
+          "path": "maglev/fan_equal_power_1kw.csv",
+          "sha256": "f4db1dffe347f7f594d2797149a04437abbace2cc8edca0e065c4b3422702c68"
+        },
+        {
+          "path": "maglev/fan_channel1d.csv",
+          "sha256": "4fcba445e8fba93edc2a275213bcda058442fabec889d6d9ecf0e7c91ad34611"
+        }
+      ],
+      "method": "Solidity validity gating (sigma > 1.2 -> BEMT_OUT_OF_RANGE_RANK_DEFERRED, rank_valid=false) paired with 1D Euler + Stodola slip + Darcy-Weisbach channel bound.",
+      "limitations": "Minimum-pitch power on C (L/D=1.0, 2.0: 1,025.5 W, 1,015.9 W) also exceeds the strict 1,000 W target; 3D RANS/URANS CFD was not executed locally (parametric STL meshes and OpenFOAM MRF templates prepared only), and 0 physical tests exist.",
+      "related": [
+        "MAG-02"
+      ],
+      "limitations_ko": "C(L/D=1.0, 2.0)의 최소 피치 전력(1,025.5 W, 1,015.9 W) 또한 1,000 W 기준을 초과합니다. 로컬 CFD 솔버 부재로 3차원 RANS/URANS는 미실행(STL 및 OpenFOAM MRF 템플릿만 생성)이며 실물 시험은 0건입니다.",
+      "limitations_en": "Minimum-pitch power on C (L/D=1.0, 2.0: 1,025.5 W, 1,015.9 W) also exceeds the strict 1,000 W target; 3D RANS/URANS CFD was not executed locally (parametric STL meshes and OpenFOAM MRF templates prepared only), and 0 physical tests exist."
+    },
+    {
+      "id": "MAG-04",
+      "project": "maglev",
+      "status": "REFUTED",
+      "statement_ko": "[계산값] 총 구리량·슬롯 면적·기본파 공극 자속밀도(0.75 T)를 고정할 때 상(相) 개수를 3상에서 5·7·9상으로 늘리면 정상상태 효율이 실질적(>=0.5 pp)으로 향상된다는 가설은 성립하지 않으며(p=8, 3,000 rpm에서 +0.02, -0.02, -0.07 pp), 이중·삼중 동심 내부 고정자 구조는 환형 팬 중앙 유로 면적의 34%·64%를 차폐한다.",
+      "statement_en": "[Computed] The hypothesis that increasing phase count from 3 to 5, 7, or 9 under fixed total copper mass, slot area, and fundamental airgap flux density (0.75 T) yields a material (>=0.5 pp) steady-state efficiency gain does not hold (+0.02, -0.02, -0.07 pp at p=8, 3,000 rpm), while dual and triple concentric inner-stator airgaps obstruct 34% and 64% of open annular duct area.",
+      "scope_ko": "다상·다층 전자기 구동 동일 구리량 해석 모형 내부 범위",
+      "scope_en": "Equal-copper multiphase and multilayer electromagnetic analytical model scope",
+      "evidence_scope": "see_method_and_limits",
+      "evidence": [
+        {
+          "path": "maglev/results.json",
+          "sha256": "c7e643e01a9123563d6d92ce9d0bc33b6a3f0323c2f6d4736eb88049b660ffdc"
+        },
+        {
+          "path": "maglev/multiphase_results.csv",
+          "sha256": "94abc0a082bb92de52dad8f2a5555ce3269fa2517c06c228ff78bd6b14449451"
+        },
+        {
+          "path": "maglev/multilayer_results.csv",
+          "sha256": "3b6657018076b45b1e2b9cac01a708f936feaa144edf4c217fc70d320d65d08e"
+        }
+      ],
+      "method": "Analytical winding distribution factor, spatial MMF harmonic ripple, Steinmetz iron loss, and 2m-MOSFET switching/conduction loss comparison under constant copper mass.",
+      "limitations": "Modeled multiphase benefits lie in torque-ripple reduction (19.17%->7.20%) and 1-phase open-circuit residual torque (58%->74%) rather than efficiency; 2D/3D electromagnetic FEM saturation checks remain unexecuted.",
+      "related": [],
+      "limitations_ko": "다상화의 모형상 실질 효용은 효율이 아니라 공간 고조파 토크 리플 저감(19.17%→7.20%)과 1상 개방 고장 시 잔여 토크(58%→74%)에 있으며, 치 포화를 반영한 2D/3D 전자기 유한요소(FEM) 해석은 미실행입니다.",
+      "limitations_en": "Modeled multiphase benefits lie in torque-ripple reduction (19.17%->7.20%) and 1-phase open-circuit residual torque (58%->74%) rather than efficiency; 2D/3D electromagnetic FEM saturation checks remain unexecuted."
+    },
+    {
+      "id": "MAG-05",
+      "project": "maglev",
+      "status": "VERIFIED",
+      "statement_ko": "[계산값] 6자유도 회전-병진 연성 구형 유도 회전자 모형(0.66 kg, R=35 mm, B0=0.25 T, 55 Hz)에서 수동 3직교 단락 폐회로는 평형 1,702 rpm(고슬립)에서 16.4–16.5% 이방성 토크 리플과 11.9 W 줄 발열을 예측한 반면, 축대칭 균질 도전성 쉘(2 mm Cu 및 연성 조건 Al)은 구성상 기하학적 리플이 0.0%(근동기 3,293–3,296 rpm, 정상 슬립 발열 <0.05 W)이며 두 구조 모두 반경방향 음강성(4,200 N/m) 연성 하에서 비접촉을 유지한다.",
+      "statement_en": "[Computed] In the coupled 6-DOF spherical induction rotor model (0.66 kg, R=35 mm, B0=0.25 T, 55 Hz), three passive orthogonal shorted loops reach 1,702 rpm (high slip) with 16.4-16.5% anisotropic torque ripple and 11.9 W Joule heating, whereas the idealized axisymmetric 2 mm Cu/Al conductive shell has 0.0% geometric ripple by construction (near-synchronous 3,293-3,296 rpm, steady slip heat <0.05 W; Al tested coupled); both remain contact-free under 4,200 N/m radial negative stiffness.",
+      "scope_ko": "구형 유도 회전자 6자유도 집중정수 연성 ODE 모형 내부 범위",
+      "scope_en": "Model-internal lumped-parameter 6-DOF coupled spherical induction ODE scope",
+      "evidence_scope": "see_method_and_limits",
+      "evidence": [
+        {
+          "path": "maglev/results.json",
+          "sha256": "c7e643e01a9123563d6d92ce9d0bc33b6a3f0323c2f6d4736eb88049b660ffdc"
+        },
+        {
+          "path": "maglev/sphere_6dof_coupled.csv",
+          "sha256": "bcccd207f07563b9e528c9f11a21e8ea1ede82420e124369a804ce5cce35874e"
+        }
+      ],
+      "method": "Time-domain integration of 3-axis passive RL loop vs thin-shell magnetic-Reynolds-number induction coupled to 3-DOF AMB translation.",
+      "limitations": "Equilibrium speeds (slip loads) differ between loop and shell models, and 0.0% shell ripple holds by axisymmetric construction; stator slotting harmonics, thermal conductivity drift, and hardware stability are unverified.",
+      "related": [
+        "MAG-01"
+      ],
+      "limitations_ko": "두 구조의 평형 회전수(슬립 부하)가 다르며 균질 쉘의 리플 0%는 축대칭 집중정수 가정에 따른 결과입니다. 고정자 슬롯 고조파·온도별 도전율 변화 및 실기 안정성은 미검증입니다.",
+      "limitations_en": "Equilibrium speeds (slip loads) differ between loop and shell models, and 0.0% shell ripple holds by axisymmetric construction; stator slotting harmonics, thermal conductivity drift, and hardware stability are unverified."
+    },
+    {
+      "id": "MAG-06",
+      "project": "maglev",
+      "status": "VERIFIED",
+      "statement_ko": "[계산값·가정] 4자유도 자이로+유연모드 환형 회전체 모형(Al 6061-T6, 링 두께 8 mm 가정)에서 L/D를 0.25(B)→1.00·2.00(C)으로 늘리면 동기 바운스 위험속도가 7,524 rpm(125.4 Hz, 운전 대역 밖)에서 5,244 rpm(87.4 Hz)·4,194 rpm(69.9 Hz, 0–6,000 rpm 대역 내부)으로 내려오고 6,000 rpm(e=20 µm) 최대 지지력이 19.7→110.5 N(5.61배)으로 증가하며, 박판 링 n=2 타원화 고유진동수가 249.6 Hz로 계산된다(3,000 rpm 회전자 내부 손실: PMSM 2.81–7.48 W 대 유도형 19.08–59.68 W).",
+      "statement_en": "[Computed/Assumed] In the 4-DOF gyroscopic + flexible annular rotor model (assumed Al 6061-T6, 8 mm ring thickness), extending L/D from 0.25 (B) to 1.00 and 2.00 (C) shifts synchronous bounce critical speed from 7,524 rpm (125.4 Hz, above band) down to 5,244 rpm (87.4 Hz) and 4,194 rpm (69.9 Hz, inside 0-6,000 rpm), raises 6,000 rpm (e=20 um) peak bearing force 5.61x (19.7->110.5 N), and gives an n=2 thin-ring ovalization mode at 249.6 Hz (3,000 rpm rotor loss: PMSM 2.81-7.48 W vs induction 19.08-59.68 W).",
+      "scope_ko": "환형 회전체 선형 자이로 조화 응답·Rayleigh-Love 링 모드 및 열저항 범위 민감도",
+      "scope_en": "Model-internal linear gyroscopic harmonic response, Rayleigh-Love ring mode, and parametric thermal sensitivity",
+      "evidence_scope": "see_method_and_limits",
+      "evidence": [
+        {
+          "path": "maglev/results.json",
+          "sha256": "c7e643e01a9123563d6d92ce9d0bc33b6a3f0323c2f6d4736eb88049b660ffdc"
+        },
+        {
+          "path": "maglev/rotor_params.csv",
+          "sha256": "af951ba37fc67cc8134afe404b2df8f1587dfe7439cc68e4f8df66a01111252c"
+        },
+        {
+          "path": "maglev/loss_thermal_breakdown.csv",
+          "sha256": "68bed5cda979e0e6737a6d4325cfa89e0690280989a1814e6387daadeb1a1b47"
+        },
+        {
+          "path": "maglev/rotor_im_vs_pmsm.csv",
+          "sha256": "8f0ff21a38e469a07c6822984f6f43107d321b33da287fe5732afb9afc4ca135"
+        }
+      ],
+      "method": "4-DOF complex gyroscopic harmonic solver overlaid with Timoshenko/Euler bending, Rayleigh-Love inextensional ring mode, and parametric R_th/h_rot bands.",
+      "limitations": "B->C changes mass and bearing geometry alongside length; operating temperatures are reported strictly as parametric R_th/h_rot sensitivity bands rather than fixed predictions.",
+      "related": [
+        "MAG-03"
+      ],
+      "limitations_ko": "B→C는 길이와 함께 질량·지지 구조가 함께 바뀌며, 열저항 미확정에 따라 단일 운전 온도를 단정하지 않고 범위(R_th=0.05–0.25 K/W, h=25–100 W/m²·K)로만 보고합니다.",
+      "limitations_en": "B->C changes mass and bearing geometry alongside length; operating temperatures are reported strictly as parametric R_th/h_rot sensitivity bands rather than fixed predictions."
+    },
+    {
+      "id": "MAG-07",
+      "project": "maglev",
+      "status": "REFUTED",
+      "statement_ko": "[계산값] 무잡음 시뮬레이션(32개 코일, 0.08 N·s)에서 순수 PID(14.53 µm) 대비 잔진동 RMS를 낮춘 외란관측기 이득이 대역폭 재조정 없이도 잡음·지연 환경에서 우위를 유지한다는 가설은 기각된다. 센서 잡음(σ=5 µm)·지연(100 µs)·힘 모델 오차(8%) 복합 주입 시 재조정 없는 PID+표준 DOB는 78.77 µm(5.12배), PID+Θ-착안 시공간 창 대체 모델은 50.78 µm(3.30배)로 악화되어 순수 PID(15.39 µm)보다 열위가 된다.",
+      "statement_en": "[Computed] The hypothesis that observer gains improving post-impulse RMS over plain PID (14.53 um) in noiseless 32-coil simulation retain superiority without bandwidth retuning under sensor noise and delay does not hold: injecting 5 um position noise, 100 us delay, and 8% force-model error degrades untuned PID+DOB to 78.77 um (5.12x worse) and untuned PID+Theta-inspired spatiotemporal surrogate to 50.78 um (3.30x worse) vs plain PID (15.39 um).",
+      "scope_ko": "32개 코일 자기부상 제어기 하나씩 추가·제거하는 절제 실험(재조정 없음) 범위",
+      "scope_en": "32-coil maglev controller one-at-a-time ablation (untuned observer gains) under injected noise, latency, and plant mismatch",
+      "evidence_scope": "see_method_and_limits",
+      "evidence": [
+        {
+          "path": "maglev/results.json",
+          "sha256": "c7e643e01a9123563d6d92ce9d0bc33b6a3f0323c2f6d4736eb88049b660ffdc"
+        },
+        {
+          "path": "maglev/control_ablation.csv",
+          "sha256": "e15cb793da49968cc47ac8915162d96afac06e14bf1bcab6ede46e12bc84c912"
+        }
+      ],
+      "method": "Matched-seed 25-direction one-at-a-time ablation across PID, standard Q-filter DOB, multi-window+periodic surrogate observer, and unilateral current allocation.",
+      "limitations": "The tested spatiotemporal estimator is a control surrogate unrelated to 0 = Theta; no performance may be attributed to the cosmology in either direction. This refutes untuned transfer, not properly retuned narrowband/Kalman observers.",
+      "related": [
+        "TH-06"
+      ],
+      "limitations_ko": "시험한 시공간 창 추정기는 제어용 대체 모델이며 0 = Θ 우주론 정식 엔진이 아니므로 어느 방향으로도 우주론 가설에 성능을 귀속할 수 없습니다. 재조정된 협대역/칼만 관측기의 가능성까지 배제하는 것은 아닙니다.",
+      "limitations_en": "The tested spatiotemporal estimator is a control surrogate unrelated to 0 = Theta; no performance may be attributed to the cosmology in either direction. This refutes untuned transfer, not properly retuned narrowband/Kalman observers."
+    },
+    {
+      "id": "MAG-08",
+      "project": "maglev",
+      "status": "REFUTED",
+      "statement_ko": "[벤치마크] 로컬 zq-cpu의 3.25-bpe ZQ_TMAC_Q3(Q3_ZQ) 커널이 소형 실시간 자기부상 제어 행렬(32×64~128×128, Ryzen 5 3500U 단일 스레드 AVX2)에서도 FP32 AVX2 FMA보다 빠르다는 가설은 기각된다(32×64 평균 4.72 대 1.84 µs, 중앙값 4.75 대 1.89 µs; 128×128 평균 5.84 대 4.68 µs; 상대 L2 양자화 오차 15.0–19.3%, SQNR 14.3–16.5 dB 대 141–142 dB).",
+      "statement_en": "[Benchmark] The hypothesis that the 3.25-bpe ZQ_TMAC_Q3 (Q3_ZQ) kernel in zq-cpu is faster than FP32 AVX2 FMA on small real-time maglev control matrices (32x64 to 128x128 on Ryzen 5 3500U 1-thread AVX2) does not hold (32x64 mean 4.72 vs 1.84 us, median 4.75 vs 1.89 us; 128x128 mean 5.84 vs 4.68 us; relative L2 quantization error 15.0-19.3%, SQNR 14.3-16.5 dB vs 141-142 dB).",
+      "scope_ko": "Ryzen 5 3500U 단일 스레드 AVX2/FMA 제어 행렬 크기별(32×64~512×512) CPU 타이밍 벤치마크 5,000회 범위",
+      "scope_en": "Ryzen 5 3500U 1-thread AVX2/FMA 5,000-trial CPU timing and SQNR benchmark across 32x64 to 512x512 matrices",
+      "evidence_scope": "see_method_and_limits",
+      "evidence": [
+        {
+          "path": "maglev/results.json",
+          "sha256": "c7e643e01a9123563d6d92ce9d0bc33b6a3f0323c2f6d4736eb88049b660ffdc"
+        },
+        {
+          "path": "maglev/zq_tmac_real_bench.csv",
+          "sha256": "a879c7957fe282a24a559569c5eda6acbc66ccc26286a2962e699b488a554d8a"
+        },
+        {
+          "path": "maglev/zq_cyclic_bench.csv",
+          "sha256": "b92661a3c6990eca5bef4c2b417df735d604280d04d56cd863f8251aca79bcc0"
+        }
+      ],
+      "method": "Read-only C/AVX2 adapter linked against zq-cpu/zq_tmac_q3.c measuring CLOCK_MONOTONIC mean/p50/p99 latency, 25/50 us deadline misses, and SQNR against FP64/FP32 baselines.",
+      "limitations": "Latency crossover occurs between 128x128 and 256x256 (256x256 mean 10.49 vs 10.85 us; 512x512 mean 26.24 vs 50.50 us, SQNR 13.6 dB) under standard Linux scheduling on this CPU and does not transfer across hardware; low-dimensional precision allocation favors an antipodal cyclic-symmetry allocator matching FP64 reference precision (1.48 us mean, residual 2.8e-15 at N=64).",
+      "related": [
+        "CPU-03",
+        "CPU-04"
+      ],
+      "limitations_ko": "속도 교차 구간은 128×128과 256×256 사이(256×256 평균 10.49 대 10.85 µs; 512×512 평균 26.24 대 50.50 µs, SQNR 13.6 dB)에 위치하며 Linux 스케줄링 환경의 수치라 다른 CPU로 전이할 수 없습니다. 저차원 정밀 배분에는 FP64 기준과 동일 정밀도의 대척(antipodal) 대칭 순환 할당기(N=64 평균 1.48 µs, 잔차 2.8e-15)가 적합합니다.",
+      "limitations_en": "Latency crossover occurs between 128x128 and 256x256 (256x256 mean 10.49 vs 10.85 us; 512x512 mean 26.24 vs 50.50 us, SQNR 13.6 dB) under standard Linux scheduling on this CPU and does not transfer across hardware; low-dimensional precision allocation favors an antipodal cyclic-symmetry allocator matching FP64 reference precision (1.48 us mean, residual 2.8e-15 at N=64)."
     }
   ],
   "concept_doi": "10.5281/zenodo.25645298"

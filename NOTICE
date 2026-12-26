@@ -1,7 +1,7 @@
-Open Research Release 1.1.1
+Open Research Release 1.2.0
 Research collection curated by Jaehoon Rieu. See LICENSES/map.json for scope.
 Public 646H input attributed to Curtis Doering via Brouwer's table.
 Apple Lamps checkpoints are referenced separately. Input authorship is not claimed.
 Keep gyeol-web/NOTICE, upstream notices and zq-cpu/LICENSE-ggml with the relevant files.
 Review additions include AI-assisted analysis, tests, code and documentation
-prepared with OpenAI Codex and Google Antigravity. Local reproduction does not imply external peer review.
+prepared with Google Antigravity, OpenAI Codex, and Claude. Local reproduction does not imply external peer review.

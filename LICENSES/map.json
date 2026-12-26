@@ -1,1661 +1,1829 @@
 {
-  "release_tag": "v1.1.1",
+  "release_tag": "v1.2.0",
   "files": {
     ".github/workflows/check.yml": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     ".zenodo.json": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "AGENTS.md": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "CHANGELOG.md": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "CITATION.cff": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "CLAIM_LEDGER.json": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "CLAIM_LEDGER.md": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "DATA_MANIFEST.json": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "ENVIRONMENT.json": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "LICENSE": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "LICENSES/Apache-2.0.txt": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "LICENSES/CC-BY-4.0.txt": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "LICENSES/MIT.txt": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "NOTICE": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "README.md": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "RESEARCH_INDEX.json": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "VALIDATION_MANIFEST.json": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "avs/HANDOVER.json": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "avs/README.md": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "avs/avs_quota/__init__.py": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "avs/avs_quota/__main__.py": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "avs/avs_quota/agy_collector.py": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "avs/avs_quota/cli.py": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "avs/avs_quota/formatter.py": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "avs/avs_quota/manual_snapshot.py": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "avs/avs_quota/models.py": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "avs/avs_quota/openclaw_collector.py": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "avs/avs_quota/pools.py": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "avs/avs_quota/recommender.py": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "avs/avs_quota/security.py": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "avs/avs_quota/storage.py": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "avs/avs_quota/time_utils.py": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "avs/avs_quota_cli.py": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "avs/tests/__init__.py": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "avs/tests/helpers.py": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "avs/tests/test_agy_collector.py": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "avs/tests/test_cli.py": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "avs/tests/test_manual_and_storage.py": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "avs/tests/test_openclaw_collector.py": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "avs/tests/test_pools_and_recommender.py": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "avs/tests/test_time_and_security.py": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "ccz/HANDOVER.json": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "ccz/README.md": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "ccz/crosscheck.py": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "ccz/pulse_ccz3_clean.csv": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "ccz/reference.txt": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "ccz/results.json": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "ccz/verify_ccz3_scipy.py": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "codes/HANDOVER.json": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "codes/README.md": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "codes/audit.py": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "codes/full-results.json": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "codes/full.py": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "codes/neighborhood.py": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "codes/results.json": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "codes/scan.cpp": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "codes/seed527.py": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "codes/sources.json": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "codes/structure.json": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "codes/structure.py": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "codes/test_codes.py": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "codes/test_full.py": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "codes/upper.py": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "codes/verify.py": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "colab/HANDOVER.json": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "colab/README.md": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "colab/check.py": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "colab/evidence.json": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "colab/reference/horizon_2d_syk_kernels.py": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "colab/reference/ququint_cp4_kernels.py": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "colab/results.json": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "colab/small.py": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "colab/test_checks.py": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "defensive/HANDOVER.json": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "defensive/README.md": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "defensive/roundtrip.json": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "defensive/roundtrip.py": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "epistemics/HANDOVER.json": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "epistemics/README.md": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "epistemics/cells.json": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "epistemics/check.py": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "epistemics/results.json": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "gyeol-web/HANDOVER.json": {
       "license": "Apache-2.0",
       "attribution": "Jaehoon Rieu (see gyeol-web/NOTICE)",
       "origin": "Gyeol-Bench public audit & patches",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "gyeol-web/LICENSE": {
       "license": "Apache-2.0",
       "attribution": "Jaehoon Rieu (see gyeol-web/NOTICE)",
       "origin": "Gyeol-Bench public audit & patches",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "gyeol-web/NOTICE": {
       "license": "Apache-2.0",
       "attribution": "Jaehoon Rieu (see gyeol-web/NOTICE)",
       "origin": "Gyeol-Bench public audit & patches",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "gyeol-web/README.md": {
       "license": "Apache-2.0",
       "attribution": "Jaehoon Rieu (see gyeol-web/NOTICE)",
       "origin": "Gyeol-Bench public audit & patches",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "gyeol-web/audit.py": {
       "license": "Apache-2.0",
       "attribution": "Jaehoon Rieu (see gyeol-web/NOTICE)",
       "origin": "Gyeol-Bench public audit & patches",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "gyeol-web/balanced-units.patch": {
       "license": "Apache-2.0",
       "attribution": "Jaehoon Rieu (see gyeol-web/NOTICE)",
       "origin": "Gyeol-Bench public audit & patches",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "gyeol-web/candidate-units.json": {
       "license": "Apache-2.0",
       "attribution": "Jaehoon Rieu (see gyeol-web/NOTICE)",
       "origin": "Gyeol-Bench public audit & patches",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "gyeol-web/coverage.py": {
       "license": "Apache-2.0",
       "attribution": "Jaehoon Rieu (see gyeol-web/NOTICE)",
       "origin": "Gyeol-Bench public audit & patches",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "gyeol-web/demo-results.json": {
       "license": "Apache-2.0",
       "attribution": "Jaehoon Rieu (see gyeol-web/NOTICE)",
       "origin": "Gyeol-Bench public audit & patches",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "gyeol-web/demo.cjs": {
       "license": "Apache-2.0",
       "attribution": "Jaehoon Rieu (see gyeol-web/NOTICE)",
       "origin": "Gyeol-Bench public audit & patches",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "gyeol-web/main-units.json": {
       "license": "Apache-2.0",
       "attribution": "Jaehoon Rieu (see gyeol-web/NOTICE)",
       "origin": "Gyeol-Bench public audit & patches",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "gyeol-web/results.json": {
       "license": "Apache-2.0",
       "attribution": "Jaehoon Rieu (see gyeol-web/NOTICE)",
       "origin": "Gyeol-Bench public audit & patches",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "gyeol-web/retain-precision.patch": {
       "license": "Apache-2.0",
       "attribution": "Jaehoon Rieu (see gyeol-web/NOTICE)",
       "origin": "Gyeol-Bench public audit & patches",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "gyeol-web/selection.json": {
       "license": "Apache-2.0",
       "attribution": "Jaehoon Rieu (see gyeol-web/NOTICE)",
       "origin": "Gyeol-Bench public audit & patches",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "gyeol-web/selection.py": {
       "license": "Apache-2.0",
       "attribution": "Jaehoon Rieu (see gyeol-web/NOTICE)",
       "origin": "Gyeol-Bench public audit & patches",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "heri/HANDOVER.json": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "heri/README.md": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "heri/aggregates.json": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "heri/compare.cpp": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "heri/legacy.hpp": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "heri/metrics.py": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "heri/summary.json": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "heri/synthetic.json": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "heri/test_metrics.py": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "index.html": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "llms.txt": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
+    },
+    "maglev/HANDOVER.json": {
+      "license": "CC-BY-4.0",
+      "attribution": "Jaehoon Rieu (AI-assisted audit)",
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
+    },
+    "maglev/README.md": {
+      "license": "CC-BY-4.0",
+      "attribution": "Jaehoon Rieu (AI-assisted audit)",
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
+    },
+    "maglev/assumptions.csv": {
+      "license": "CC-BY-4.0",
+      "attribution": "Jaehoon Rieu (AI-assisted audit)",
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
+    },
+    "maglev/baseline_reference.json": {
+      "license": "CC-BY-4.0",
+      "attribution": "Jaehoon Rieu (AI-assisted audit)",
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
+    },
+    "maglev/check.py": {
+      "license": "MIT",
+      "attribution": "Jaehoon Rieu (AI-assisted audit)",
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
+    },
+    "maglev/control_ablation.csv": {
+      "license": "CC-BY-4.0",
+      "attribution": "Jaehoon Rieu (AI-assisted audit)",
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
+    },
+    "maglev/fan_channel1d.csv": {
+      "license": "CC-BY-4.0",
+      "attribution": "Jaehoon Rieu (AI-assisted audit)",
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
+    },
+    "maglev/fan_equal_power_1kw.csv": {
+      "license": "CC-BY-4.0",
+      "attribution": "Jaehoon Rieu (AI-assisted audit)",
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
+    },
+    "maglev/fan_equal_thrust.csv": {
+      "license": "CC-BY-4.0",
+      "attribution": "Jaehoon Rieu (AI-assisted audit)",
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
+    },
+    "maglev/loss_thermal_breakdown.csv": {
+      "license": "CC-BY-4.0",
+      "attribution": "Jaehoon Rieu (AI-assisted audit)",
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
+    },
+    "maglev/multilayer_results.csv": {
+      "license": "CC-BY-4.0",
+      "attribution": "Jaehoon Rieu (AI-assisted audit)",
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
+    },
+    "maglev/multiphase_results.csv": {
+      "license": "CC-BY-4.0",
+      "attribution": "Jaehoon Rieu (AI-assisted audit)",
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
+    },
+    "maglev/results.json": {
+      "license": "CC-BY-4.0",
+      "attribution": "Jaehoon Rieu (AI-assisted audit)",
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
+    },
+    "maglev/rotor_im_vs_pmsm.csv": {
+      "license": "CC-BY-4.0",
+      "attribution": "Jaehoon Rieu (AI-assisted audit)",
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
+    },
+    "maglev/rotor_params.csv": {
+      "license": "CC-BY-4.0",
+      "attribution": "Jaehoon Rieu (AI-assisted audit)",
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
+    },
+    "maglev/rotordynamics_sweep.csv": {
+      "license": "CC-BY-4.0",
+      "attribution": "Jaehoon Rieu (AI-assisted audit)",
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
+    },
+    "maglev/sphere_6dof_coupled.csv": {
+      "license": "CC-BY-4.0",
+      "attribution": "Jaehoon Rieu (AI-assisted audit)",
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
+    },
+    "maglev/sphere_sensitivity.csv": {
+      "license": "CC-BY-4.0",
+      "attribution": "Jaehoon Rieu (AI-assisted audit)",
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
+    },
+    "maglev/suite/control_ablation_zq.py": {
+      "license": "MIT",
+      "attribution": "Jaehoon Rieu (AI-assisted audit)",
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
+    },
+    "maglev/suite/fan_aero_bemt.py": {
+      "license": "MIT",
+      "attribution": "Jaehoon Rieu (AI-assisted audit)",
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
+    },
+    "maglev/suite/generate_geometry.py": {
+      "license": "MIT",
+      "attribution": "Jaehoon Rieu (AI-assisted audit)",
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
+    },
+    "maglev/suite/multiphase_multilayer.py": {
+      "license": "MIT",
+      "attribution": "Jaehoon Rieu (AI-assisted audit)",
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
+    },
+    "maglev/suite/rotordynamics_thermal.py": {
+      "license": "MIT",
+      "attribution": "Jaehoon Rieu (AI-assisted audit)",
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
+    },
+    "maglev/suite/spherical_motor_coupled.py": {
+      "license": "MIT",
+      "attribution": "Jaehoon Rieu (AI-assisted audit)",
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
+    },
+    "maglev/suite/zq_adapter_bench.c": {
+      "license": "MIT",
+      "attribution": "Jaehoon Rieu (AI-assisted audit)",
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
+    },
+    "maglev/test_maglev.py": {
+      "license": "MIT",
+      "attribution": "Jaehoon Rieu (AI-assisted audit)",
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
+    },
+    "maglev/zq_cyclic_bench.csv": {
+      "license": "CC-BY-4.0",
+      "attribution": "Jaehoon Rieu (AI-assisted audit)",
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
+    },
+    "maglev/zq_tmac_real_bench.csv": {
+      "license": "CC-BY-4.0",
+      "attribution": "Jaehoon Rieu (AI-assisted audit)",
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "pixel/HANDOVER.json": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "pixel/README.md": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "pixel/ZQ-Zeta-Cancellations-452-Plus-d32.csv": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "pixel/check.py": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "pixel/ratchet.csv": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "pixel/results.json": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "qvm/HANDOVER.json": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "qvm/README.md": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "qvm/check.py": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "qvm/measures.json": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "qvm/results.json": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "sitemap.xml": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/HANDOVER.json": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/README.md": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/lean/ThetaDEC30_DeductiveSpine_Part1.lean": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/lean/ThetaDEC30_DeductiveSpine_Part10_T1_NoGo_And_Assets.lean": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/lean/ThetaDEC30_DeductiveSpine_Part11_W3_Gates.lean": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/lean/ThetaDEC30_DeductiveSpine_Part12_KillTestAndCommercialBridge.lean": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/lean/ThetaDEC30_DeductiveSpine_Part13_AQ13RegisterQuotientAndKulischCarry.lean": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/lean/ThetaDEC30_DeductiveSpine_Part15_ExteriorLiftAndLorentzNoGo.lean": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/lean/ThetaDEC30_DeductiveSpine_Part16_IsometricFKGlobalConjugacy.lean": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/lean/ThetaDEC30_DeductiveSpine_Part2.lean": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/lean/ThetaDEC30_DeductiveSpine_Part3.lean": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/lean/ThetaDEC30_DeductiveSpine_Part4.lean": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/lean/ThetaDEC30_DeductiveSpine_Part5.lean": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/lean/ThetaDEC30_DeductiveSpine_Part6.lean": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/lean/ThetaDEC30_DeductiveSpine_Part7.lean": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/lean/ThetaDEC30_DeductiveSpine_Part8_IDEA001.lean": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/lean/ThetaDEC30_DeductiveSpine_Part9_NCG_KO6.lean": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/lean/ThetaV3_CPParityAndSpin2.lean": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/lean/ThetaV3_CoreHardening.lean": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/lean/ZeroEqTheta/C16ExteriorLiftScaffold.lean": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/lean/ZeroEqTheta/C32DiracDimensionNoGo.lean": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/lean/ZeroEqTheta/C32Ko6SignObstruction.lean": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/lean/ZeroEqTheta/Part17_UnimodularGlobalConstraintWitness.lean": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/lean/ZeroEqTheta/Part18_InteractingRelationalClockWitness.lean": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/lean/ZeroEqTheta/Part19_NonAdditiveCliffordYukawaWitness.lean": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/lean/ZeroEqTheta/Part20_JointUnimodularRelationalCoupling.lean": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/lean/ZeroEqTheta/Part21_FullDEC32TriAxisSynthesis.lean": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/lean/ZeroEqTheta/RelationalClockInvariant.lean": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/lean/ZeroEqTheta/W4AxisAPatchedEFTClosure.lean": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/lean/ZeroEqTheta/W4RepairabilityAndPatchGates.lean": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/lean/check.sh": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/lean/verification.txt": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/public-tests.txt": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/LICENSE": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/LICENSE-DOCS": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/README.md": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/lean_audit/PhyslibImports.lean": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/lean_audit/ProbeNegations.lean": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/lean_audit/README.md": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/lean_audit/mathlib-imports.txt": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/lean_audit/physlib-build.txt": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/lean_audit/physlib-imports.txt": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/lean_audit/physlib-source-build.txt": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/lean_audit/physlib.json": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/lean_audit/probe-negations.txt": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/lean_audit/theta-build.txt": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/lean_audit/theta.json": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/lean_audit/verification.txt": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/lean_audit/verify.py": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/lean_verify/ThetaV3/CoreTier1.lean": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/lean_verify/ThetaV3/CoreTier2Calculus.lean": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/lean_verify/ThetaV3/CosmoAndScreening.lean": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/lean_verify/ThetaV3/CurvedGravityAndAction.lean": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/lean_verify/ThetaV3/DeformedSemiring.lean": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/lean_verify/ThetaV3/FailureRegimes.lean": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/lean_verify/ThetaV3/FlavorAndAnomaly.lean": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/lean_verify/ThetaV3/GaugeMetroAndSpectral.lean": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/lean_verify/ThetaV3/HorizonPerturbationBridge.lean": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/lean_verify/ThetaV3/MasterBridge.lean": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/lean_verify/ThetaV3/ModelVDynamics.lean": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/lean_verify/ThetaV3/NonVacuityAudit.lean": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/lean_verify/ThetaV3/PrimeGaugeKoide.lean": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/lean_verify/ThetaV3/QuantumFoundations.lean": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/lean_verify/ThetaV3/SpectralModularBridge.lean": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/lean_verify/ThetaV3.lean": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/lean_verify/check_probes.py": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/lean_verify/lake-manifest.json": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/lean_verify/lakefile.toml": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/lean_verify/lean-toolchain": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/lean_verify/probes.json": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/lean_verify/verify_compiler_rejects_false.sh": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/pyproject.toml": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/requirements-tested.txt": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/scripts/check_main_pc_stage3_env.py": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/src/zero_eq_theta/__init__.py": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/src/zero_eq_theta/audit/__init__.py": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/src/zero_eq_theta/audit/full_spectrum_matrix.py": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/src/zero_eq_theta/core/__init__.py": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/src/zero_eq_theta/core/algebra.py": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/src/zero_eq_theta/core/axioms.py": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/src/zero_eq_theta/core/deductive_theorems.py": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/src/zero_eq_theta/core/primes.py": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/src/zero_eq_theta/core/units.py": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/src/zero_eq_theta/exploratory/__init__.py": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/src/zero_eq_theta/exploratory/extensions.py": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/src/zero_eq_theta/local/__init__.py": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/src/zero_eq_theta/local/nuclear_clock.py": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/src/zero_eq_theta/local/screening_bvp.py": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/src/zero_eq_theta/macro/__init__.py": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/src/zero_eq_theta/macro/cosmo_model_v.py": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/src/zero_eq_theta/macro/desi_confrontation.py": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/src/zero_eq_theta/macro/master_action.py": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/src/zero_eq_theta/macro/pilot_mcmc.py": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/src/zero_eq_theta/micro/__init__.py": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/src/zero_eq_theta/micro/open_quantum.py": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/src/zero_eq_theta/micro/quantum_grand_challenges.py": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/src/zero_eq_theta/particles/__init__.py": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/src/zero_eq_theta/particles/gauge_couplings.py": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/src/zero_eq_theta/particles/yukawa_matrix.py": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/test.txt": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/tests/test_phase1_action.py": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/tests/test_phase1_core.py": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/tests/test_phase1_cosmology.py": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/tests/test_phase2_screening.py": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/tests/test_phase3_gauge.py": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/tests/test_phase3_quantum.py": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/tests/test_phase4_exploratory.py": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/tests/test_v282_precision_and_deduction.py": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/tests/test_v290_full_spectrum_and_quantum.py": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/tests/test_v292_deductive_hardening.py": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/w4/CERT_W4_AXIS_A_PATCHED_COSMOLOGY.json": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/w4/CERT_W4_COLAB_STAGE3_EMCEE_CONVERGED_20261221.json": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/w4/bao.py": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/w4/closure.json": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/w4/closure.py": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/w4/control.json": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/w4/control.py": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/w4/profile.json": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/w4/profile_bao.py": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/w4/replay.json": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/w4/replay.py": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/w4/sound.json": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta/w4/sound.py": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta-ai/HANDOVER.json": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta-ai/README.md": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta-ai/check.py": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta-ai/metrics.json": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "theta-ai/results.json": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "verify.py": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "web/build_sites.py": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "web/gyeol.css": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "web/gyeol.js": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "web/zq.css": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "web/zq.js": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "zq-cpu/ARM_NEON_KERNEL_DRAFT.c": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "zq-cpu/GGML_TYPE_Q3_ZQ_FINAL_CLEAN.patch": {
       "license": "MIT",
       "attribution": "ggml contributors & Jaehoon Rieu (see zq-cpu/LICENSE-ggml)",
       "origin": "ggml upstream patch & differential verifier",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "zq-cpu/HANDOVER.json": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "zq-cpu/LICENSE-ggml": {
       "license": "MIT",
       "attribution": "ggml contributors & Jaehoon Rieu (see zq-cpu/LICENSE-ggml)",
       "origin": "ggml upstream patch & differential verifier",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "zq-cpu/README.md": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "zq-cpu/bench.txt": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "zq-cpu/bench_llama3_8b_layer.c": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "zq-cpu/compare.py": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "zq-cpu/differential.py": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "zq-cpu/differential.txt": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "zq-cpu/io.json": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "zq-cpu/test.sh": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "zq-cpu/test_zqt3_io.c": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "zq-cpu/zq_tmac_q3.c": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "zq-cpu/zq_tmac_q3.h": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "zq-engine/HANDOVER.json": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "zq-engine/README.md": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "zq-engine/check.py": {
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 software/assets",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 software/assets",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "zq-engine/qpu.csv": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "zq-engine/results.json": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "zq-engine/testbed.csv": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     },
     "zq-engine/timings.json": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit)",
-      "origin": "Open Research Release v1.1.1 documentation/data",
-      "changes": "Prepared for public v1.1.1 release (offline-only, no private paths or secrets)"
+      "origin": "Open Research Release v1.2.0 documentation/data",
+      "changes": "Prepared for public v1.2.0 release (offline-only, no private paths or secrets)"
     }
   }
 }

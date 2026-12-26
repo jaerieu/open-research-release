@@ -1,5 +1,5 @@
 {
-  "release_tag": "v1.1.1",
+  "release_tag": "v1.2.0",
   "runs": [
     {
       "project": "zq-engine",
@@ -57,7 +57,7 @@
       "outputs": [
         {
           "path": "zq-cpu/HANDOVER.json",
-          "sha256": "f815cdd539163513375522777ceec0eec5fb3b27feb1c0d5232551c6e04d870a"
+          "sha256": "3bcc90a64f903761624607b7a285fc2ae895368afdf53ebb1c5ce5a32992c7e2"
         }
       ]
     },
@@ -217,7 +217,7 @@
       "outputs": [
         {
           "path": "avs/HANDOVER.json",
-          "sha256": "610d6740719afb9c1c557de9f1baf8a54215ddf2818fc55e80dd40b251d5d787"
+          "sha256": "31b6b70ad543afe8b7060e96b5b0a5a6a87ea2018aceeeb9d47fdd2813ee1855"
         }
       ]
     },
@@ -278,6 +278,42 @@
         {
           "path": "theta-ai/results.json",
           "sha256": "af667ac472f61ec199c5c7a4367b2449aad31457c58542dabb9ef067024736f2"
+        }
+      ]
+    },
+    {
+      "project": "maglev",
+      "gate_id": "gate:maglev",
+      "edition": "public",
+      "command": "python3 check.py",
+      "cwd": "maglev",
+      "tolerance": "기준 재현 1e-7 이내, BEMT 에너지 수지 1e-5 W 이내, 고솔리디티(>1.2) 순위 보류",
+      "inputs": [
+        {
+          "path": "maglev/README.md",
+          "sha256": "f87a8649ee5e161eb5e1e62e9539ef949909f1c3b28a989d3a5bc27231614882"
+        },
+        {
+          "path": "maglev/baseline_reference.json",
+          "sha256": "db2341a1f64de5d851c58d05c56ea541e4fc6996434735343ed2704f73a11431"
+        },
+        {
+          "path": "maglev/fan_equal_power_1kw.csv",
+          "sha256": "f4db1dffe347f7f594d2797149a04437abbace2cc8edca0e065c4b3422702c68"
+        },
+        {
+          "path": "maglev/control_ablation.csv",
+          "sha256": "e15cb793da49968cc47ac8915162d96afac06e14bf1bcab6ede46e12bc84c912"
+        },
+        {
+          "path": "maglev/zq_tmac_real_bench.csv",
+          "sha256": "a879c7957fe282a24a559569c5eda6acbc66ccc26286a2962e699b488a554d8a"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "maglev/results.json",
+          "sha256": "c7e643e01a9123563d6d92ce9d0bc33b6a3f0323c2f6d4736eb88049b660ffdc"
         }
       ]
     }

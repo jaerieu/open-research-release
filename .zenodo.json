@@ -1,21 +1,24 @@
 {
   "title": "Open Research Release — Verification Archives, Counterexamples, and Dual-Site Portals",
-  "version": "1.1.1",
+  "version": "1.2.0",
   "upload_type": "software",
   "access_right": "open",
   "license": "other-open",
-  "publication_date": "2026-12-26",
+  "publication_date": "2026-12-27",
   "creators": [
     {
       "name": "Rieu, Jaehoon",
       "orcid": "0009-0004-2111-918X"
     }
   ],
-  "description": "<p><strong>Open Research Release v1.1.1</strong> — 3-model editorial redesign (Gemini, Astra 6.3, Claude Opus 5.5) of both live research portals (<a href=\"https://zerothquint.dev/\">zerothquint.dev</a> and <a href=\"https://gyeol.link/\">gyeol.link</a>), full bilingual KO/EN parity, strict zero-inline CSP + HSTS, 100% JSON-derived scientific exhibits fixing 7 v1.0.0 data/visual defects, and embedded Zenodo Concept DOIs.</p><p>Comprises 14 research bundles and 90 scoped claims (40 VERIFIED, 2 FORMALLY_PROVEN, 9 REPRODUCED, 8 PARTIALLY_VERIFIED, 15 UNVERIFIED, 1 HYPOTHESIS, 14 REFUTED, 1 DEPRECATED). Local reproduction does not imply external peer review; author-specific <code>0 = &Theta;</code> Physlib bridges remain 0/3 verified (3/3 unverified).</p>",
+  "description": "<p><strong>Open Research Release v1.2.0</strong> — Adds Bundle #15 (<code>maglev</code>: 300 mm / 1 kW Hubless Rim-Driven Annular Propulsion &amp; Contactless Maglev Verification, reviewed across Gemini Carbon, GPT-6.3-Astra, and Claude Opus 5.5) alongside Exhibit 8 on <a href=\"https://zerothquint.dev/\">zerothquint.dev</a>.</p><p>Comprises <strong>15 research bundles and 98 scoped claims</strong> (43 VERIFIED, 2 FORMALLY_PROVEN, 10 REPRODUCED, 8 PARTIALLY_VERIFIED, 16 UNVERIFIED, 1 HYPOTHESIS, 17 REFUTED, 1 DEPRECATED). For <code>maglev</code>, equal-thrust power/heat superiority of continuous long helical fans (<code>C</code>, mean solidity 1.77–8.27 &gt; 1.2) remains <strong>unresolved (ranking deferred)</strong> with 0 physical plant measurements and unexecuted 3D CFD; within valid low-order BEMT bounds, short counter-rotating 2-stage <code>D</code> (<code>L/D=0.60</code>, summed 1 kW 50/50) predicts 30.40 N, while untuned disturbance observers invert under 5 &micro;m noise / 100 &micro;s delay and 3.25-bpe <code>ZQ_TMAC_Q3</code> is slower than FP32 AVX2 below 128&times;128–256&times;256.</p>",
   "keywords": [
     "Open Research",
     "Reproducibility",
     "Counterexamples",
+    "Magnetic Levitation",
+    "Rim-Driven Thruster",
+    "Blade Element Momentum Theory",
     "Constant-Weight Codes",
     "Lean 4",
     "Gyeol",
@@ -26,7 +29,7 @@
   "language": "eng",
   "related_identifiers": [
     {
-      "identifier": "https://github.com/jaerieu/open-research-release/releases/tag/v1.1.1",
+      "identifier": "https://github.com/jaerieu/open-research-release/releases/tag/v1.2.0",
       "relation": "isSupplementTo",
       "scheme": "url"
     },
@@ -46,5 +49,5 @@
       "scheme": "doi"
     }
   ],
-  "notes": "Mixed-license archive governed per path by LICENSES/map.json (MIT, Apache-2.0, CC-BY-4.0)."
+  "notes": "Mixed-license archive governed per path by LICENSES/map.json (MIT, Apache-2.0, CC-BY-4.0). Local numerical reproduction and CPU benchmarks do not imply physical hardware validation or external peer review."
 }

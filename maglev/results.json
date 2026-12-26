@@ -1,0 +1,336 @@
+{
+  "bundle": "maglev",
+  "headline_verdict": "UNRESOLVED_RANK_DEFERRED_FOR_LONG_HELICAL_C",
+  "physical_plant_measurements": 0,
+  "cfd_3d_executed": false,
+  "cpu_benchmark_trials_per_point": 5000,
+  "reproduction": {
+    "impulse_4800_max_err_mm": 1.865174681370263e-14,
+    "single_direction_24_max_err_um": 2.4868995751603507e-14,
+    "boundary_4_max_err_mm": 3.774758283725532e-15,
+    "fan_162_max_err_N": 1.4210854715202004e-14,
+    "overall_numeric_max_abs_diff": 2.4868995751603507e-14,
+    "tolerance_gate": 1e-07,
+    "fan_300mm_3000rpm_FM065_N": 40.014275,
+    "full_4800_dt_flips": 1,
+    "boundary_dt_us": {
+      "50": {
+        "contact": 0,
+        "peak_mm": 1.906929
+      },
+      "25": {
+        "contact": 1,
+        "peak_mm": 2.000149
+      },
+      "12.5": {
+        "contact": 1,
+        "peak_mm": 2.000079
+      },
+      "6.25": {
+        "contact": 1,
+        "peak_mm": 2.000056
+      }
+    }
+  },
+  "fan_1kw_3000rpm": {
+    "A_LD0.25_sp1.0": {
+      "thrust_N": 14.475,
+      "P_elec_W": 677.72,
+      "N_per_kW": 21.358,
+      "solidity_mean": 0.683,
+      "power_within_1kw_5W": false,
+      "rank_valid": false,
+      "validity": "HIGH_STALL_FRACTION"
+    },
+    "A_mag_LD0.25_sp1.0": {
+      "thrust_N": 14.475,
+      "P_elec_W": 686.38,
+      "N_per_kW": 21.089,
+      "solidity_mean": 0.683,
+      "power_within_1kw_5W": false,
+      "rank_valid": false,
+      "validity": "HIGH_STALL_FRACTION"
+    },
+    "B_LD0.25_sp1.0": {
+      "thrust_N": 11.297,
+      "P_elec_W": 628.9,
+      "N_per_kW": 17.962,
+      "solidity_mean": 0.848,
+      "power_within_1kw_5W": false,
+      "rank_valid": false,
+      "validity": "HIGH_STALL_FRACTION"
+    },
+    "C_LD0.5_sp1.0": {
+      "thrust_N": 17.58,
+      "P_elec_W": 1000.0,
+      "N_per_kW": 17.58,
+      "solidity_mean": 1.773,
+      "power_within_1kw_5W": true,
+      "rank_valid": false,
+      "validity": "BEMT_OUT_OF_RANGE_RANK_DEFERRED"
+    },
+    "C_LD1.0_sp1.0": {
+      "thrust_N": 18.726,
+      "P_elec_W": 1025.5,
+      "N_per_kW": 18.261,
+      "solidity_mean": 3.811,
+      "power_within_1kw_5W": false,
+      "rank_valid": false,
+      "validity": "BEMT_OUT_OF_RANGE_RANK_DEFERRED"
+    },
+    "C_LD2.0_sp1.0": {
+      "thrust_N": 9.358,
+      "P_elec_W": 1015.85,
+      "N_per_kW": 9.212,
+      "solidity_mean": 8.271,
+      "power_within_1kw_5W": false,
+      "rank_valid": false,
+      "validity": "BEMT_OUT_OF_RANGE_RANK_DEFERRED"
+    },
+    "D_LD0.6_sp0.5": {
+      "thrust_N": 30.397,
+      "P_elec_W": 1000.05,
+      "N_per_kW": 30.396,
+      "solidity_mean": 0.988,
+      "power_within_1kw_5W": true,
+      "rank_valid": true,
+      "validity": "VALID_BEMT_CASCADE"
+    },
+    "D_LD0.6_sp0.6": {
+      "thrust_N": 30.312,
+      "P_elec_W": 1000.05,
+      "N_per_kW": 30.31,
+      "solidity_mean": 0.985,
+      "power_within_1kw_5W": true,
+      "rank_valid": true,
+      "validity": "VALID_BEMT_CASCADE"
+    },
+    "D_LD1.0_sp0.5": {
+      "thrust_N": 26.859,
+      "P_elec_W": 1000.04,
+      "N_per_kW": 26.858,
+      "solidity_mean": 1.621,
+      "power_within_1kw_5W": true,
+      "rank_valid": false,
+      "validity": "BEMT_OUT_OF_RANGE_RANK_DEFERRED"
+    },
+    "D_LD1.0_sp0.6": {
+      "thrust_N": 27.082,
+      "P_elec_W": 999.92,
+      "N_per_kW": 27.084,
+      "solidity_mean": 1.626,
+      "power_within_1kw_5W": true,
+      "rank_valid": false,
+      "validity": "BEMT_OUT_OF_RANGE_RANK_DEFERRED"
+    }
+  },
+  "bearing_only_swap_A_to_Amag_dW": 8.66,
+  "fan_energy_balance_tol_W": 1e-05,
+  "fan_max_energy_balance_err_W": 0.0,
+  "helical_1d_friction_share_pct": {
+    "LD0.5": 4.5,
+    "LD1.0": 8.7,
+    "LD2.0": 16.1
+  },
+  "multiphase_p8_3000rpm": {
+    "3": {
+      "efficiency_pct": 97.136,
+      "delta_eta_vs_3ph_pp": 0.0,
+      "torque_ripple_pct": 19.174,
+      "fault_1ph_torque_frac": 0.577,
+      "rel_compute_cost": 1.0
+    },
+    "5": {
+      "efficiency_pct": 97.153,
+      "delta_eta_vs_3ph_pp": 0.017,
+      "torque_ripple_pct": 7.199,
+      "fault_1ph_torque_frac": 0.744,
+      "rel_compute_cost": 1.867
+    },
+    "7": {
+      "efficiency_pct": 97.12,
+      "delta_eta_vs_3ph_pp": -0.016,
+      "torque_ripple_pct": 4.036,
+      "fault_1ph_torque_frac": 0.8,
+      "rel_compute_cost": 2.893
+    },
+    "9": {
+      "efficiency_pct": 97.071,
+      "delta_eta_vs_3ph_pp": -0.065,
+      "torque_ripple_pct": 2.75,
+      "fault_1ph_torque_frac": 0.831,
+      "rel_compute_cost": 4.08
+    }
+  },
+  "multilayer_duct_blockage_pct": {
+    "SingleOuter_1L": 0.0,
+    "DualConcentric_2G_fixCu": 34.0,
+    "TripleConc_3G_fixCu": 64.0
+  },
+  "spherical_6dof_Z": {
+    "3_orth_loops_Cu_loop_coupFalse": {
+      "final_rpm": 1700.1,
+      "torque_ripple_pct": 16.44,
+      "rotor_joule_heat_W": 11.94,
+      "contact_hit": false
+    },
+    "3_orth_loops_Cu_loop_coupTrue": {
+      "final_rpm": 1702.1,
+      "torque_ripple_pct": 16.48,
+      "rotor_joule_heat_W": 11.92,
+      "contact_hit": false
+    },
+    "homogeneous_shell_Cu_2mm_coupFalse": {
+      "final_rpm": 3295.9,
+      "torque_ripple_pct": 0.0,
+      "rotor_joule_heat_W": 0.0,
+      "contact_hit": false
+    },
+    "homogeneous_shell_Cu_2mm_coupTrue": {
+      "final_rpm": 3295.9,
+      "torque_ripple_pct": 0.0,
+      "rotor_joule_heat_W": 0.0,
+      "contact_hit": false
+    },
+    "homogeneous_shell_Al_2mm_coupTrue": {
+      "final_rpm": 3293.3,
+      "torque_ripple_pct": 0.0,
+      "rotor_joule_heat_W": 0.01,
+      "contact_hit": false
+    }
+  },
+  "rotordynamics": {
+    "ring_ovalization_n2_Hz": 249.6,
+    "B_LD025_bounce_Hz": 125.4,
+    "B_LD025_bounce_sync_rpm": 7524.0,
+    "C_LD100_bounce_Hz": 87.4,
+    "C_LD100_bounce_sync_rpm": 5244.0,
+    "C_LD200_bounce_Hz": 69.9,
+    "C_LD200_bounce_sync_rpm": 4194.0,
+    "peak_force_6000rpm_e20um_no_ctr": {
+      "B_LD025": {
+        "peak_force_N": 19.73,
+        "min_airgap_mm": 1.9792
+      },
+      "C_LD050": {
+        "peak_force_N": 34.17,
+        "min_airgap_mm": 1.9657
+      },
+      "C_LD100": {
+        "peak_force_N": 63.48,
+        "min_airgap_mm": 1.9431
+      },
+      "C_LD200": {
+        "peak_force_N": 110.53,
+        "min_airgap_mm": 1.9187
+      },
+      "D_stage": {
+        "peak_force_N": 18.66,
+        "min_airgap_mm": 1.9804
+      }
+    },
+    "rotor_loss_3000rpm_PMSM_range_W": [
+      2.81,
+      7.48
+    ],
+    "rotor_loss_3000rpm_IM_range_W": [
+      19.08,
+      59.68
+    ]
+  },
+  "controller_ablation_0p08Ns_untuned": {
+    "ideal_0um": {
+      "PID_rms_um": 14.526,
+      "PID_DOB_rms_um": 11.249,
+      "PID_Theta_surrogate_rms_um": 10.213,
+      "PID_Unilateral_i2": 0.1376
+    },
+    "noisy_5um_100us_8pct": {
+      "PID_rms_um": 15.393,
+      "PID_DOB_rms_um": 78.766,
+      "PID_Theta_surrogate_rms_um": 50.784,
+      "DOB_vs_PID_ratio": 5.117,
+      "Theta_surrogate_vs_PID_ratio": 3.299
+    },
+    "noisy_15um_100us_8pct": {
+      "PID_rms_um": 16.983,
+      "PID_DOB_rms_um": 89.766,
+      "PID_Theta_surrogate_rms_um": 57.883
+    }
+  },
+  "zq_compute_ryzen3500u_1thread": {
+    "crossover_interval": "128x128_to_256x256",
+    "matrices": {
+      "32x64": {
+        "FP32_AVX2_mean_us": 1.8423,
+        "FP32_AVX2_p50_us": 1.885,
+        "FP32_AVX2_p99_us": 3.772,
+        "FP32_AVX2_sqnr_db": 142.483,
+        "ZQ_TMAC_Q3_full_mean_us": 4.7232,
+        "ZQ_TMAC_Q3_full_p50_us": 4.749,
+        "ZQ_TMAC_Q3_full_p99_us": 6.774,
+        "ZQ_TMAC_Q3_prepared_mean_us": 2.5614,
+        "ZQ_TMAC_Q3_sqnr_db": 14.285,
+        "ZQ_TMAC_Q3_rel_l2": 0.1930912
+      },
+      "64x64": {
+        "FP32_AVX2_mean_us": 3.2366,
+        "FP32_AVX2_p50_us": 3.352,
+        "FP32_AVX2_p99_us": 7.054,
+        "FP32_AVX2_sqnr_db": 141.558,
+        "ZQ_TMAC_Q3_full_mean_us": 4.6742,
+        "ZQ_TMAC_Q3_full_p50_us": 4.68,
+        "ZQ_TMAC_Q3_full_p99_us": 7.613,
+        "ZQ_TMAC_Q3_prepared_mean_us": 3.1025,
+        "ZQ_TMAC_Q3_sqnr_db": 16.497,
+        "ZQ_TMAC_Q3_rel_l2": 0.1496764
+      },
+      "128x128": {
+        "FP32_AVX2_mean_us": 4.6764,
+        "FP32_AVX2_p50_us": 4.749,
+        "FP32_AVX2_p99_us": 6.286,
+        "FP32_AVX2_sqnr_db": 141.072,
+        "ZQ_TMAC_Q3_full_mean_us": 5.8353,
+        "ZQ_TMAC_Q3_full_p50_us": 5.657,
+        "ZQ_TMAC_Q3_full_p99_us": 8.87,
+        "ZQ_TMAC_Q3_prepared_mean_us": 4.505,
+        "ZQ_TMAC_Q3_sqnr_db": 15.812,
+        "ZQ_TMAC_Q3_rel_l2": 0.161959
+      },
+      "256x256": {
+        "FP32_AVX2_mean_us": 10.847,
+        "FP32_AVX2_p50_us": 10.546,
+        "FP32_AVX2_p99_us": 18.718,
+        "FP32_AVX2_sqnr_db": 138.154,
+        "ZQ_TMAC_Q3_full_mean_us": 10.4924,
+        "ZQ_TMAC_Q3_full_p50_us": 10.197,
+        "ZQ_TMAC_Q3_full_p99_us": 18.159,
+        "ZQ_TMAC_Q3_prepared_mean_us": 5.9046,
+        "ZQ_TMAC_Q3_sqnr_db": 14.587,
+        "ZQ_TMAC_Q3_rel_l2": 0.1864814
+      },
+      "512x512": {
+        "FP32_AVX2_mean_us": 50.5007,
+        "FP32_AVX2_p50_us": 49.028,
+        "FP32_AVX2_p99_us": 78.921,
+        "FP32_AVX2_sqnr_db": 136.407,
+        "ZQ_TMAC_Q3_full_mean_us": 26.2393,
+        "ZQ_TMAC_Q3_full_p50_us": 25.632,
+        "ZQ_TMAC_Q3_full_p99_us": 40.508,
+        "ZQ_TMAC_Q3_prepared_mean_us": 17.4751,
+        "ZQ_TMAC_Q3_sqnr_db": 13.64,
+        "ZQ_TMAC_Q3_rel_l2": 0.2079743
+      }
+    },
+    "cyclic_antipodal_N64": {
+      "mean_us": 1.4806,
+      "p99_us": 1.955,
+      "residual": 2.809e-15
+    },
+    "closed_form_N64": {
+      "mean_us": 2.2115,
+      "p99_us": 3.841,
+      "residual": 1.256e-15
+    }
+  }
+}

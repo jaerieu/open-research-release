@@ -109,6 +109,14 @@ def enforce(files,idx,ledger):
               'HERI-04': ('heri', 'VERIFIED'),
               'HERI-05': ('heri', 'UNVERIFIED'),
               'HERI-06': ('heri', 'PARTIALLY_VERIFIED'),
+              'MAG-01': ('maglev', 'REPRODUCED'),
+              'MAG-02': ('maglev', 'VERIFIED'),
+              'MAG-03': ('maglev', 'UNVERIFIED'),
+              'MAG-04': ('maglev', 'REFUTED'),
+              'MAG-05': ('maglev', 'VERIFIED'),
+              'MAG-06': ('maglev', 'VERIFIED'),
+              'MAG-07': ('maglev', 'REFUTED'),
+              'MAG-08': ('maglev', 'REFUTED'),
               'PIX-01': ('pixel', 'VERIFIED'),
               'PIX-02': ('pixel', 'REFUTED'),
               'PIX-03': ('pixel', 'VERIFIED'),
@@ -142,8 +150,8 @@ def enforce(files,idx,ledger):
     from urllib.parse import urlsplit
     from unicodedata import normalize
     bundles={v[0] for v in expected.values()}
-    need(len(idx)==14 and {p['id'] for p in idx}==bundles,'projects')
-    need(len(ledger)==90 and {c['id']:(c['project'],c['status']) for c in ledger}==expected,'claim identity or status')
+    need(len(idx)==15 and {p['id'] for p in idx}==bundles,'projects')
+    need(len(ledger)==98 and {c['id']:(c['project'],c['status']) for c in ledger}==expected,'claim identity or status')
     need({p.name for p in root.iterdir() if p.is_dir() and p.name!='.git'}==bundles|{'.github','LICENSES','web'},'root directories')
     need(len({normalize('NFC',k).casefold() for k in files})==len(files),'path aliases')
     for n in files:
@@ -214,12 +222,13 @@ def main():
         base=Path(d)/'kit'
         shutil.copytree(root,base,ignore=shutil.ignore_patterns('.git'))
         if opt.quick:
-            for p in ['epistemics','qvm','theta-ai','zq-engine']:run(base,p,'check.py','results.json')
+            for p in ['epistemics','qvm','theta-ai','zq-engine','maglev']:run(base,p,'check.py','results.json')
             run(base,'heri','metrics.py','summary.json')
             run(base,'gyeol-web','selection.py','selection.json')
             run(base,'codes','-m unittest test_codes test_full')
             run(base,'heri','-m unittest test_metrics')
             run(base,'avs','-m unittest discover -s tests -t .')
+            run(base,'maglev','-m unittest test_maglev')
         if opt.science:
             for p in ('ccz','colab','pixel'):
                 run(base,p,'crosscheck.py' if p=='ccz' else 'check.py','results.json')

@@ -1,5 +1,5 @@
 {
-  "scope": "public_v1.1.1",
+  "scope": "public_v1.2.0",
   "files": [
     {
       "path": "zq-engine/qpu.csv",
@@ -335,6 +335,108 @@
       "path": "theta-ai/results.json",
       "bytes": 2916,
       "sha256": "af667ac472f61ec199c5c7a4367b2449aad31457c58542dabb9ef067024736f2",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "maglev/assumptions.csv",
+      "bytes": 2654,
+      "sha256": "2f90a448ae21b32287016fb692b02b48f1cbe2bf39bd3835b7e31efae3fd42e3",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "maglev/baseline_reference.json",
+      "bytes": 77438,
+      "sha256": "db2341a1f64de5d851c58d05c56ea541e4fc6996434735343ed2704f73a11431",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "maglev/control_ablation.csv",
+      "bytes": 3312,
+      "sha256": "e15cb793da49968cc47ac8915162d96afac06e14bf1bcab6ede46e12bc84c912",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "maglev/fan_channel1d.csv",
+      "bytes": 3368,
+      "sha256": "4fcba445e8fba93edc2a275213bcda058442fabec889d6d9ecf0e7c91ad34611",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "maglev/fan_equal_power_1kw.csv",
+      "bytes": 17310,
+      "sha256": "f4db1dffe347f7f594d2797149a04437abbace2cc8edca0e065c4b3422702c68",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "maglev/fan_equal_thrust.csv",
+      "bytes": 31901,
+      "sha256": "35afb811b900bb28c7b2edccda847107583ce092d64257a222ba4e30ca2156fb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "maglev/loss_thermal_breakdown.csv",
+      "bytes": 4908,
+      "sha256": "68bed5cda979e0e6737a6d4325cfa89e0690280989a1814e6387daadeb1a1b47",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "maglev/multilayer_results.csv",
+      "bytes": 4556,
+      "sha256": "3b6657018076b45b1e2b9cac01a708f936feaa144edf4c217fc70d320d65d08e",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "maglev/multiphase_results.csv",
+      "bytes": 7331,
+      "sha256": "94abc0a082bb92de52dad8f2a5555ce3269fa2517c06c228ff78bd6b14449451",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "maglev/results.json",
+      "bytes": 9370,
+      "sha256": "c7e643e01a9123563d6d92ce9d0bc33b6a3f0323c2f6d4736eb88049b660ffdc",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "maglev/rotor_im_vs_pmsm.csv",
+      "bytes": 2179,
+      "sha256": "8f0ff21a38e469a07c6822984f6f43107d321b33da287fe5732afb9afc4ca135",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "maglev/rotor_params.csv",
+      "bytes": 848,
+      "sha256": "af951ba37fc67cc8134afe404b2df8f1587dfe7439cc68e4f8df66a01111252c",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "maglev/rotordynamics_sweep.csv",
+      "bytes": 165834,
+      "sha256": "3675cab764d8d139d43f50817e7e35d5ed4bb33b64f514a656c4f5f04a2fe4b6",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "maglev/sphere_6dof_coupled.csv",
+      "bytes": 1991,
+      "sha256": "bcccd207f07563b9e528c9f11a21e8ea1ede82420e124369a804ce5cce35874e",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "maglev/sphere_sensitivity.csv",
+      "bytes": 16041,
+      "sha256": "2cfa7159e258805c752e7f65d22e08e2d82c79770f50a0c4d19c6b0f0ff9b68c",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "maglev/zq_cyclic_bench.csv",
+      "bytes": 1695,
+      "sha256": "b92661a3c6990eca5bef4c2b417df735d604280d04d56cd863f8251aca79bcc0",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "maglev/zq_tmac_real_bench.csv",
+      "bytes": 1921,
+      "sha256": "a879c7957fe282a24a559569c5eda6acbc66ccc26286a2962e699b488a554d8a",
       "license": "CC-BY-4.0"
     }
   ]

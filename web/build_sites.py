@@ -20,9 +20,9 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 HANGUL_RE = re.compile(r"[\uAC00-\uD7A3]")
-RELEASE_TAG = "v1.1.1"
-RELEASE_VER = "1.1.1"
-RELEASE_DATE = "2026-12-26"
+RELEASE_TAG = "v1.2.0"
+RELEASE_VER = "1.2.0"
+RELEASE_DATE = "2026-12-27"
 
 ICONS = {
     "VERIFIED": "✓",
@@ -118,6 +118,7 @@ def load_public_data(root: Path) -> dict:
         "main_units": read_json_strict(root / "gyeol-web/main-units.json"),
         "cand_units": read_json_strict(root / "gyeol-web/candidate-units.json"),
         "e13_cells": read_json_strict(root / "epistemics/cells.json"),
+        "maglev_res": read_json_strict(root / "maglev/results.json"),
         "sha_count": sum(
             1 for f in root.rglob("*")
             if f.is_file() and f.name != "SHA256SUMS.txt" and not f.relative_to(root).parts[0] == ".git"
@@ -132,8 +133,15 @@ def load_public_data(root: Path) -> dict:
 def assert_invariants(d: dict) -> None:
     projects = d["index"]["projects"]
     claims = d["ledger"]["claims"]
-    assert len(projects) == 14, f"Expected 14 projects, got {len(projects)}"
-    assert len(claims) == 90, f"Expected 90 claims, got {len(claims)}"
+    assert len(projects) == 15, f"Expected 15 projects, got {len(projects)}"
+    assert len(claims) == 98, f"Expected 98 claims, got {len(claims)}"
+
+    mg = d["maglev_res"]
+    assert mg["physical_plant_measurements"] == 0 and mg["cfd_3d_executed"] is False
+    assert mg["reproduction"]["full_4800_dt_flips"] == 1
+    assert mg["fan_1kw_3000rpm"]["D_LD0.6_sp0.5"]["rank_valid"] is True
+    assert mg["fan_1kw_3000rpm"]["C_LD1.0_sp1.0"]["rank_valid"] is False
+    assert mg["controller_ablation_0p08Ns_untuned"]["noisy_5um_100us_8pct"]["DOB_vs_PID_ratio"] > 3.0
 
     # Bilingual schema parity
     for p in projects:
@@ -356,6 +364,152 @@ def render_unit_strip_svg(title: str, dist: dict[str, int], total: int, cls: str
     return "".join(parts)
 
 
+def render_maglev_8a_svg(mg: dict) -> str:
+    """Exhibit 8a: Validity-aware 300 mm / 3,000 rpm / 1 kW thrust vs solidity gate.
+    Withholds thrust dots on rank-deferred C/D1.0 rows (sigma > 1.2) so invalid BEMT numbers cannot be compared by eye."""
+    f = mg["fan_1kw_3000rpm"]
+    W, H = 560, 244
+    t_x0, t_w, t_max = 126.0, 240.0, 42.0
+    s_x0, s_w, s_max = 398.0, 148.0, 9.0
+    parts = [f'<svg class="chart" viewBox="0 0 {W} {H}" role="img" aria-labelledby="mag8aTitle">']
+    parts.append('<title id="mag8aTitle">300 mm 3000 rpm 1 kW thrust and solidity validity gate</title>')
+    parts.append(f'<text lang="ko" x="{t_x0}" y="15" font-size="10.5" font-weight="600">정지 추력 T (N) — 유효·실속 구간</text>')
+    parts.append(f'<text lang="en" x="{t_x0}" y="15" font-size="10.5" font-weight="600">Static Thrust T (N) — Valid &amp; Stalled</text>')
+    parts.append(f'<text lang="ko" x="{s_x0}" y="15" font-size="10.5" font-weight="600">솔리디티 σ (한계 1.2)</text>')
+    parts.append(f'<text lang="en" x="{s_x0}" y="15" font-size="10.5" font-weight="600">Solidity σ (limit 1.2)</text>')
+    x_ceil = t_x0 + (mg["reproduction"]["fan_300mm_3000rpm_FM065_N"] / t_max) * t_w
+    x_sig = s_x0 + (1.2 / s_max) * s_w
+    parts.append(f'<line x1="{x_ceil:.1f}" y1="22" x2="{x_ceil:.1f}" y2="128" class="grid-line"/>')
+    parts.append(f'<line x1="{x_sig:.1f}" y1="22" x2="{x_sig:.1f}" y2="226" class="thresh"/>')
+
+    top_rows = [
+        ("D (0.60, 50/50)", "D_LD0.6_sp0.5", "valid"),
+        ("A (0.25, mech)", "A_LD0.25_sp1.0", "stall"),
+        ("A_mag (0.25, AMB)", "A_mag_LD0.25_sp1.0", "stall"),
+        ("B (0.25, rim)", "B_LD0.25_sp1.0", "stall"),
+    ]
+    for idx_r, (lbl, key, mode) in enumerate(top_rows):
+        y = 38 + idx_r * 23
+        row = f[key]
+        xt = t_x0 + (row["thrust_N"] / t_max) * t_w
+        xs = (row["solidity_mean"] / s_max) * s_w
+        parts.append(f'<text x="4" y="{y + 4}" font-size="10.5">{esc(lbl)}</text>')
+        parts.append(f'<line x1="{t_x0}" y1="{y}" x2="{xt:.1f}" y2="{y}" class="grid-line"/>')
+        pt_cls = "pt-win" if mode == "valid" else "pt-hollow"
+        parts.append(f'<circle cx="{xt:.1f}" cy="{y}" r="4.3" class="{pt_cls}"/>')
+        note = f'{row["thrust_N"]:.2f} N' if mode == "valid" else f'{row["thrust_N"]:.2f} N ({row["P_elec_W"]:.0f} W)'
+        parts.append(f'<text x="{xt + 7:.1f}" y="{y + 4}" font-size="9.8" class="muted-txt">{esc(note)}</text>')
+        parts.append(f'<rect x="{s_x0}" y="{y - 5}" width="{xs:.1f}" height="10" class="bar-accent" opacity="0.8"/>')
+        parts.append(f'<text x="{s_x0 + xs + 5:.1f}" y="{y + 4}" font-size="9.8">{row["solidity_mean"]:.2f}</text>')
+
+    parts.append(f'<line x1="4" y1="132" x2="{W - 4}" y2="132" class="axis-line"/>')
+    parts.append(f'<text lang="ko" x="4" y="146" font-size="10" font-weight="600" class="muted-txt">σ &gt; 1.2 · 익형 모형 범위 밖 순위 판정 보류 (추력 시각 비교 제외)</text>')
+    parts.append(f'<text lang="en" x="4" y="146" font-size="10" font-weight="600" class="muted-txt">σ &gt; 1.2 · Out-of-range rank deferred (thrust dots withheld)</text>')
+
+    def_rows = [
+        ("D (1.00, 50/50)", "D_LD1.0_sp0.5"),
+        ("C (0.50, helix)", "C_LD0.5_sp1.0"),
+        ("C (1.00, helix)", "C_LD1.0_sp1.0"),
+        ("C (2.00, helix)", "C_LD2.0_sp1.0"),
+    ]
+    for idx_r, (lbl, key) in enumerate(def_rows):
+        y = 164 + idx_r * 20
+        row = f[key]
+        xs = min(s_w - 28.0, (row["solidity_mean"] / s_max) * s_w)
+        parts.append(f'<text x="4" y="{y + 4}" font-size="10.2" class="muted-txt">{esc(lbl)}</text>')
+        parts.append(f'<text lang="ko" x="{t_x0}" y="{y + 4}" font-size="9.5" class="muted-txt">— 보류 (3D CFD 필요)</text>')
+        parts.append(f'<text lang="en" x="{t_x0}" y="{y + 4}" font-size="9.5" class="muted-txt">— deferred (needs 3D CFD)</text>')
+        parts.append(f'<rect x="{s_x0}" y="{y - 5}" width="{xs:.1f}" height="10" class="bar-ref" opacity="0.7"/>')
+        parts.append(f'<text x="{s_x0 + xs + 5:.1f}" y="{y + 4}" font-size="9.8">{row["solidity_mean"]:.2f}</text>')
+
+    parts.append("</svg>")
+    return "".join(parts)
+
+
+def render_maglev_8b_svg(mg: dict) -> str:
+    """Exhibit 8b: Two-column slopegraph of untuned observer noise inversion (MAG-07)."""
+    ab = mg["controller_ablation_0p08Ns_untuned"]
+    id0 = ab["ideal_0um"]
+    n5 = ab["noisy_5um_100us_8pct"]
+    W, H = 560, 172
+    xL, xR = 155.0, 405.0
+    yTop, yBot = 30.0, 148.0
+
+    def y_pos(rms: float) -> float:
+        lo, hi = math.log10(8.0), math.log10(100.0)
+        frac = (math.log10(max(rms, 8.0)) - lo) / (hi - lo)
+        return yBot - frac * (yBot - yTop)
+
+    parts = [f'<svg class="chart" viewBox="0 0 {W} {H}" role="img" aria-labelledby="mag8bTitle">']
+    parts.append('<title id="mag8bTitle">Untuned observer performance inversion under sensor noise and delay</title>')
+    parts.append(f'<text lang="ko" x="{xL}" y="16" text-anchor="middle" font-size="10.5" font-weight="600">무잡음 이상 (σ=0 µm, 지연 0)</text>')
+    parts.append(f'<text lang="en" x="{xL}" y="16" text-anchor="middle" font-size="10.5" font-weight="600">Noiseless Ideal (σ=0 µm, 0 µs)</text>')
+    parts.append(f'<text lang="ko" x="{xR}" y="16" text-anchor="middle" font-size="10.5" font-weight="600">잡음·지연 (σ=5 µm, 100 µs, 재조정 없음)</text>')
+    parts.append(f'<text lang="en" x="{xR}" y="16" text-anchor="middle" font-size="10.5" font-weight="600">Noisy/Delayed (σ=5 µm, 100 µs, untuned)</text>')
+    parts.append(f'<line x1="{xL}" y1="24" x2="{xL}" y2="{yBot + 6}" class="grid-line"/>')
+    parts.append(f'<line x1="{xR}" y1="24" x2="{xR}" y2="{yBot + 6}" class="grid-line"/>')
+
+    series = [
+        ("PID", id0["PID_rms_um"], n5["PID_rms_um"], "line-accent", "pt-accent", 0.0, 0.0),
+        ("PID + DOB", id0["PID_DOB_rms_um"], n5["PID_DOB_rms_um"], "line-ref", "pt-ref", -3.0, 0.0),
+        ("PID + Θ-surrogate", id0["PID_Theta_surrogate_rms_um"], n5["PID_Theta_surrogate_rms_um"], "line-ink", "pt-ink", 6.0, 0.0),
+    ]
+    for name, v0, v1, lcls, pcls, dyL, dyR in series:
+        y0, y1 = y_pos(v0), y_pos(v1)
+        parts.append(f'<line x1="{xL}" y1="{y0:.1f}" x2="{xR}" y2="{y1:.1f}" class="{lcls}"/>')
+        parts.append(f'<circle cx="{xL}" cy="{y0:.1f}" r="3.8" class="{pcls}"/>')
+        parts.append(f'<circle cx="{xR}" cy="{y1:.1f}" r="3.8" class="{pcls}"/>')
+        parts.append(f'<text x="{xL - 8}" y="{y0 + 4 + dyL:.1f}" text-anchor="end" font-size="10">{esc(name)} ({v0:.2f} µm)</text>')
+        parts.append(f'<text x="{xR + 8}" y="{y1 + 4 + dyR:.1f}" font-size="10">{esc(name)}: {v1:.2f} µm</text>')
+
+    parts.append("</svg>")
+    return "".join(parts)
+
+
+def render_maglev_8c_svg(mg: dict) -> str:
+    """Exhibit 8c: Log-latency matrix-size crossover (32x64..512x512) with shaded 128-256 interval (MAG-08)."""
+    mats = mg["zq_compute_ryzen3500u_1thread"]["matrices"]
+    sizes = ["32x64", "64x64", "128x128", "256x256", "512x512"]
+    W, H = 560, 176
+    x0, x1 = 68.0, 515.0
+    yTop, yBot = 24.0, 138.0
+    xs = [x0 + i * (x1 - x0) / (len(sizes) - 1) for i in range(len(sizes))]
+
+    def y_lat(us: float) -> float:
+        lo, hi = math.log10(1.2), math.log10(65.0)
+        frac = (math.log10(max(us, 1.2)) - lo) / (hi - lo)
+        return yBot - frac * (yBot - yTop)
+
+    parts = [f'<svg class="chart" viewBox="0 0 {W} {H}" role="img" aria-labelledby="mag8cTitle">']
+    parts.append('<title id="mag8cTitle">Ryzen 5 3500U latency crossover between FP32 AVX2 and ZQ_TMAC_Q3</title>')
+    parts.append(f'<rect x="{xs[2]:.1f}" y="{yTop}" width="{xs[3] - xs[2]:.1f}" height="{yBot - yTop:.1f}" class="shade-band"/>')
+    parts.append(f'<text lang="ko" x="{(xs[2] + xs[3]) / 2:.1f}" y="{yTop + 12}" text-anchor="middle" font-size="9.5" class="muted-txt">교차 구간</text>')
+    parts.append(f'<text lang="en" x="{(xs[2] + xs[3]) / 2:.1f}" y="{yTop + 12}" text-anchor="middle" font-size="9.5" class="muted-txt">crossover</text>')
+
+    for tick_us in (2.0, 5.0, 10.0, 25.0, 50.0):
+        yt = y_lat(tick_us)
+        cls = "thresh" if tick_us == 25.0 else "grid-line"
+        parts.append(f'<line x1="{x0}" y1="{yt:.1f}" x2="{x1}" y2="{yt:.1f}" class="{cls}"/>')
+        parts.append(f'<text x="{x0 - 6}" y="{yt + 3.5:.1f}" text-anchor="end" font-size="9.5" class="muted-txt">{tick_us:.0f} µs</text>')
+
+    fp_pts = [(xs[i], y_lat(mats[s]["FP32_AVX2_mean_us"])) for i, s in enumerate(sizes)]
+    zq_pts = [(xs[i], y_lat(mats[s]["ZQ_TMAC_Q3_full_mean_us"])) for i, s in enumerate(sizes)]
+    parts.append('<polyline class="line-accent" points="' + " ".join(f"{x:.1f},{y:.1f}" for x, y in fp_pts) + '"/>')
+    parts.append('<polyline class="line-ref" points="' + " ".join(f"{x:.1f},{y:.1f}" for x, y in zq_pts) + '"/>')
+
+    for i, s in enumerate(sizes):
+        parts.append(f'<circle cx="{fp_pts[i][0]:.1f}" cy="{fp_pts[i][1]:.1f}" r="3.6" class="pt-accent"/>')
+        parts.append(f'<circle cx="{zq_pts[i][0]:.1f}" cy="{zq_pts[i][1]:.1f}" r="3.6" class="pt-ref"/>')
+        parts.append(f'<text x="{xs[i]:.1f}" y="{yBot + 16}" text-anchor="middle" font-size="10">{s}</text>')
+        sq = mats[s]["ZQ_TMAC_Q3_sqnr_db"]
+        parts.append(f'<text x="{xs[i]:.1f}" y="{yBot + 30}" text-anchor="middle" font-size="9" class="muted-txt">Q3:{sq:.1f}dB</text>')
+
+    parts.append(f'<text x="{fp_pts[0][0] + 6:.1f}" y="{fp_pts[0][1] + 12:.1f}" font-size="9.8">FP32 AVX2 (141–142 dB)</text>')
+    parts.append(f'<text x="{zq_pts[0][0] + 6:.1f}" y="{zq_pts[0][1] - 6:.1f}" font-size="9.8">ZQ_TMAC_Q3 (13.6–16.5 dB)</text>')
+    parts.append("</svg>")
+    return "".join(parts)
+
+
 def build_zq_html(d: dict) -> str:
     idx = d["index"]
     projects = idx["projects"]
@@ -377,6 +531,7 @@ def build_zq_html(d: dict) -> str:
     w4_cert = d["w4_cert"]
     ccz = d["ccz_res"]
     px = d["pixel_res"]
+    mg = d["maglev_res"]
 
     # Derive W4 numbers directly from JSON
     chi_lcdm = next(r["chi2"] for r in w4_p if r["i"] == 0 and r["c"] == 1)
@@ -448,7 +603,7 @@ def build_zq_html(d: dict) -> str:
 
     # License map summary rows
     lic_rows = [
-        ("<code>codes/</code>, <code>ccz/</code>, <code>pixel/</code>, <code>defensive/</code>, <code>colab/</code>, <code>zq-engine/</code>, <code>avs/</code>, <code>heri/</code>, <code>epistemics/</code>, <code>qvm/</code>, <code>theta-ai/</code>", "MIT (code) · CC-BY-4.0 (docs/data)", "LICENSES/map.json"),
+        ("<code>codes/</code>, <code>ccz/</code>, <code>pixel/</code>, <code>defensive/</code>, <code>colab/</code>, <code>zq-engine/</code>, <code>avs/</code>, <code>heri/</code>, <code>epistemics/</code>, <code>qvm/</code>, <code>theta-ai/</code>, <code>maglev/</code>", "MIT (code) · CC-BY-4.0 (docs/data)", "LICENSES/map.json"),
         ("<code>gyeol-web/</code>", "Apache-2.0", "gyeol-web/NOTICE"),
         ("<code>zq-cpu/</code> (ggml patch)", "MIT (ggml upstream)", "zq-cpu/LICENSE-ggml"),
         ("<code>theta/v292/</code>", "MIT AND CC-BY-4.0", "theta/v292/LICENSE"),
@@ -474,7 +629,7 @@ def build_zq_html(d: dict) -> str:
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ZerothQuint · Open Research Archive ({RELEASE_TAG})</title>
-<meta name="description" content="Open Research Release {RELEASE_TAG}: 14 research bundles, 90 scoped claims (including {sc['REFUTED']} refutations), offline verifiers, and archival Zenodo DOIs.">
+<meta name="description" content="Open Research Release {RELEASE_TAG}: 15 research bundles, 98 scoped claims (including {sc['REFUTED']} refutations), offline verifiers, and archival Zenodo DOIs.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230F5A4F'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='Georgia,serif' font-size='14' fill='%23F7F4EC'%3EZQ%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="./web/zq.css">
 </head>
@@ -496,7 +651,7 @@ def build_zq_html(d: dict) -> str:
       </div>
     </div>
     <h1>{bi("검증 경계와 반례를 함께 기록하는 연구 아카이브", "An Archive of Bounded Claims and Counterexamples")}</h1>
-    <p class="subtitle">{bi("14개 연구 묶음 · 90개 판정 ID · 오프라인 재현 검증기 및 Zenodo 영구 보존", "14 Research Bundles · 90 Scoped Claims · Offline Verifiers &amp; Zenodo Archival")}</p>
+    <p class="subtitle">{bi("15개 연구 묶음 · 98개 판정 ID · 오프라인 재현 검증기 및 Zenodo 영구 보존", "15 Research Bundles · 98 Scoped Claims · Offline Verifiers &amp; Zenodo Archival")}</p>
     <div class="meta-strip">
       <span>{bi("저자:", "Author:")} <strong>Jaehoon Rieu</strong></span>
       <span>{bi("판본:", "Release:")} <code>{RELEASE_TAG}</code> ({RELEASE_DATE})</span>
@@ -512,9 +667,9 @@ def build_zq_html(d: dict) -> str:
       <li><a href="#s2">{bi("출발 동기와 전환점", "Origin &amp; Turning Point")}</a></li>
       <li><a href="#s3">{bi("연구 과정과 검증 규약", "Process &amp; Audit Protocol")}</a></li>
       <li><a href="#s4">{bi("목표와 미해결 과제", "Goals &amp; Open Problems")}</a></li>
-      <li><a href="#s5">{bi("검증됨 대 반증됨 결과 (Exhibit 1–7)", "Verified vs. Refuted Results (Exhibits 1–7)")}</a></li>
-      <li><a href="#register">{bi("14개 연구 묶음 색인", "Register of 14 Bundles")}</a></li>
-      <li><a href="#ledger">{bi("부록 A. 90개 주장 원장", "Appendix A. 90-Claim Ledger")}</a></li>
+      <li><a href="#s5">{bi("검증됨 대 반증됨 결과 (Exhibit 1–8)", "Verified vs. Refuted Results (Exhibits 1–8)")}</a></li>
+      <li><a href="#register">{bi("15개 연구 묶음 색인", "Register of 15 Bundles")}</a></li>
+      <li><a href="#ledger">{bi("부록 A. 98개 주장 원장", "Appendix A. 98-Claim Ledger")}</a></li>
       <li><a href="#s6">{bi("재현·인용·DOI·라이선스·콜로폰", "Reproduce, Cite, DOI &amp; Colophon")}</a></li>
     </ol>
   </details>
@@ -545,7 +700,7 @@ def build_zq_html(d: dict) -> str:
   <section id="s2">
     <h2 class="sec"><span class="secno">§2</span>{bi("출발 동기와 전환점", "Origin &amp; Turning Point")}</h2>
     <p>{bi("개별 실험을 진행할수록 과거 보고서의 요약 수치, 비교 상대 없는 승리 표기, 반올림 손실, 그리고 미회수 커밋이 서로 뒤섞이는 문제가 드러났습니다. 특히 공개 부호 <code>646H</code>의 희소성 해석이 전체 충돌 쌍 계산에서 뒤집히고, <code>ZQ6T</code>의 WIN 80건 중 47건에 비교 대상이 없었으며, <code>0 = Θ</code>의 W4 BAO에서 비결합 대조가 결합 후보보다 낮은 χ²를 기록한 사건이 결정적 전환점이었습니다.", "As separate experiments accumulated, historical summary tables began mixing comparator-free wins, rounding truncation, and unrecovered commits. Three turning points forced a unified audit protocol: the full-pair conflict density inversion of public code 646H, discovering that 47 of 80 historical ZQ6T wins had no external comparator, and observing that the uncoupled W4 BAO control achieved a lower χ² than the coupled candidate.")}</p>
-    <p>{bi("이에 따라 서로 다른 14개 연구 묶음을 하나의 해시 검증 트리(<code>SHA256SUMS.txt</code>)로 묶어, 누구나 네트워크·계정·유료 API 없이 CPU에서 직접 핵심 주장을 검산하고 반례를 재현할 수 있도록 공개했습니다.", "Consolidating all 14 bundles into a single SHA-256 verified tree allows any researcher to replay core claims and counterexamples locally on CPU—without accounts, GPUs, or paid APIs.")}</p>
+    <p>{bi("이에 따라 서로 다른 15개 연구 묶음을 하나의 해시 검증 트리(<code>SHA256SUMS.txt</code>)로 묶어, 누구나 네트워크·계정·유료 API 없이 CPU에서 직접 핵심 주장을 검산하고 반례를 재현할 수 있도록 공개했습니다.", "Consolidating all 15 bundles into a single SHA-256 verified tree allows any researcher to replay core claims and counterexamples locally on CPU—without accounts, GPUs, or paid APIs.")}</p>
   </section>
   <aside class="side">
     {bi("연관 프로젝트 중 전제 수정과 기권-교정 분리 연구는 별도 모노그래프 포털인 ", "The premise-revision and abstention-vs-correction research program has its own dedicated monograph at ")}<a href="https://gyeol.link/">gyeol.link</a>{bi("에서 다룹니다.", ".")}
@@ -583,6 +738,7 @@ def build_zq_html(d: dict) -> str:
       <li>{bi("<strong>Qutrit CCZ 실기기 검증 및 ±1% 내성 확보.</strong> 공칭 점과 달리 ±1% 진폭 오차에서 겹침·누설 기준을 모두 벗어납니다.", "<strong>Qutrit CCZ hardware &amp; ±1% robustness.</strong> Fails both overlap and leakage gates under ±1% common amplitude drift.")} <a href="#CCZ-02" class="mono">CCZ-02</a> · <a href="#CCZ-03" class="mono">CCZ-03</a></li>
       <li>{bi("<strong>Q3_ZQ ARM NEON 컴파일 및 실제 모델 품질.</strong> 현재 x86-64 AVX2 측정만 존재하며 16,384블록에서 <code>Q3_K</code>가 더 빠릅니다.", "<strong>Q3_ZQ ARM NEON compilation &amp; end-to-end quality.</strong> Only x86-64 AVX2 measurements exist; <code>Q3_K</code> is faster at 16,384 blocks.")} <a href="#CPU-04" class="mono">CPU-04</a> · <a href="#CPU-05" class="mono">CPU-05</a></li>
       <li>{bi("<strong>Gyeol Stage 2B 및 무오라클 전제 교정.</strong> Stage 2B는 <code>4/96</code>까지만 확인됐으며 동일 예산 대조 실험이 필요합니다.", "<strong>Gyeol Stage 2B &amp; oracle-free revision.</strong> Stage 2B is confirmed only to <code>4/96</code>; equal-budget controls are required.")} <a href="#GYC-04" class="mono">GYC-04</a></li>
+      <li>{bi("<strong>장축 나선형 환형 추진기(C) 3차원 CFD 및 시제품 실측.</strong> 평균 솔리디티(<code>σ = 1.77–8.27 &gt; 1.2</code>)가 저차 익형 모형을 벗어나 순위 판정을 보류했으며 물리 추진 실측은 <code>0건</code>입니다.", "<strong>Long helical annular propulsor (C) 3D CFD &amp; bench tests.</strong> Mean solidities (<code>σ = 1.77–8.27 &gt; 1.2</code>) exceed airfoil-element validity (ranking deferred) and physical plant measurements are <code>0</code>.")} <a href="#MAG-03" class="mono">MAG-03</a></li>
     </ol>
   </section>
 
@@ -737,8 +893,53 @@ def build_zq_html(d: dict) -> str:
       <figcaption><strong>Exhibit 7.</strong> {bi("이것은 리만 가설(RH)의 증명이 아닙니다. ζ(s)=0일 때 기하급수 합은 1이며 소거되지 않습니다. 소거 여부는 수치 임계값이 아니라 m mod d로 해석적으로 판정합니다.", "This is not a proof of the Riemann Hypothesis. At ζ(s)=0 the geometric sum equals 1 and does not cancel. Exact cancellation is determined analytically via m mod d, separately from floating-point residual.")}</figcaption>
     </figure>
 
-    <!-- 5.6 Register of all 14 bundles -->
-    <h3 class="sub" id="register">5.6 {bi("전체 14개 연구 묶음 색인", "Register of All 14 Research Bundles")}</h3>
+    <!-- 5.6 Maglev & Annular Propulsion -->
+    <h3 class="sub" id="maglev">5.6 {bi("자기부상·환형 추진기: 솔리디티 판정 보류 및 제어·연산 역전", "Maglev &amp; Annular Propulsion: Solidity Rank Deferral &amp; Control/Compute Inversions")}</h3>
+    <p>{bi("외경 300 mm, 총 전기 입력 1 kW에서 중앙축 없는 장축 나선형 자기부상 팬(<code>C</code>)이 단축 팬보다 유리한지 검증한 결과, <strong>핵심 질문은 미결(순위 보류)</strong>로 남았습니다. <code>C</code>의 솔리디티(<code>σ = 1.77–8.27</code>)가 저차 익형 가정(<code>σ ≤ 1.2</code>)을 초과하기 때문이며, 유효 범위 안의 모형 내부 예측에서는 짧은 독립 역회전 2단 <code>D</code>(<code>L/D = 0.60</code>, 합산 1 kW <code>50/50</code>)만 <code>30.40 N</code>을 달성했습니다(물리 추진 실측 <code>0건</code>, 3D CFD 미실행).", "Testing whether a 300 mm, 1 kW hubless long helical maglev fan (<code>C</code>) outperforms short fans leaves the <strong>primary question unresolved (ranking deferred)</strong>: <code>C</code> exceeds airfoil-element solidity bounds (<code>σ = 1.77–8.27 &gt; 1.2</code>). Within valid BEMT bounds, only the short counter-rotating 2-stage <code>D</code> (<code>L/D = 0.60</code>, summed 1 kW <code>50/50</code>) predicts <code>30.40 N</code> without stalling (<code>0</code> physical tests; 3D CFD unexecuted).")}</p>
+    <aside class="side">
+      {bi("<code>MAG-07</code>의 시공간 창 추정기는 제어용 대체 모델이며 <code>0 = Θ</code> 우주론 정식 엔진이 아닙니다. 양쪽 어느 방향으로도 우주론 가설에 성능을 귀속할 수 없습니다.", "The spatiotemporal estimator in <code>MAG-07</code> is a control surrogate unrelated to <code>0 = Θ</code>; no performance may be attributed to the cosmology in either direction.")}
+    </aside>
+    <figure class="exhibit">
+      <div class="exhibit-head">
+        <span class="exhibit-title">{bi("Exhibit 8a · 300 mm · 3,000 rpm · 1 kW 추력 예측 및 고솔리디티 순위 보류", "Exhibit 8a · 300 mm · 3,000 rpm · 1 kW Model Thrust &amp; High-Solidity Rank Deferral")}</span>
+        <span class="exhibit-meta">maglev/results.json</span>
+      </div>
+      {render_maglev_8a_svg(mg)}
+      <div class="table-wrap">
+        <table class="booktabs">
+          <thead><tr><th>Config (L/D)</th><th class="n">P_elec (W)</th><th class="n">T (N)</th><th class="n">N/kW</th><th class="n">σ</th><th>{bi("모형 판정", "Model Gate")}</th></tr></thead>
+          <tbody>
+            <tr><td class="mono">D (0.60, 50/50)</td><td class="n mono">{mg["fan_1kw_3000rpm"]["D_LD0.6_sp0.5"]["P_elec_W"]:.1f}</td><td class="n mono">{mg["fan_1kw_3000rpm"]["D_LD0.6_sp0.5"]["thrust_N"]:.2f}</td><td class="n mono">{mg["fan_1kw_3000rpm"]["D_LD0.6_sp0.5"]["N_per_kW"]:.2f}</td><td class="n mono">{mg["fan_1kw_3000rpm"]["D_LD0.6_sp0.5"]["solidity_mean"]:.2f}</td><td><span class="st st-VERIFIED">✓ VALID (model)</span></td></tr>
+            <tr><td class="mono">A (0.25, mech)</td><td class="n mono">{mg["fan_1kw_3000rpm"]["A_LD0.25_sp1.0"]["P_elec_W"]:.1f}</td><td class="n mono">{mg["fan_1kw_3000rpm"]["A_LD0.25_sp1.0"]["thrust_N"]:.2f}</td><td class="n mono">{mg["fan_1kw_3000rpm"]["A_LD0.25_sp1.0"]["N_per_kW"]:.2f}</td><td class="n mono">{mg["fan_1kw_3000rpm"]["A_LD0.25_sp1.0"]["solidity_mean"]:.2f}</td><td class="mono muted">STALLED (&lt;1 kW)</td></tr>
+            <tr><td class="mono">A_mag (0.25, AMB)</td><td class="n mono">{mg["fan_1kw_3000rpm"]["A_mag_LD0.25_sp1.0"]["P_elec_W"]:.1f}</td><td class="n mono">{mg["fan_1kw_3000rpm"]["A_mag_LD0.25_sp1.0"]["thrust_N"]:.2f}</td><td class="n mono">{mg["fan_1kw_3000rpm"]["A_mag_LD0.25_sp1.0"]["N_per_kW"]:.2f}</td><td class="n mono">{mg["fan_1kw_3000rpm"]["A_mag_LD0.25_sp1.0"]["solidity_mean"]:.2f}</td><td class="mono muted">STALLED (+{mg["bearing_only_swap_A_to_Amag_dW"]:.2f} W)</td></tr>
+            <tr><td class="mono">B (0.25, rim)</td><td class="n mono">{mg["fan_1kw_3000rpm"]["B_LD0.25_sp1.0"]["P_elec_W"]:.1f}</td><td class="n mono">{mg["fan_1kw_3000rpm"]["B_LD0.25_sp1.0"]["thrust_N"]:.2f}</td><td class="n mono">{mg["fan_1kw_3000rpm"]["B_LD0.25_sp1.0"]["N_per_kW"]:.2f}</td><td class="n mono">{mg["fan_1kw_3000rpm"]["B_LD0.25_sp1.0"]["solidity_mean"]:.2f}</td><td class="mono muted">STALLED (&lt;1 kW)</td></tr>
+            <tr><td class="mono">C (0.50 / 1.00 / 2.00)</td><td class="n mono">1000–1026</td><td class="n mono muted">—</td><td class="n mono muted">—</td><td class="n mono">1.77–8.27</td><td><span class="st st-UNVERIFIED">? RANK DEFERRED</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <figcaption><strong>Exhibit 8a.</strong> {bi("[계산값] 저차 BEMT · [가정] 합성 익형 극선(Cl_max=1.45) · [미실행] 3D CFD · 물리 실측 0건. 고솔리디티 C의 원시 숫자가 오독되지 않도록 비교 추력을 표와 그래프에서 보류 처리했습니다.", "[Computed] low-order BEMT · [Assumed] synthetic polar (Cl_max=1.45) · [Unexecuted] 3D CFD · 0 physical tests. Thrust values for high-solidity C (σ > 1.2) are withheld from ranking.")}</figcaption>
+    </figure>
+
+    <figure class="exhibit">
+      <div class="exhibit-head">
+        <span class="exhibit-title">{bi("Exhibit 8b · 재조정 없는 관측기의 잡음·지연 성능 역전 (MAG-07)", "Exhibit 8b · Untuned Observer Inversion Under Sensor Noise &amp; Delay (MAG-07)")}</span>
+        <span class="exhibit-meta">32 coils · 0.08 N·s</span>
+      </div>
+      {render_maglev_8b_svg(mg)}
+      <figcaption><strong>Exhibit 8b.</strong> {bi(f"[계산값] 무잡음에서 순수 PID(14.53 µm)를 앞섰던 재조정 없는 DOB(11.25 µm)와 시공간 창 대체 모델(10.21 µm)은 σ=5 µm·지연 100 µs·모델오차 8% 주입 시 각각 {mg['controller_ablation_0p08Ns_untuned']['noisy_5um_100us_8pct']['PID_DOB_rms_um']:.2f} µm({mg['controller_ablation_0p08Ns_untuned']['noisy_5um_100us_8pct']['DOB_vs_PID_ratio']:.2f}배)와 {mg['controller_ablation_0p08Ns_untuned']['noisy_5um_100us_8pct']['PID_Theta_surrogate_rms_um']:.2f} µm({mg['controller_ablation_0p08Ns_untuned']['noisy_5um_100us_8pct']['Theta_surrogate_vs_PID_ratio']:.2f}배)로 역전됩니다.", f"[Computed] Untuned observer gains that beat plain PID (14.53 µm) in noiseless runs invert under σ=5 µm noise, 100 µs delay, and 8% force mismatch to {mg['controller_ablation_0p08Ns_untuned']['noisy_5um_100us_8pct']['PID_DOB_rms_um']:.2f} µm ({mg['controller_ablation_0p08Ns_untuned']['noisy_5um_100us_8pct']['DOB_vs_PID_ratio']:.2f}×) and {mg['controller_ablation_0p08Ns_untuned']['noisy_5um_100us_8pct']['PID_Theta_surrogate_rms_um']:.2f} µm ({mg['controller_ablation_0p08Ns_untuned']['noisy_5um_100us_8pct']['Theta_surrogate_vs_PID_ratio']:.2f}×) vs PID (15.39 µm).")}</figcaption>
+    </figure>
+
+    <figure class="exhibit">
+      <div class="exhibit-head">
+        <span class="exhibit-title">{bi("Exhibit 8c · 제어 행렬 크기별 ZQ_TMAC_Q3 대 FP32 AVX2 교차 구간 (MAG-08)", "Exhibit 8c · ZQ_TMAC_Q3 vs FP32 AVX2 Control-Matrix Crossover (MAG-08)")}</span>
+        <span class="exhibit-meta">Ryzen 5 3500U · 5,000 trials</span>
+      </div>
+      {render_maglev_8c_svg(mg)}
+      <figcaption><strong>Exhibit 8c.</strong> {bi(f"[벤치마크] 소형 제어 행렬(32×64~128×128)에서는 FP32 AVX2가 더 빠르고(32×64 평균 {mg['zq_compute_ryzen3500u_1thread']['matrices']['32x64']['FP32_AVX2_mean_us']:.2f} 대 {mg['zq_compute_ryzen3500u_1thread']['matrices']['32x64']['ZQ_TMAC_Q3_full_mean_us']:.2f} µs) SQNR도 141–142 dB 대 14.3–16.5 dB로 압도합니다. ZQ_TMAC_Q3의 처리량 우위는 128×128~256×256 교차 구간 이후(512×512 {mg['zq_compute_ryzen3500u_1thread']['matrices']['512x512']['ZQ_TMAC_Q3_full_mean_us']:.2f} 대 {mg['zq_compute_ryzen3500u_1thread']['matrices']['512x512']['FP32_AVX2_mean_us']:.2f} µs)에만 나타나며, 정밀 배분은 FP64 동등 대척 순환 할당기(N=64 {mg['zq_compute_ryzen3500u_1thread']['cyclic_antipodal_N64']['mean_us']:.2f} µs)가 적합합니다.", f"[Benchmark] On small control matrices (32×64–128×128), FP32 AVX2 is faster (32×64 mean {mg['zq_compute_ryzen3500u_1thread']['matrices']['32x64']['FP32_AVX2_mean_us']:.2f} vs {mg['zq_compute_ryzen3500u_1thread']['matrices']['32x64']['ZQ_TMAC_Q3_full_mean_us']:.2f} µs) at 141–142 dB vs 14.3–16.5 dB SQNR. ZQ_TMAC_Q3 wins emerge only past the 128×128–256×256 crossover (512×512 {mg['zq_compute_ryzen3500u_1thread']['matrices']['512x512']['ZQ_TMAC_Q3_full_mean_us']:.2f} vs {mg['zq_compute_ryzen3500u_1thread']['matrices']['512x512']['FP32_AVX2_mean_us']:.2f} µs); exact FP64 antipodal cyclic allocation takes {mg['zq_compute_ryzen3500u_1thread']['cyclic_antipodal_N64']['mean_us']:.2f} µs at N=64.")}</figcaption>
+    </figure>
+
+    <!-- 5.7 Register of all 15 bundles -->
+    <h3 class="sub" id="register">5.7 {bi("전체 15개 연구 묶음 색인", "Register of All 15 Research Bundles")}</h3>
     <div class="table-wrap wide">
       <table class="booktabs reflow">
         <thead><tr><th>ID</th><th>{bi("연구 제목 · 분야", "Title · Field")}</th><th>{bi("핵심 질문", "Research Question")}</th><th>{bi("주장 기호", "Claim Glyphs")}</th></tr></thead>
@@ -747,13 +948,13 @@ def build_zq_html(d: dict) -> str:
     </div>
   </section>
 
-  <!-- Appendix A: 90-Claim Ledger -->
+  <!-- Appendix A: 98-Claim Ledger -->
   <section id="ledger" class="wide">
-    <h2 class="sec"><span class="secno">Appendix A</span>{bi("90개 연구 주장 원장", "Complete 90-Claim Ledger")}</h2>
-    <p>{bi("반박(REFUTED)·폐기(DEPRECATED)·미검증(UNVERIFIED) 항목을 먼저 정렬했습니다. JavaScript 없이도 전체 90건이 서버 렌더링으로 노출됩니다.", "Sorted refutations and unverified claims first. All 90 scoped claims are statically rendered for full accessibility and crawler visibility.")}</p>
+    <h2 class="sec"><span class="secno">Appendix A</span>{bi("98개 연구 주장 원장", "Complete 98-Claim Ledger")}</h2>
+    <p>{bi("반박(REFUTED)·폐기(DEPRECATED)·미검증(UNVERIFIED) 항목을 먼저 정렬했습니다. JavaScript 없이도 전체 98건이 서버 렌더링으로 노출됩니다.", "Sorted refutations and unverified claims first. All 98 scoped claims are statically rendered for full accessibility and crawler visibility.")}</p>
     <div class="controls">
-      <input id="qClaim" type="search" aria-label="Search claims" placeholder="ID / 프로젝트 / 키워드 검색 (예: CWC-08, TH-09, REFUTED)...">
-      <select id="fProj" aria-label="Filter by project"><option value="">All 14 Projects</option>{proj_options}</select>
+      <input id="qClaim" type="search" aria-label="Search claims" placeholder="ID / 프로젝트 / 키워드 검색 (예: CWC-08, TH-09, MAG-07, REFUTED)...">
+      <select id="fProj" aria-label="Filter by project"><option value="">All 15 Projects</option>{proj_options}</select>
       <select id="fStat" aria-label="Filter by status"><option value="">All Statuses</option>{stat_options}</select>
       <span id="claimCount" class="mono muted">{len(claims)} / {len(claims)}</span>
     </div>
@@ -796,8 +997,8 @@ python3 -B verify.py --quick</pre>
     <ul class="endpoint-list">
       <li><a href="/llms.txt"><code>/llms.txt</code></a><span>{bi("LLM·에이전트용 아카이브 요약 색인", "Compact summary index for LLMs and agents")}</span></li>
       <li><a href="/AGENTS.md"><code>/AGENTS.md</code></a><span>{bi("자동 검증기 작업 규약", "Verification rules and safety guardrails")}</span></li>
-      <li><a href="/RESEARCH_INDEX.json"><code>/RESEARCH_INDEX.json</code></a><span>{bi("14개 연구 묶음 한영 메타데이터 및 DOI 레지스트리", "Bilingual metadata for 14 bundles and DOI registry")}</span></li>
-      <li><a href="/CLAIM_LEDGER.json"><code>/CLAIM_LEDGER.json</code></a><span>{bi("90개 주장 ID·상태·증거 해시·한계 원장", "90 scoped claim IDs, statuses, evidence hashes, and limits")}</span></li>
+      <li><a href="/RESEARCH_INDEX.json"><code>/RESEARCH_INDEX.json</code></a><span>{bi("15개 연구 묶음 한영 메타데이터 및 DOI 레지스트리", "Bilingual metadata for 15 bundles and DOI registry")}</span></li>
+      <li><a href="/CLAIM_LEDGER.json"><code>/CLAIM_LEDGER.json</code></a><span>{bi("98개 주장 ID·상태·증거 해시·한계 원장", "98 scoped claim IDs, statuses, evidence hashes, and limits")}</span></li>
       <li><a href="/VALIDATION_MANIFEST.json"><code>/VALIDATION_MANIFEST.json</code></a><span>{bi("번들별 재현 명령과 입출력 해시", "Per-bundle replay commands and input/output digests")}</span></li>
       <li><a href="/DATA_MANIFEST.json"><code>/DATA_MANIFEST.json</code></a><span>{bi("공개 데이터 바이트 길이·해시·라이선스", "Public data file sizes, SHA-256 digests, and licenses")}</span></li>
       <li><a href="/SHA256SUMS.txt"><code>/SHA256SUMS.txt</code></a><span>{bi(f"릴리스 트리 {d['sha_count']}개 파일 무결성 목록", f"Integrity manifest covering {d['sha_count']} release files")}</span></li>
