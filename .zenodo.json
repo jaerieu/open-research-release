@@ -1,0 +1,50 @@
+{
+  "title": "Open Research Release — Verification Archives, Counterexamples, and Dual-Site Portals",
+  "version": "1.0.1",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "other-open",
+  "publication_date": "2026-12-26",
+  "creators": [
+    {
+      "name": "Rieu, Jaehoon",
+      "orcid": "0009-0004-2111-918X"
+    }
+  ],
+  "description": "<p>Unified open research archive comprising 14 research bundles and 90 scoped claims (40 VERIFIED, 2 FORMALLY_PROVEN, 9 REPRODUCED, 8 PARTIALLY_VERIFIED, 15 UNVERIFIED, 1 HYPOTHESIS, 14 REFUTED, 1 DEPRECATED) with offline verification scripts, SHA-256 manifests, per-file license map (<code>LICENSES/map.json</code>), and dual-site portals at <a href=\"https://zerothquint.dev/\">zerothquint.dev</a> and <a href=\"https://gyeol.link/\">gyeol.link</a>.</p><p><strong>Scope &amp; Boundaries:</strong> Local reproduction does not imply external peer review; author-specific <code>0 = &Theta;</code> Physlib bridges remain 0/3 verified (3/3 unverified, commit <code>5a77dced</code> unrecovered). Mixed-license archive: see <code>LICENSE</code>, <code>NOTICE</code>, and <code>LICENSES/map.json</code> for per-path SPDX terms (MIT, Apache-2.0, CC-BY-4.0, upstream ggml/Theta notices).</p>",
+  "keywords": [
+    "Open Research",
+    "Reproducibility",
+    "Counterexamples",
+    "Constant-Weight Codes",
+    "Lean 4",
+    "Gyeol",
+    "Epistemic Verification",
+    "Quantum Simulation",
+    "Quantization"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/jaerieu/open-research-release",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.25645289",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24689365",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24697977",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ],
+  "notes": "Mixed-license archive governed per path by LICENSES/map.json (MIT, Apache-2.0, CC-BY-4.0). AI-assisted audit & verification prepared with OpenAI Codex and Google Antigravity."
+}

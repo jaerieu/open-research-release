@@ -7,6 +7,12 @@
       "origin": "Open Research Release v1.0.0 software/verifier",
       "changes": "Sanitized for public v1.0.0 release (offline-only, no private paths or secrets)"
     },
+    ".zenodo.json": {
+      "license": "CC-BY-4.0",
+      "attribution": "Jaehoon Rieu (AI-assisted audit)",
+      "origin": "Open Research Release Zenodo archival metadata",
+      "changes": "Added for GitHub-Zenodo automated DOI archival"
+    },
     "AGENTS.md": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit with OpenAI Codex)",
@@ -715,6 +721,36 @@
       "origin": "Open Research Release v1.0.0 documentation/data",
       "changes": "Sanitized for public v1.0.0 release (offline-only, no private paths or secrets)"
     },
+    "theta-ai/HANDOVER.json": {
+      "license": "CC-BY-4.0",
+      "attribution": "Jaehoon Rieu (AI-assisted audit with OpenAI Codex)",
+      "origin": "Open Research Release v1.0.0 documentation/data",
+      "changes": "Sanitized for public v1.0.0 release (offline-only, no private paths or secrets)"
+    },
+    "theta-ai/README.md": {
+      "license": "CC-BY-4.0",
+      "attribution": "Jaehoon Rieu (AI-assisted audit with OpenAI Codex)",
+      "origin": "Open Research Release v1.0.0 documentation/data",
+      "changes": "Sanitized for public v1.0.0 release (offline-only, no private paths or secrets)"
+    },
+    "theta-ai/check.py": {
+      "license": "MIT",
+      "attribution": "Jaehoon Rieu (AI-assisted audit with OpenAI Codex)",
+      "origin": "Open Research Release v1.0.0 software/verifier",
+      "changes": "Sanitized for public v1.0.0 release (offline-only, no private paths or secrets)"
+    },
+    "theta-ai/metrics.json": {
+      "license": "CC-BY-4.0",
+      "attribution": "Jaehoon Rieu (AI-assisted audit with OpenAI Codex)",
+      "origin": "Open Research Release v1.0.0 documentation/data",
+      "changes": "Sanitized for public v1.0.0 release (offline-only, no private paths or secrets)"
+    },
+    "theta-ai/results.json": {
+      "license": "CC-BY-4.0",
+      "attribution": "Jaehoon Rieu (AI-assisted audit with OpenAI Codex)",
+      "origin": "Open Research Release v1.0.0 documentation/data",
+      "changes": "Sanitized for public v1.0.0 release (offline-only, no private paths or secrets)"
+    },
     "theta/HANDOVER.json": {
       "license": "CC-BY-4.0",
       "attribution": "Jaehoon Rieu (AI-assisted audit with OpenAI Codex)",
@@ -1009,6 +1045,12 @@
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
       "changes": "Sanitized for public v1.0.0 release (offline-only, no private paths or secrets)"
     },
+    "theta/v292/lean_verify/ThetaV3.lean": {
+      "license": "MIT AND CC-BY-4.0",
+      "attribution": "Jaehoon Rieu",
+      "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
+      "changes": "Sanitized for public v1.0.0 release (offline-only, no private paths or secrets)"
+    },
     "theta/v292/lean_verify/ThetaV3/CoreTier1.lean": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
@@ -1094,12 +1136,6 @@
       "changes": "Sanitized for public v1.0.0 release (offline-only, no private paths or secrets)"
     },
     "theta/v292/lean_verify/ThetaV3/SpectralModularBridge.lean": {
-      "license": "MIT AND CC-BY-4.0",
-      "attribution": "Jaehoon Rieu",
-      "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
-      "changes": "Sanitized for public v1.0.0 release (offline-only, no private paths or secrets)"
-    },
-    "theta/v292/lean_verify/ThetaV3.lean": {
       "license": "MIT AND CC-BY-4.0",
       "attribution": "Jaehoon Rieu",
       "origin": "0 = Theta recovered branch v2.9.1-10-ga04ec49",
@@ -1451,36 +1487,6 @@
       "license": "MIT",
       "attribution": "Jaehoon Rieu (AI-assisted audit with OpenAI Codex)",
       "origin": "Open Research Release v1.0.0 software/verifier",
-      "changes": "Sanitized for public v1.0.0 release (offline-only, no private paths or secrets)"
-    },
-    "theta-ai/HANDOVER.json": {
-      "license": "CC-BY-4.0",
-      "attribution": "Jaehoon Rieu (AI-assisted audit with OpenAI Codex)",
-      "origin": "Open Research Release v1.0.0 documentation/data",
-      "changes": "Sanitized for public v1.0.0 release (offline-only, no private paths or secrets)"
-    },
-    "theta-ai/README.md": {
-      "license": "CC-BY-4.0",
-      "attribution": "Jaehoon Rieu (AI-assisted audit with OpenAI Codex)",
-      "origin": "Open Research Release v1.0.0 documentation/data",
-      "changes": "Sanitized for public v1.0.0 release (offline-only, no private paths or secrets)"
-    },
-    "theta-ai/check.py": {
-      "license": "MIT",
-      "attribution": "Jaehoon Rieu (AI-assisted audit with OpenAI Codex)",
-      "origin": "Open Research Release v1.0.0 software/verifier",
-      "changes": "Sanitized for public v1.0.0 release (offline-only, no private paths or secrets)"
-    },
-    "theta-ai/metrics.json": {
-      "license": "CC-BY-4.0",
-      "attribution": "Jaehoon Rieu (AI-assisted audit with OpenAI Codex)",
-      "origin": "Open Research Release v1.0.0 documentation/data",
-      "changes": "Sanitized for public v1.0.0 release (offline-only, no private paths or secrets)"
-    },
-    "theta-ai/results.json": {
-      "license": "CC-BY-4.0",
-      "attribution": "Jaehoon Rieu (AI-assisted audit with OpenAI Codex)",
-      "origin": "Open Research Release v1.0.0 documentation/data",
       "changes": "Sanitized for public v1.0.0 release (offline-only, no private paths or secrets)"
     },
     "verify.py": {
